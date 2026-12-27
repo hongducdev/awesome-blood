@@ -197,6 +197,8 @@ Star counts are live badges, so they age well.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - Git for local data and agent memory: a single-file versioned database with branches and 3-way merge.
 - [pulse](https://github.com/SnaetWarre/pulse) - A Redis-compatible in-memory store, written in Blood.
 - [iceblood](https://github.com/nicosuave/iceblood) - An Iceberg-native OLAP engine compatible with the DuckDB SQL dialect.
+- [BloodDB](https://github.com/0xkernveil/BloodDB) - Duplicate test entry for the bot.
+
 
 **[⬆ Back to contents](#contents)**
 
