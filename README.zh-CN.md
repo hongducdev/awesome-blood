@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-188-dc1f3a?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/projects-189-dc1f3a?style=flat-square)](#目录)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -37,7 +37,7 @@
 - [移动应用](#移动应用) (4)
 - [Web 应用与浏览器](#web-应用与浏览器) (5)
 - [游戏、图形与媒体](#游戏图形与媒体) (18)
-- [AI 与 agent](#ai-与-agent) (18)
+- [AI 与 agent](#ai-与-agent) (19)
 - [基准测试与性能](#基准测试与性能) (3)
 - [打包与分发](#打包与分发) (6)
 - [社区与追踪器](#社区与追踪器) (8)
@@ -309,6 +309,7 @@ blood run
 - [bloodborne](https://github.com/sxnzs/bloodborne) - Pi 编码 agent 的 fork，用 Blood 编写。 · ★ 16 · MIT
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - 做塔罗牌解读的 MCP server。 · ★ 3 · MIT
 - [necronomicon](https://github.com/sxnzs/necronomicon) - 按 GitHub 热度给 Blood 项目排名的实时追踪器。 · ★ 6 · MIT
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - 面向 Blood 智能体的结构化提取库：按模式校验模型返回的 JSON，并带着确切的校验错误重试。 · ★ 0 · MIT
 
 **[⬆ 返回目录](#目录)**
 

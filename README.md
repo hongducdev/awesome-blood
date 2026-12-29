@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-188-dc1f3a?style=flat-square)](#contents)
+[![Projects](https://img.shields.io/badge/projects-189-dc1f3a?style=flat-square)](#contents)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -37,7 +37,7 @@ Read this in: **English** · [Tiếng Việt](README.vi.md) · [简体中文](RE
 - [Mobile apps](#mobile-apps) (4)
 - [Web apps and browsers](#web-apps-and-browsers) (5)
 - [Games, graphics and media](#games-graphics-and-media) (18)
-- [AI and agents](#ai-and-agents) (18)
+- [AI and agents](#ai-and-agents) (19)
 - [Benchmarks and performance](#benchmarks-and-performance) (3)
 - [Packaging and distributions](#packaging-and-distributions) (6)
 - [Community and trackers](#community-and-trackers) (8)
@@ -309,6 +309,7 @@ Star counts are live badges, so they age well.
 - [bloodborne](https://github.com/sxnzs/bloodborne) - A fork of the Pi coding agent, written in Blood. · ★ 16 · MIT
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - An MCP server that does tarot card readings. · ★ 3 · MIT
 - [necronomicon](https://github.com/sxnzs/necronomicon) - A live tracker that ranks Blood projects by GitHub traction. · ★ 6 · MIT
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON model replies against a schema and retries with the exact validation errors. · ★ 0 · MIT
 
 **[⬆ Back to contents](#contents)**
 

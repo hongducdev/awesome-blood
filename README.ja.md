@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-188-dc1f3a?style=flat-square)](#目次)
+[![Projects](https://img.shields.io/badge/projects-189-dc1f3a?style=flat-square)](#目次)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -37,7 +37,7 @@
 - [モバイルアプリ](#モバイルアプリ) (4)
 - [Web アプリとブラウザ](#web-アプリとブラウザ) (5)
 - [ゲーム・グラフィックス・メディア](#ゲームグラフィックスメディア) (18)
-- [AI とエージェント](#ai-とエージェント) (18)
+- [AI とエージェント](#ai-とエージェント) (19)
 - [ベンチマークと性能](#ベンチマークと性能) (3)
 - [パッケージングと配布](#パッケージングと配布) (6)
 - [コミュニティとトラッカー](#コミュニティとトラッカー) (8)
@@ -309,6 +309,7 @@ blood run
 - [bloodborne](https://github.com/sxnzs/bloodborne) - Pi コーディングエージェントのフォークを Blood で書いたもの。 · ★ 16 · MIT
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - タロット占いをする MCP サーバ。 · ★ 3 · MIT
 - [necronomicon](https://github.com/sxnzs/necronomicon) - GitHub での反応で Blood プロジェクトをランク付けするライブトラッカー。 · ★ 6 · MIT
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Blood エージェント向け構造化抽出ライブラリ。モデルの JSON 応答をスキーマで検証し、正確な検証エラーを添えて再試行する。 · ★ 0 · MIT
 
 **[⬆ 目次に戻る](#目次)**
 

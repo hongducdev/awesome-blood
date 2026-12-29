@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-188-dc1f3a?style=flat-square)](#mục-lục)
+[![Projects](https://img.shields.io/badge/projects-189-dc1f3a?style=flat-square)](#mục-lục)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -37,7 +37,7 @@
 - [App mobile](#app-mobile) (4)
 - [App web và trình duyệt](#app-web-và-trình-duyệt) (5)
 - [Game, đồ hoạ và media](#game-đồ-hoạ-và-media) (18)
-- [AI và agent](#ai-và-agent) (18)
+- [AI và agent](#ai-và-agent) (19)
 - [Benchmark và hiệu năng](#benchmark-và-hiệu-năng) (3)
 - [Đóng gói và phân phối](#đóng-gói-và-phân-phối) (6)
 - [Cộng đồng và tracker](#cộng-đồng-và-tracker) (8)
@@ -309,6 +309,7 @@ Số sao là badge động nên không bị cũ.
 - [bloodborne](https://github.com/sxnzs/bloodborne) - Bản fork của Pi coding agent, viết bằng Blood. · ★ 16 · MIT
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - MCP server xem bài tarot. · ★ 3 · MIT
 - [necronomicon](https://github.com/sxnzs/necronomicon) - Tracker cập nhật liên tục, xếp hạng project Blood theo độ kéo GitHub. · ★ 6 · MIT
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Thư viện trích xuất có cấu trúc cho agent Blood: kiểm tra JSON model trả về theo schema và thử lại với lỗi kiểm tra cụ thể. · ★ 0 · MIT
 
 **[⬆ Về mục lục](#mục-lục)**
 

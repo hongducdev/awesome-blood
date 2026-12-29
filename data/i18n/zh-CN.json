@@ -224,6 +224,7 @@
   "https://github.com/sxnzs/bloodborne": "Pi 编码 agent 的 fork，用 Blood 编写。",
   "https://github.com/Traves-Theberge/Tarot-Mcp-Blood": "做塔罗牌解读的 MCP server。",
   "https://github.com/sxnzs/necronomicon": "按 GitHub 热度给 Blood 项目排名的实时追踪器。",
+  "https://github.com/Zul-Qarnain/blood-instructor": "面向 Blood 智能体的结构化提取库：按模式校验模型返回的 JSON，并带着确切的校验错误重试。",
   "https://github.com/AZGDO/flex": "静态 x86-64 ELF64/PE32+ 反编译器，对标 IDA Pro 做过基准测试。",
   "https://github.com/zupat/related_post_gen": "数据处理基准测试，多种语言实现，其中包含 Blood。",
   "https://github.com/jamesward/easyracer": "用来比较各语言与框架如何处理结构化并发的一系列关卡。",

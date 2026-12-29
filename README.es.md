@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-188-dc1f3a?style=flat-square)](#contenido)
+[![Projects](https://img.shields.io/badge/projects-189-dc1f3a?style=flat-square)](#contenido)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -37,7 +37,7 @@ Otros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简体
 - [Aplicaciones móviles](#aplicaciones-móviles) (4)
 - [Aplicaciones web y navegadores](#aplicaciones-web-y-navegadores) (5)
 - [Juegos, gráficos y medios](#juegos-gráficos-y-medios) (18)
-- [IA y agentes](#ia-y-agentes) (18)
+- [IA y agentes](#ia-y-agentes) (19)
 - [Benchmarks y rendimiento](#benchmarks-y-rendimiento) (3)
 - [Empaquetado y distribuciones](#empaquetado-y-distribuciones) (6)
 - [Comunidad y rastreadores](#comunidad-y-rastreadores) (8)
@@ -309,6 +309,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 - [bloodborne](https://github.com/sxnzs/bloodborne) - Un fork del agente de código Pi, escrito en Blood. · ★ 16 · MIT
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - Un servidor MCP que hace lecturas de tarot. · ★ 3 · MIT
 - [necronomicon](https://github.com/sxnzs/necronomicon) - Un rastreador en vivo que clasifica proyectos Blood según su tracción en GitHub. · ★ 6 · MIT
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Biblioteca de extracción estructurada para agentes Blood que valida las respuestas JSON del modelo contra un esquema y reintenta con los errores exactos de validación. · ★ 0 · MIT
 
 **[⬆ Volver al contenido](#contenido)**
 

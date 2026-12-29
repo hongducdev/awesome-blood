@@ -222,6 +222,7 @@
   "https://github.com/sxnzs/bloodborne": "Pi コーディングエージェントのフォークを Blood で書いたもの。",
   "https://github.com/Traves-Theberge/Tarot-Mcp-Blood": "タロット占いをする MCP サーバ。",
   "https://github.com/sxnzs/necronomicon": "GitHub での反応で Blood プロジェクトをランク付けするライブトラッカー。",
+  "https://github.com/Zul-Qarnain/blood-instructor": "Blood エージェント向け構造化抽出ライブラリ。モデルの JSON 応答をスキーマで検証し、正確な検証エラーを添えて再試行する。",
   "https://github.com/AZGDO/flex": "静的な x86-64 ELF64/PE32+ 逆コンパイラ。IDA Pro とのベンチマーク付き。",
   "https://github.com/zupat/related_post_gen": "多言語実装（Blood を含む）によるデータ処理ベンチマーク。",
   "https://github.com/jamesward/easyracer": "言語とフレームワークの構造化並行処理を比べるための障害コース集。",

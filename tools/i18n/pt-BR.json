@@ -222,6 +222,7 @@
   "https://github.com/sxnzs/bloodborne": "Um fork do agente de código Pi, escrito em Blood.",
   "https://github.com/Traves-Theberge/Tarot-Mcp-Blood": "Um servidor MCP que faz leituras de tarô.",
   "https://github.com/sxnzs/necronomicon": "Um rastreador ao vivo que ranqueia projetos Blood pela tração no GitHub.",
+  "https://github.com/Zul-Qarnain/blood-instructor": "Biblioteca de extração estruturada para agentes Blood que valida as respostas JSON do modelo contra um esquema e tenta novamente com os erros exatos de validação.",
   "https://github.com/AZGDO/flex": "Um descompilador estático de ELF64 e PE32+ x86-64, comparado ao IDA Pro.",
   "https://github.com/zupat/related_post_gen": "Benchmark de processamento de dados com implementações em várias linguagens, incluindo Blood.",
   "https://github.com/jamesward/easyracer": "Pistas de obstáculos para comparar como linguagens e frameworks lidam com concorrência estruturada.",

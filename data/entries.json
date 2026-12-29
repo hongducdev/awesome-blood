@@ -72,7 +72,7 @@
    "key": "ai",
    "en": "AI & agents",
    "vi": "AI & agent",
-   "count": 18
+   "count": 19
   },
   {
    "key": "bench",
@@ -1253,6 +1253,13 @@
    "url": "https://github.com/sxnzs/necronomicon",
    "en": "A live tracker that ranks Blood projects by GitHub traction.",
    "vi": "Tracker cập nhật liên tục, xếp hạng project Blood theo độ kéo GitHub.",
+   "section": "ai"
+  },
+  {
+   "name": "blood-instructor",
+   "url": "https://github.com/Zul-Qarnain/blood-instructor",
+   "en": "Structured extraction library for Blood agents that validates JSON model replies against a schema and retries with the exact validation errors.",
+   "vi": "Thư viện trích xuất có cấu trúc cho agent Blood: kiểm tra JSON model trả về theo schema và thử lại với lỗi kiểm tra cụ thể.",
    "section": "ai"
   },
   {

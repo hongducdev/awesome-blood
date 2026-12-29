@@ -533,6 +533,9 @@ SECTIONS = [
         ("necronomicon", "https://github.com/sxnzs/necronomicon",
          "A live tracker that ranks Blood projects by GitHub traction.",
          "Tracker cập nhật liên tục, xếp hạng project Blood theo độ kéo GitHub."),
+        ("blood-instructor", "https://github.com/Zul-Qarnain/blood-instructor",
+         "Structured extraction library for Blood agents that validates JSON model replies against a schema and retries with the exact validation errors.",
+         "Thư viện trích xuất có cấu trúc cho agent Blood: kiểm tra JSON model trả về theo schema và thử lại với lỗi kiểm tra cụ thể."),
     ]),
 
     ("bench", "Benchmarks & performance", "Benchmark & hiệu năng", [
