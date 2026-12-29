@@ -158,6 +158,7 @@ Star counts are live badges, so they age well.
 - [BloodShell](https://github.com/Ameenz7/BloodShell) - A Linux shell that treats files, processes, JSON and CSV as tables, in one ~1 MB binary. · ★ 0 · MIT
 
 **[⬆ Back to contents](#contents)**
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks and CI release validation (MIT).
 
 ## Libraries
 

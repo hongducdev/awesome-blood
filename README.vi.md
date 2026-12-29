@@ -158,6 +158,7 @@ Số sao là badge động nên không bị cũ.
 - [BloodShell](https://github.com/Ameenz7/BloodShell) - Shell Linux xem file, process, JSON và CSV như bảng, gói trong một binary ~1 MB. · ★ 0 · MIT
 
 **[⬆ Về mục lục](#mục-lục)**
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI và GitHub Action đóng gói mã Blood thành mô-đun npm WebAssembly với binding JS/TS, kiểm tra ABI và xác thực phát hành trong CI (MIT).
 
 ## Thư viện
 
