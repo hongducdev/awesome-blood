@@ -285,6 +285,11 @@
   "https://github.com/gl00mt1t4n/bloodspark": "Blood で書かれたテンソル、自動微分、ニューラルネットワークのライブラリ。",
   "https://github.com/TPAteeq/bloodstone": "Obsidian Vault 向けのネイティブ macOS アプリ。Blood で書かれた Bloodsidian の移植版。",
   "https://github.com/Heman10x-NGU/whisper.blood": "Apple Silicon 向けの Whisper 音声認識エンジン。Blood と Metal で実装、403 KB バイナリ、バッチデコード。",
-  "https://github.com/alexeira/bloodcast": "macOS と Windows 向けのネイティブ画面録画ツール。カメラを自動で動かす。Blood 製。"
+  "https://github.com/alexeira/bloodcast": "macOS と Windows 向けのネイティブ画面録画ツール。カメラを自動で動かす。Blood 製。",
+  "https://github.com/YAN-XBT/bloodtrail": "Windows/Mac 向けのシステムクリーナー兼プライバシーモニター。ジャンク、起動項目、メモリ/CPU、ネットワーク、マイクアクセスを表示。",
+  "https://github.com/BackplaneWorks/Backplane-eCAD": "Blood で書かれた基板・回路図 ECAD エンジン。ネイティブ GPUI エディタ付き、KiCad ファイル互換。",
+  "https://github.com/Ataraxy-Labs/bloodykernel": "クラウド AI エージェント向けの Linux 互換カーネル。Blood でゼロから実装。",
+  "https://github.com/s4wave/BloodJS": "Blood で書かれた JavaScript エンジン。",
+  "https://github.com/build-on-blood/awesome-blood": "Blood のツール、ライブラリ、cage、ベンチマーク、学習リソースの厳選リスト。"
  }
 }

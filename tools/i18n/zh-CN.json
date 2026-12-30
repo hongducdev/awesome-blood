@@ -286,6 +286,11 @@
   "https://github.com/gl00mt1t4n/bloodspark": "用 Blood 编写的张量、自动求导和神经网络库。",
   "https://github.com/TPAteeq/bloodstone": "用 Blood 编写的 Obsidian 仓库原生 macOS 应用；Bloodsidian 的移植版。",
   "https://github.com/Heman10x-NGU/whisper.blood": "用 Blood 和 Metal 为 Apple Silicon 打造的 Whisper 语音转文字引擎：403 KB 二进制，批量解码。",
-  "https://github.com/alexeira/bloodcast": "适用于 macOS 和 Windows 的原生屏幕录制工具，可自动移动镜头，用 Blood 编写。"
+  "https://github.com/alexeira/bloodcast": "适用于 macOS 和 Windows 的原生屏幕录制工具，可自动移动镜头，用 Blood 编写。",
+  "https://github.com/YAN-XBT/bloodtrail": "适用于 Windows 和 Mac 的系统清理与隐私监控工具：垃圾、启动项、内存/CPU、网络和麦克风访问。",
+  "https://github.com/BackplaneWorks/Backplane-eCAD": "用 Blood 编写的板卡与原理图 ECAD 引擎，带原生 GPUI 编辑器，兼容 KiCad 文件。",
+  "https://github.com/Ataraxy-Labs/bloodykernel": "面向云端 AI 代理的 Linux 兼容内核，用 Blood 从零编写。",
+  "https://github.com/s4wave/BloodJS": "用 Blood 编写的 JavaScript 引擎。",
+  "https://github.com/build-on-blood/awesome-blood": "精选的 Blood 工具、库、cage、基准测试和学习资源列表。"
  }
 }

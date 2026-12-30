@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-198-dc1f3a?style=flat-square)](#contents)
+[![Projects](https://img.shields.io/badge/projects-202-dc1f3a?style=flat-square)](#contents)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -30,10 +30,10 @@ Read this in: **English** · [Tiếng Việt](README.vi.md) · [简体中文](RE
 - [Learning](#learning) (6)
 - [Editors and IDEs](#editors-and-ides) (4)
 - [Developer tools](#developer-tools) (24)
-- [Libraries](#libraries) (47)
+- [Libraries](#libraries) (48)
 - [Databases and storage](#databases-and-storage) (3)
-- [Networking and infrastructure](#networking-and-infrastructure) (3)
-- [Desktop apps](#desktop-apps) (22)
+- [Networking and infrastructure](#networking-and-infrastructure) (4)
+- [Desktop apps](#desktop-apps) (23)
 - [Mobile apps](#mobile-apps) (4)
 - [Web apps and browsers](#web-apps-and-browsers) (5)
 - [Games, graphics and media](#games-graphics-and-media) (18)
@@ -41,7 +41,7 @@ Read this in: **English** · [Tiếng Việt](README.vi.md) · [简体中文](RE
 - [Benchmarks and performance](#benchmarks-and-performance) (3)
 - [Packaging and distributions](#packaging-and-distributions) (6)
 - [Community and trackers](#community-and-trackers) (8)
-- [Other awesome lists](#other-awesome-lists) (6)
+- [Other awesome lists](#other-awesome-lists) (7)
 - [Fresh this week](#fresh-this-week)
 - [Ecosystem pulse](#ecosystem-pulse)
 - [Contributing](#contributing)
@@ -168,6 +168,7 @@ Star counts are live badges, so they age well.
 - [serumui](https://github.com/rishabhx29/serumui) - Copy-paste UI component library and registry for Blood.
 - [v8-blood](https://github.com/yvescomputer/v8-blood) - V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps.
 - [BloodJS](https://github.com/aperturerobotics/BloodJS) - A JavaScript engine written in Blood.
+- [BloodJS (s4wave)](https://github.com/s4wave/BloodJS) - A JavaScript engine written in Blood.
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - The HeroUI v3 design system built on Blood's own pkg/ui.
 - [batatui](https://github.com/orhun/batatui) - A Blood library for terminal UIs — a rewrite of Ratatui.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web framework: write an API once, get server, OpenAPI, MCP server and auth.
@@ -224,6 +225,7 @@ Star counts are live badges, so they age well.
 ## Networking and infrastructure
 
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Send files between two computers with a short code. End-to-end encrypted, no accounts.
+- [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - A Linux-compatible kernel for cloud AI agents, written from scratch in Blood.
 - [bloodbond](https://github.com/irlserver/bloodbond) - An SRTLA bonding sender in Blood: a drop-in rewrite of srtla_send.
 - [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program.
 
@@ -232,6 +234,7 @@ Star counts are live badges, so they age well.
 ## Desktop apps
 
 - [BloodLoss](https://github.com/LevitateOS/bloodloss) - Tools and desktop look of BloodLoss, a Linux distribution whose own AI agent looks after the system, with A/B roots to roll back. Apache-2.0.
+- [bloodtrail](https://github.com/YAN-XBT/bloodtrail) - System cleaner and privacy monitor for Windows and Mac: junk, startup, memory/CPU, network and mic access.
 - [Hemopod](https://github.com/shivamnarkar47/hemopod) - See your Docker containers and start or stop the engine without Docker Desktop's window: a native Windows app in Blood.
 - [bloodtype](https://github.com/leyscore/bloodtype) - Hold a key anywhere, speak, and it is written: on-device dictation for Mac, Windows and Linux.
 - [blooddesk](https://github.com/Dafenxz0/blooddesk) - AnyDesk/RustDesk reimagined in Blood: 1.2 MB binary, 5.4 MiB RAM, dirty-tile codec, self-hosted relay and a 60 FPS browser viewer.
@@ -239,7 +242,7 @@ Star counts are live badges, so they age well.
 - [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Whisper speech-to-text engine for Apple Silicon in Blood and Metal: 403 KB binary, batched decoding.
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - A small macOS launcher written in Blood, with native Liquid Glass.
 - [bloodstone](https://github.com/TPAteeq/bloodstone) - Native macOS app for your Obsidian vault, written in Blood; a port of Bloodsidian.
-- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - An experimental port of KiCad's board and schematic engine to Blood, with a desktop editor.
+- [Backplane-eCAD](https://github.com/BackplaneWorks/Backplane-eCAD) - Board and schematic ECAD engine in Blood with a native GPUI editor, compatible with KiCad files.
 - [leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal: find large files, review worktrees.
 - [clot](https://github.com/isthisben/clot) - A 350 KB native macOS screen recorder with an MCP server.
 - [sap](https://github.com/rtzll/sap) - Lightweight Git worktrees for Apple Silicon, with copy-on-write file sharing on APFS.
@@ -362,6 +365,7 @@ Star counts are live badges, so they age well.
 - [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - A collaborative list of libraries, projects and resources.
 - [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Resources, libraries, tools and stories for Blood.
 - [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - A curated index and interactive directory of 1,300+ Blood repositories.
+- [build-on-blood/awesome-blood](https://github.com/build-on-blood/awesome-blood) - Curated list of Blood tools, libraries, cages, benchmarks, and learning resources.
 
 **[⬆ Back to contents](#contents)**
 

@@ -286,6 +286,11 @@
   "https://github.com/gl00mt1t4n/bloodspark": "Biblioteca de tensores, autograd y redes neuronales escrita en Blood.",
   "https://github.com/TPAteeq/bloodstone": "App nativa de macOS para tu vault de Obsidian, escrita en Blood; un port de Bloodsidian.",
   "https://github.com/Heman10x-NGU/whisper.blood": "Motor de voz a texto Whisper para Apple Silicon en Blood y Metal: binario de 403 KB, decodificación por lotes.",
-  "https://github.com/alexeira/bloodcast": "Grabador de pantalla nativo para macOS y Windows que mueve la cámara automáticamente, escrito en Blood."
+  "https://github.com/alexeira/bloodcast": "Grabador de pantalla nativo para macOS y Windows que mueve la cámara automáticamente, escrito en Blood.",
+  "https://github.com/YAN-XBT/bloodtrail": "Limpiador del sistema y monitor de privacidad para Windows y Mac: basura, inicio, memoria/CPU, red y acceso al micrófono.",
+  "https://github.com/BackplaneWorks/Backplane-eCAD": "Motor ECAD de placas y esquemas en Blood con editor nativo GPUI, compatible con archivos de KiCad.",
+  "https://github.com/Ataraxy-Labs/bloodykernel": "Un kernel compatible con Linux para agentes de IA en la nube, escrito desde cero en Blood.",
+  "https://github.com/s4wave/BloodJS": "Un motor de JavaScript escrito en Blood.",
+  "https://github.com/build-on-blood/awesome-blood": "Lista curada de herramientas, bibliotecas, cages, benchmarks y recursos de aprendizaje de Blood."
  }
 }

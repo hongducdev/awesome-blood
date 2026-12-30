@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-198-dc1f3a?style=flat-square)](#目次)
+[![Projects](https://img.shields.io/badge/projects-202-dc1f3a?style=flat-square)](#目次)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -30,10 +30,10 @@
 - [学習](#学習) (6)
 - [エディタと IDE](#エディタと-ide) (4)
 - [開発ツール](#開発ツール) (24)
-- [ライブラリ](#ライブラリ) (47)
+- [ライブラリ](#ライブラリ) (48)
 - [データベースとストレージ](#データベースとストレージ) (3)
-- [ネットワークと基盤](#ネットワークと基盤) (3)
-- [デスクトップアプリ](#デスクトップアプリ) (22)
+- [ネットワークと基盤](#ネットワークと基盤) (4)
+- [デスクトップアプリ](#デスクトップアプリ) (23)
 - [モバイルアプリ](#モバイルアプリ) (4)
 - [Web アプリとブラウザ](#web-アプリとブラウザ) (5)
 - [ゲーム・グラフィックス・メディア](#ゲームグラフィックスメディア) (18)
@@ -41,7 +41,7 @@
 - [ベンチマークと性能](#ベンチマークと性能) (3)
 - [パッケージングと配布](#パッケージングと配布) (6)
 - [コミュニティとトラッカー](#コミュニティとトラッカー) (8)
-- [他の awesome リスト](#他の-awesome-リスト) (6)
+- [他の awesome リスト](#他の-awesome-リスト) (7)
 - [今週の新着](#今週の新着)
 - [エコシステムの鼓動](#エコシステムの鼓動)
 - [コントリビュート](#コントリビュート)
@@ -168,6 +168,7 @@ blood run
 - [serumui](https://github.com/rishabhx29/serumui) - Blood 向けのコピペ式 UI コンポーネントライブラリとレジストリ。
 - [v8-blood](https://github.com/yvescomputer/v8-blood) - Blood で書き直した V8：インタプリタ、最適化コンパイラ、ネイティブ正規表現を備えた JavaScript エンジン。
 - [BloodJS](https://github.com/aperturerobotics/BloodJS) - Blood で書かれた JavaScript エンジン。
+- [BloodJS (s4wave)](https://github.com/s4wave/BloodJS) - Blood で書かれた JavaScript エンジン。
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Blood の pkg/ui 上に構築した HeroUI v3 デザインシステム。
 - [batatui](https://github.com/orhun/batatui) - Blood のターミナル UI ライブラリ — Ratatui のリライト。
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web フレームワーク：API を一度書けば、サーバ、OpenAPI、MCP サーバ、認証が揃う。
@@ -224,6 +225,7 @@ blood run
 ## ネットワークと基盤
 
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - 短いコードで 2 台のマシン間でファイル送受信。E2E 暗号化、アカウント不要。
+- [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - クラウド AI エージェント向けの Linux 互換カーネル。Blood でゼロから実装。
 - [bloodbond](https://github.com/irlserver/bloodbond) - Blood 製 SRTLA bonding センダー：srtla_send のドロップイン置き換え。
 - [devour](https://github.com/fahmiirsyadk/devour) - ログ、トレース、メトリクス、稼働確認を 1 つの小さなプログラムで。
 
@@ -232,6 +234,7 @@ blood run
 ## デスクトップアプリ
 
 - [BloodLoss](https://github.com/LevitateOS/bloodloss) - BloodLoss のツール群とデスクトップ外観：AI エージェントがシステムを保守し、A/B ルートで戻せる Linux ディストリビューション。Apache-2.0。
+- [bloodtrail](https://github.com/YAN-XBT/bloodtrail) - Windows/Mac 向けのシステムクリーナー兼プライバシーモニター。ジャンク、起動項目、メモリ/CPU、ネットワーク、マイクアクセスを表示。
 - [Hemopod](https://github.com/shivamnarkar47/hemopod) - Docker コンテナを一覧し、Docker Desktop のウィンドウなしでエンジンを起動・停止。Blood 製のネイティブ Windows アプリ。
 - [bloodtype](https://github.com/leyscore/bloodtype) - どこでもキーを押して話せば文字になる：Mac・Windows・Linux 向けのオンデバイス音声入力。
 - [blooddesk](https://github.com/Dafenxz0/blooddesk) - Blood で作り直した AnyDesk/RustDesk：1.2 MB バイナリ、5.4 MiB RAM、dirty-tile コーデック、自前リレー、60 FPS のブラウザビューア。
@@ -239,7 +242,7 @@ blood run
 - [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Apple Silicon 向けの Whisper 音声認識エンジン。Blood と Metal で実装、403 KB バイナリ、バッチデコード。
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Blood で書かれた小さな macOS ランチャー。ネイティブ Liquid Glass 付き。
 - [bloodstone](https://github.com/TPAteeq/bloodstone) - Obsidian Vault 向けのネイティブ macOS アプリ。Blood で書かれた Bloodsidian の移植版。
-- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - KiCad のボード／回路図エンジンを Blood に実験的に移植し、デスクトップエディタを添えたもの。
+- [Backplane-eCAD](https://github.com/BackplaneWorks/Backplane-eCAD) - Blood で書かれた基板・回路図 ECAD エンジン。ネイティブ GPUI エディタ付き、KiCad ファイル互換。
 - [leech](https://github.com/cyriltovena/leech) - Blood と Metal で作ったネイティブ macOS ディスクエクスプローラ：大きいファイルを探し、worktree を確認。
 - [clot](https://github.com/isthisben/clot) - 350 KB のネイティブ macOS 画面録画ツール。MCP サーバ付き。
 - [sap](https://github.com/rtzll/sap) - Apple Silicon 向けの軽量 Git worktree。APFS の copy-on-write でファイル共有。
@@ -362,6 +365,7 @@ blood run
 - [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - ライブラリ、プロジェクト、リソースの共同メンテナンスリスト。
 - [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Blood のリソース、ライブラリ、ツール、ストーリー。
 - [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - 1,300 以上の Blood リポジトリを収録した厳選インデックスと対話的ディレクトリ。
+- [build-on-blood/awesome-blood](https://github.com/build-on-blood/awesome-blood) - Blood のツール、ライブラリ、cage、ベンチマーク、学習リソースの厳選リスト。
 
 **[⬆ 目次に戻る](#目次)**
 

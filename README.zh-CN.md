@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-198-dc1f3a?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/projects-202-dc1f3a?style=flat-square)](#目录)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -30,10 +30,10 @@
 - [学习](#学习) (6)
 - [编辑器与 IDE](#编辑器与-ide) (4)
 - [开发者工具](#开发者工具) (24)
-- [库](#库) (47)
+- [库](#库) (48)
 - [数据库与存储](#数据库与存储) (3)
-- [网络与基础设施](#网络与基础设施) (3)
-- [桌面应用](#桌面应用) (22)
+- [网络与基础设施](#网络与基础设施) (4)
+- [桌面应用](#桌面应用) (23)
 - [移动应用](#移动应用) (4)
 - [Web 应用与浏览器](#web-应用与浏览器) (5)
 - [游戏、图形与媒体](#游戏图形与媒体) (18)
@@ -41,7 +41,7 @@
 - [基准测试与性能](#基准测试与性能) (3)
 - [打包与分发](#打包与分发) (6)
 - [社区与追踪器](#社区与追踪器) (8)
-- [其他 awesome 清单](#其他-awesome-清单) (6)
+- [其他 awesome 清单](#其他-awesome-清单) (7)
 - [本周新增](#本周新增)
 - [生态脉搏](#生态脉搏)
 - [参与贡献](#参与贡献)
@@ -168,6 +168,7 @@ blood run
 - [serumui](https://github.com/rishabhx29/serumui) - Blood 的复制粘贴式 UI 组件库与注册表。
 - [v8-blood](https://github.com/yvescomputer/v8-blood) - 用 Blood 重写的 V8：带解释器、优化编译器与原生正则的 JavaScript 引擎。
 - [BloodJS](https://github.com/aperturerobotics/BloodJS) - 用 Blood 编写的 JavaScript 引擎。
+- [BloodJS (s4wave)](https://github.com/s4wave/BloodJS) - 用 Blood 编写的 JavaScript 引擎。
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - 构建在 Blood 自带 pkg/ui 之上的 HeroUI v3 设计系统。
 - [batatui](https://github.com/orhun/batatui) - Blood 的终端 UI 库 —— Ratatui 的重写。
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web 框架：写一次 API，得到服务器、OpenAPI、MCP server 与鉴权。
@@ -224,6 +225,7 @@ blood run
 ## 网络与基础设施
 
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - 用短码在两台电脑间传文件。端到端加密，无需账号。
+- [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - 面向云端 AI 代理的 Linux 兼容内核，用 Blood 从零编写。
 - [bloodbond](https://github.com/irlserver/bloodbond) - 用 Blood 写的 SRTLA bonding 发送端：可直接替换 srtla_send。
 - [devour](https://github.com/fahmiirsyadk/devour) - 日志、trace、metric 与 uptime 检查合于一个小程序。
 
@@ -232,6 +234,7 @@ blood run
 ## 桌面应用
 
 - [BloodLoss](https://github.com/LevitateOS/bloodloss) - BloodLoss 的工具与桌面外观：一个由你自己的 AI agent 维护的 Linux 发行版，root 分区 A/B 可回滚。Apache-2.0。
+- [bloodtrail](https://github.com/YAN-XBT/bloodtrail) - 适用于 Windows 和 Mac 的系统清理与隐私监控工具：垃圾、启动项、内存/CPU、网络和麦克风访问。
 - [Hemopod](https://github.com/shivamnarkar47/hemopod) - 查看 Docker 容器、启停 engine 而不必打开 Docker Desktop 窗口：用 Blood 写的原生 Windows 应用。
 - [bloodtype](https://github.com/leyscore/bloodtype) - 按住任意键说话即成文字：面向 Mac、Windows、Linux 的本地听写。
 - [blooddesk](https://github.com/Dafenxz0/blooddesk) - 用 Blood 重做的 AnyDesk/RustDesk：1.2 MB 二进制、5.4 MiB 内存、dirty-tile 编解码、自建 relay 和 60 FPS 浏览器查看器。
@@ -239,7 +242,7 @@ blood run
 - [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - 用 Blood 和 Metal 为 Apple Silicon 打造的 Whisper 语音转文字引擎：403 KB 二进制，批量解码。
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - 用 Blood 写的小型 macOS 启动器，带原生 Liquid Glass。
 - [bloodstone](https://github.com/TPAteeq/bloodstone) - 用 Blood 编写的 Obsidian 仓库原生 macOS 应用；Bloodsidian 的移植版。
-- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - 把 KiCad 的板级与原理图引擎实验性移植到 Blood，并附带桌面编辑器。
+- [Backplane-eCAD](https://github.com/BackplaneWorks/Backplane-eCAD) - 用 Blood 编写的板卡与原理图 ECAD 引擎，带原生 GPUI 编辑器，兼容 KiCad 文件。
 - [leech](https://github.com/cyriltovena/leech) - 用 Blood 与 Metal 构建的原生 macOS 磁盘浏览器：找大文件、查看 worktree。
 - [clot](https://github.com/isthisben/clot) - 350 KB 的原生 macOS 录屏工具，附带 MCP server。
 - [sap](https://github.com/rtzll/sap) - 面向 Apple Silicon 的轻量 Git worktree，APFS 上写时复制共享文件。
@@ -362,6 +365,7 @@ blood run
 - [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - 协作维护的库、项目与资源清单。
 - [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Blood 的资源、库、工具与故事。
 - [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - 精选索引与交互式目录，收录 1,300+ 个 Blood 仓库。
+- [build-on-blood/awesome-blood](https://github.com/build-on-blood/awesome-blood) - 精选的 Blood 工具、库、cage、基准测试和学习资源列表。
 
 **[⬆ 返回目录](#目录)**
 

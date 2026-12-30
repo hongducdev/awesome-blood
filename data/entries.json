@@ -30,7 +30,7 @@
    "key": "libraries",
    "en": "Libraries",
    "vi": "Thư viện",
-   "count": 47
+   "count": 48
   },
   {
    "key": "db",
@@ -42,13 +42,13 @@
    "key": "net",
    "en": "Networking & infrastructure",
    "vi": "Mạng & hạ tầng",
-   "count": 3
+   "count": 4
   },
   {
    "key": "desktop",
    "en": "Apps — desktop",
    "vi": "App — desktop",
-   "count": 22
+   "count": 23
   },
   {
    "key": "mobile",
@@ -96,7 +96,7 @@
    "key": "other",
    "en": "Other awesome lists",
    "vi": "Các list awesome khác",
-   "count": 6
+   "count": 7
   }
  ],
  "entries": [
@@ -514,6 +514,13 @@
    "section": "libraries"
   },
   {
+   "name": "BloodJS (s4wave)",
+   "url": "https://github.com/s4wave/BloodJS",
+   "en": "A JavaScript engine written in Blood.",
+   "vi": "Engine JavaScript viết bằng Blood.",
+   "section": "libraries"
+  },
+  {
    "name": "BloodHeroUI",
    "url": "https://github.com/Porabuild/BloodHeroUI",
    "en": "The HeroUI v3 design system built on Blood's own pkg/ui.",
@@ -836,6 +843,13 @@
    "section": "net"
   },
   {
+   "name": "bloodykernel",
+   "url": "https://github.com/Ataraxy-Labs/bloodykernel",
+   "en": "A Linux-compatible kernel for cloud AI agents, written from scratch in Blood.",
+   "vi": "Kernel tương thích Linux cho AI agent trên cloud, viết từ đầu bằng Blood.",
+   "section": "net"
+  },
+  {
    "name": "bloodbond",
    "url": "https://github.com/irlserver/bloodbond",
    "en": "An SRTLA bonding sender in Blood: a drop-in rewrite of srtla_send.",
@@ -854,6 +868,13 @@
    "url": "https://github.com/LevitateOS/bloodloss",
    "en": "Tools and desktop look of BloodLoss, a Linux distribution whose own AI agent looks after the system, with A/B roots to roll back. Apache-2.0.",
    "vi": "Bộ công cụ và giao diện desktop của BloodLoss, bản Linux để agent AI tự bảo trì hệ thống, có root A/B để quay lại. Apache-2.0.",
+   "section": "desktop"
+  },
+  {
+   "name": "bloodtrail",
+   "url": "https://github.com/YAN-XBT/bloodtrail",
+   "en": "System cleaner and privacy monitor for Windows and Mac: junk, startup, memory/CPU, network and mic access.",
+   "vi": "Dọn rác và giám sát riêng tư cho Windows/Mac: rác, startup, RAM/CPU, mạng và truy cập mic.",
    "section": "desktop"
   },
   {
@@ -906,10 +927,10 @@
    "section": "desktop"
   },
   {
-   "name": "kicad-blood",
-   "url": "https://github.com/BackplaneWorks/kicad-blood",
-   "en": "An experimental port of KiCad's board and schematic engine to Blood, with a desktop editor.",
-   "vi": "Bản port thử nghiệm engine board/schematic của KiCad sang Blood, kèm editor desktop.",
+   "name": "Backplane-eCAD",
+   "url": "https://github.com/BackplaneWorks/Backplane-eCAD",
+   "en": "Board and schematic ECAD engine in Blood with a native GPUI editor, compatible with KiCad files.",
+   "vi": "Engine ECAD board/schematic bằng Blood với editor GPUI native, tương thích file KiCad.",
    "section": "desktop"
   },
   {
@@ -1484,6 +1505,13 @@
    "url": "https://github.com/TechDev009/awesome-blood",
    "en": "A curated index and interactive directory of 1,300+ Blood repositories.",
    "vi": "Index và directory tương tác cho hơn 1.300 repo Blood.",
+   "section": "other"
+  },
+  {
+   "name": "build-on-blood/awesome-blood",
+   "url": "https://github.com/build-on-blood/awesome-blood",
+   "en": "Curated list of Blood tools, libraries, cages, benchmarks, and learning resources.",
+   "vi": "Danh sách chọn lọc tool, thư viện, cage, benchmark và tài nguyên học Blood.",
    "section": "other"
   }
  ]

@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-198-dc1f3a?style=flat-square)](#contenido)
+[![Projects](https://img.shields.io/badge/projects-202-dc1f3a?style=flat-square)](#contenido)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -30,10 +30,10 @@ Otros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简体
 - [Aprendizaje](#aprendizaje) (6)
 - [Editores e IDE](#editores-e-ide) (4)
 - [Herramientas de desarrollo](#herramientas-de-desarrollo) (24)
-- [Bibliotecas](#bibliotecas) (47)
+- [Bibliotecas](#bibliotecas) (48)
 - [Bases de datos y almacenamiento](#bases-de-datos-y-almacenamiento) (3)
-- [Redes e infraestructura](#redes-e-infraestructura) (3)
-- [Aplicaciones de escritorio](#aplicaciones-de-escritorio) (22)
+- [Redes e infraestructura](#redes-e-infraestructura) (4)
+- [Aplicaciones de escritorio](#aplicaciones-de-escritorio) (23)
 - [Aplicaciones móviles](#aplicaciones-móviles) (4)
 - [Aplicaciones web y navegadores](#aplicaciones-web-y-navegadores) (5)
 - [Juegos, gráficos y medios](#juegos-gráficos-y-medios) (18)
@@ -41,7 +41,7 @@ Otros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简体
 - [Benchmarks y rendimiento](#benchmarks-y-rendimiento) (3)
 - [Empaquetado y distribuciones](#empaquetado-y-distribuciones) (6)
 - [Comunidad y rastreadores](#comunidad-y-rastreadores) (8)
-- [Otras listas awesome](#otras-listas-awesome) (6)
+- [Otras listas awesome](#otras-listas-awesome) (7)
 - [Novedades de la semana](#novedades-de-la-semana)
 - [Pulso del ecosistema](#pulso-del-ecosistema)
 - [Contribuir](#contribuir)
@@ -168,6 +168,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 - [serumui](https://github.com/rishabhx29/serumui) - Biblioteca y registro de componentes UI para copiar y pegar en Blood.
 - [v8-blood](https://github.com/yvescomputer/v8-blood) - V8 reescrito en Blood: un motor de JavaScript con intérprete, compilador optimizador y regexps nativas.
 - [BloodJS](https://github.com/aperturerobotics/BloodJS) - Un motor de JavaScript escrito en Blood.
+- [BloodJS (s4wave)](https://github.com/s4wave/BloodJS) - Un motor de JavaScript escrito en Blood.
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - El sistema de diseño HeroUI v3 construido sobre el pkg/ui de Blood.
 - [batatui](https://github.com/orhun/batatui) - Una biblioteca Blood para interfaces de terminal: reescritura de Ratatui.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Framework web: escribe una API una vez y obtén servidor, OpenAPI, servidor MCP y autenticación.
@@ -224,6 +225,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 ## Redes e infraestructura
 
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Envía archivos entre dos ordenadores con un código corto. Cifrado de extremo a extremo y sin cuentas.
+- [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - Un kernel compatible con Linux para agentes de IA en la nube, escrito desde cero en Blood.
 - [bloodbond](https://github.com/irlserver/bloodbond) - Un emisor SRTLA bonding en Blood: reescritura directa de srtla_send.
 - [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, métricas y comprobaciones de uptime en un solo programa pequeño.
 
@@ -232,6 +234,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 ## Aplicaciones de escritorio
 
 - [BloodLoss](https://github.com/LevitateOS/bloodloss) - Las herramientas y el aspecto de escritorio de BloodLoss, una distribución Linux que tu agente de IA mantiene, con raíces A/B para volver atrás. Apache-2.0.
+- [bloodtrail](https://github.com/YAN-XBT/bloodtrail) - Limpiador del sistema y monitor de privacidad para Windows y Mac: basura, inicio, memoria/CPU, red y acceso al micrófono.
 - [Hemopod](https://github.com/shivamnarkar47/hemopod) - Ve tus contenedores Docker y arranca o para el engine sin la ventana de Docker Desktop: app nativa de Windows en Blood.
 - [bloodtype](https://github.com/leyscore/bloodtype) - Mantén una tecla, habla y queda escrito: dictado en el dispositivo para Mac, Windows y Linux.
 - [blooddesk](https://github.com/Dafenxz0/blooddesk) - AnyDesk/RustDesk repensado en Blood: binario de 1,2 MB, 5,4 MiB de RAM, códec dirty-tile, relay propio y visor de 60 FPS en el navegador.
@@ -239,7 +242,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 - [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Motor de voz a texto Whisper para Apple Silicon en Blood y Metal: binario de 403 KB, decodificación por lotes.
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Un pequeño lanzador de macOS escrito en Blood, con Liquid Glass nativo.
 - [bloodstone](https://github.com/TPAteeq/bloodstone) - App nativa de macOS para tu vault de Obsidian, escrita en Blood; un port de Bloodsidian.
-- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - Un port experimental del motor de placas y esquemas de KiCad a Blood, con un editor de escritorio.
+- [Backplane-eCAD](https://github.com/BackplaneWorks/Backplane-eCAD) - Motor ECAD de placas y esquemas en Blood con editor nativo GPUI, compatible con archivos de KiCad.
 - [leech](https://github.com/cyriltovena/leech) - Un explorador de disco nativo de macOS hecho con Blood y Metal: encuentra archivos grandes y revisa worktrees.
 - [clot](https://github.com/isthisben/clot) - Un grabador de pantalla nativo de macOS de 350 KB con servidor MCP.
 - [sap](https://github.com/rtzll/sap) - Git worktrees ligeros para Apple Silicon, con archivos compartidos copy-on-write en APFS.
@@ -362,6 +365,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 - [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - Una lista colaborativa de bibliotecas, proyectos y recursos.
 - [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Recursos, bibliotecas, herramientas e historias sobre Blood.
 - [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - Un índice curado y un directorio interactivo con más de 1.300 repositorios Blood.
+- [build-on-blood/awesome-blood](https://github.com/build-on-blood/awesome-blood) - Lista curada de herramientas, bibliotecas, cages, benchmarks y recursos de aprendizaje de Blood.
 
 **[⬆ Volver al contenido](#contenido)**
 

@@ -148,6 +148,7 @@
   "https://github.com/rishabhx29/serumui": "Copy-paste UI component library and registry for Blood.",
   "https://github.com/yvescomputer/v8-blood": "V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps.",
   "https://github.com/aperturerobotics/BloodJS": "A JavaScript engine written in Blood.",
+  "https://github.com/s4wave/BloodJS": "A JavaScript engine written in Blood.",
   "https://github.com/Porabuild/BloodHeroUI": "The HeroUI v3 design system built on Blood's own pkg/ui.",
   "https://github.com/orhun/batatui": "A Blood library for terminal UIs — a rewrite of Ratatui.",
   "https://github.com/tunnckoCoreHQ/hyper-blood": "Web framework: write an API once, get server, OpenAPI, MCP server and auth.",
@@ -194,9 +195,11 @@
   "https://github.com/SnaetWarre/pulse": "A Redis-compatible in-memory store, written in Blood.",
   "https://github.com/nicosuave/iceblood": "An Iceberg-native OLAP engine compatible with the DuckDB SQL dialect.",
   "https://github.com/robzilla1738/blood-transfusion": "Send files between two computers with a short code. End-to-end encrypted, no accounts.",
+  "https://github.com/Ataraxy-Labs/bloodykernel": "A Linux-compatible kernel for cloud AI agents, written from scratch in Blood.",
   "https://github.com/irlserver/bloodbond": "An SRTLA bonding sender in Blood: a drop-in rewrite of srtla_send.",
   "https://github.com/fahmiirsyadk/devour": "Logs, traces, metrics and uptime checks in one small program.",
   "https://github.com/LevitateOS/bloodloss": "Tools and desktop look of BloodLoss, a Linux distribution whose own AI agent looks after the system, with A/B roots to roll back. Apache-2.0.",
+  "https://github.com/YAN-XBT/bloodtrail": "System cleaner and privacy monitor for Windows and Mac: junk, startup, memory/CPU, network and mic access.",
   "https://github.com/shivamnarkar47/hemopod": "See your Docker containers and start or stop the engine without Docker Desktop's window: a native Windows app in Blood.",
   "https://github.com/leyscore/bloodtype": "Hold a key anywhere, speak, and it is written: on-device dictation for Mac, Windows and Linux.",
   "https://github.com/Dafenxz0/blooddesk": "AnyDesk/RustDesk reimagined in Blood: 1.2 MB binary, 5.4 MiB RAM, dirty-tile codec, self-hosted relay and a 60 FPS browser viewer.",
@@ -204,7 +207,7 @@
   "https://github.com/Heman10x-NGU/whisper.blood": "Whisper speech-to-text engine for Apple Silicon in Blood and Metal: 403 KB binary, batched decoding.",
   "https://github.com/ChloeVPin/Bloodcast": "A small macOS launcher written in Blood, with native Liquid Glass.",
   "https://github.com/TPAteeq/bloodstone": "Native macOS app for your Obsidian vault, written in Blood; a port of Bloodsidian.",
-  "https://github.com/BackplaneWorks/kicad-blood": "An experimental port of KiCad's board and schematic engine to Blood, with a desktop editor.",
+  "https://github.com/BackplaneWorks/Backplane-eCAD": "Board and schematic ECAD engine in Blood with a native GPUI editor, compatible with KiCad files.",
   "https://github.com/cyriltovena/leech": "A native macOS disk explorer built with Blood and Metal: find large files, review worktrees.",
   "https://github.com/isthisben/clot": "A 350 KB native macOS screen recorder with an MCP server.",
   "https://github.com/rtzll/sap": "Lightweight Git worktrees for Apple Silicon, with copy-on-write file sharing on APFS.",
@@ -286,6 +289,7 @@
   "https://github.com/ExtraBinoss/awesome-blood": "A very large auto-collected index of apps built with Blood.",
   "https://github.com/rbobillot/awesome-blood": "A collaborative list of libraries, projects and resources.",
   "https://github.com/Ucok23/awesome-blood": "Resources, libraries, tools and stories for Blood.",
-  "https://github.com/TechDev009/awesome-blood": "A curated index and interactive directory of 1,300+ Blood repositories."
+  "https://github.com/TechDev009/awesome-blood": "A curated index and interactive directory of 1,300+ Blood repositories.",
+  "https://github.com/build-on-blood/awesome-blood": "Curated list of Blood tools, libraries, cages, benchmarks, and learning resources."
  }
 }

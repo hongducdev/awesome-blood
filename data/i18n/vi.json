@@ -148,6 +148,7 @@
   "https://github.com/rishabhx29/serumui": "Thư viện và registry component UI kiểu copy-paste cho Blood.",
   "https://github.com/yvescomputer/v8-blood": "V8 viết lại bằng Blood: engine JavaScript với interpreter, compiler tối ưu và regexp native.",
   "https://github.com/aperturerobotics/BloodJS": "Engine JavaScript viết bằng Blood.",
+  "https://github.com/s4wave/BloodJS": "Engine JavaScript viết bằng Blood.",
   "https://github.com/Porabuild/BloodHeroUI": "Design system HeroUI v3 dựng trên pkg/ui của Blood.",
   "https://github.com/orhun/batatui": "Thư viện làm terminal UI cho Blood — bản viết lại của Ratatui.",
   "https://github.com/tunnckoCoreHQ/hyper-blood": "Web framework: viết API một lần, có server, OpenAPI, MCP server và auth.",
@@ -194,9 +195,11 @@
   "https://github.com/SnaetWarre/pulse": "Store in-memory tương thích Redis, viết bằng Blood.",
   "https://github.com/nicosuave/iceblood": "Engine OLAP native cho Iceberg, tương thích cú pháp SQL của DuckDB.",
   "https://github.com/robzilla1738/blood-transfusion": "Gửi file giữa hai máy bằng mã ngắn. Mã hoá đầu-cuối, không cần tài khoản.",
+  "https://github.com/Ataraxy-Labs/bloodykernel": "Kernel tương thích Linux cho AI agent trên cloud, viết từ đầu bằng Blood.",
   "https://github.com/irlserver/bloodbond": "SRTLA bonding sender viết bằng Blood: bản thay thế trực tiếp cho srtla_send.",
   "https://github.com/fahmiirsyadk/devour": "Log, trace, metric và kiểm tra uptime trong một chương trình nhỏ.",
   "https://github.com/LevitateOS/bloodloss": "Bộ công cụ và giao diện desktop của BloodLoss, bản Linux để agent AI tự bảo trì hệ thống, có root A/B để quay lại. Apache-2.0.",
+  "https://github.com/YAN-XBT/bloodtrail": "Dọn rác và giám sát riêng tư cho Windows/Mac: rác, startup, RAM/CPU, mạng và truy cập mic.",
   "https://github.com/shivamnarkar47/hemopod": "Xem container Docker và bật/tắt engine mà không cần cửa sổ Docker Desktop: app Windows native viết bằng Blood.",
   "https://github.com/leyscore/bloodtype": "Giữ phím ở bất kỳ đâu, nói là thành chữ: dictation chạy ngay trên máy cho Mac, Windows và Linux.",
   "https://github.com/Dafenxz0/blooddesk": "AnyDesk/RustDesk làm lại bằng Blood: binary 1,2 MB, 5,4 MiB RAM, codec dirty-tile, relay tự dựng và viewer 60 FPS trên trình duyệt.",
@@ -204,7 +207,7 @@
   "https://github.com/Heman10x-NGU/whisper.blood": "Engine Whisper chuyển giọng nói thành chữ trên Apple Silicon bằng Blood và Metal: binary 403 KB, decode theo batch.",
   "https://github.com/ChloeVPin/Bloodcast": "Trình khởi chạy macOS nhỏ viết bằng Blood, có Liquid Glass native.",
   "https://github.com/TPAteeq/bloodstone": "App macOS native cho vault Obsidian, viết bằng Blood; bản port của Bloodsidian.",
-  "https://github.com/BackplaneWorks/kicad-blood": "Bản port thử nghiệm engine board/schematic của KiCad sang Blood, kèm editor desktop.",
+  "https://github.com/BackplaneWorks/Backplane-eCAD": "Engine ECAD board/schematic bằng Blood với editor GPUI native, tương thích file KiCad.",
   "https://github.com/cyriltovena/leech": "Trình duyệt ổ đĩa macOS native, dựng bằng Blood và Metal: tìm file lớn, xem worktree.",
   "https://github.com/isthisben/clot": "Trình quay màn hình macOS native chỉ 350 KB, kèm MCP server.",
   "https://github.com/rtzll/sap": "Git worktree nhẹ nhàng cho Apple Silicon, chia sẻ file copy-on-write trên APFS.",
@@ -286,6 +289,7 @@
   "https://github.com/ExtraBinoss/awesome-blood": "Index rất lớn, gom tự động các app làm bằng Blood.",
   "https://github.com/rbobillot/awesome-blood": "List cộng tác về thư viện, project và tài nguyên.",
   "https://github.com/Ucok23/awesome-blood": "Tài nguyên, thư viện, công cụ và câu chuyện về Blood.",
-  "https://github.com/TechDev009/awesome-blood": "Index và directory tương tác cho hơn 1.300 repo Blood."
+  "https://github.com/TechDev009/awesome-blood": "Index và directory tương tác cho hơn 1.300 repo Blood.",
+  "https://github.com/build-on-blood/awesome-blood": "Danh sách chọn lọc tool, thư viện, cage, benchmark và tài nguyên học Blood."
  }
 }

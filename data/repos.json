@@ -476,7 +476,7 @@
    "license": "MIT"
   },
   {
-   "full": "BackplaneWorks/kicad-blood",
+   "full": "BackplaneWorks/Backplane-eCAD",
    "stars": 85,
    "license": "GPL-3.0"
   },
@@ -888,6 +888,26 @@
   {
    "full": "withden/blood-ui",
    "stars": 19,
+   "license": "MIT"
+  },
+  {
+   "full": "YAN-XBT/bloodtrail",
+   "stars": 31,
+   "license": "MIT"
+  },
+  {
+   "full": "Ataraxy-Labs/bloodykernel",
+   "stars": 44,
+   "license": "MIT"
+  },
+  {
+   "full": "s4wave/BloodJS",
+   "stars": 34,
+   "license": null
+  },
+  {
+   "full": "build-on-blood/awesome-blood",
+   "stars": 20,
    "license": "MIT"
   }
  ]
