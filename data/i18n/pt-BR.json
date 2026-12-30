@@ -277,6 +277,15 @@
   "https://github.com/dodyg/sangue-xml": "Parser e writer de XML 1.0 compatível com a especificação, com suporte a namespaces.",
   "https://github.com/undetectedlabs/blood-browser-stealth": "Fork do Blood Browser que imita o Chrome 159 na camada TLS/HTTP2/fingerprint, para usar com Playwright/Puppeteer via CDP.",
   "https://github.com/ilyasakin/bloodpdf": "Motor de HTML5/CSS3 para PDF 1.7 em Blood, compilado para Wasm sem imports do host.",
-  "https://github.com/LevitateOS/bloodloss": "As ferramentas e o visual de desktop do BloodLoss, uma distribuição Linux que o seu agente de IA mantém, com raízes A/B para voltar atrás. Apache-2.0."
+  "https://github.com/LevitateOS/bloodloss": "As ferramentas e o visual de desktop do BloodLoss, uma distribuição Linux que o seu agente de IA mantém, com raízes A/B para voltar atrás. Apache-2.0.",
+  "https://github.com/Robby56962354/ichr": "Um editor de código pequeno para Blood no Windows e Linux.",
+  "https://github.com/nazeeh111/blood-anything": "Transpila hot paths de Python/JS/TS/Rust/Go/C/C++/Ruby/Bash para Blood, com CLI e servidor MCP.",
+  "https://github.com/withden/blood-ui": "Componentes de UI de copiar e colar para Blood, com um registro que agentes de código podem usar.",
+  "https://github.com/aperturerobotics/BloodJS": "Um motor JavaScript escrito em Blood.",
+  "https://github.com/amragaey/blust": "Framework web pequeno para Blood: roteamento, middleware e plugins de auth/JWT/sessão/TLS.",
+  "https://github.com/gl00mt1t4n/bloodspark": "Biblioteca de tensores, autograd e redes neurais escrita em Blood.",
+  "https://github.com/TPAteeq/bloodstone": "App nativo de macOS para seu vault do Obsidian, escrito em Blood; um port do Bloodsidian.",
+  "https://github.com/Heman10x-NGU/whisper.blood": "Motor de fala para texto Whisper para Apple Silicon em Blood e Metal: binário de 403 KB, decodificação em lote.",
+  "https://github.com/alexeira/bloodcast": "Gravador de tela nativo para macOS e Windows que move a câmera automaticamente, escrito em Blood."
  }
 }

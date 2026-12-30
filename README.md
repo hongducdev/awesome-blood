@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-189-dc1f3a?style=flat-square)](#contents)
+[![Projects](https://img.shields.io/badge/projects-198-dc1f3a?style=flat-square)](#contents)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -28,12 +28,12 @@ Read this in: **English** · [Tiếng Việt](README.vi.md) · [简体中文](RE
 - [Notable right now](#notable-right-now)
 - [Official (Anomaly)](#official-anomaly) (20)
 - [Learning](#learning) (6)
-- [Editors and IDEs](#editors-and-ides) (3)
-- [Developer tools](#developer-tools) (23)
-- [Libraries](#libraries) (43)
+- [Editors and IDEs](#editors-and-ides) (4)
+- [Developer tools](#developer-tools) (24)
+- [Libraries](#libraries) (47)
 - [Databases and storage](#databases-and-storage) (3)
 - [Networking and infrastructure](#networking-and-infrastructure) (3)
-- [Desktop apps](#desktop-apps) (19)
+- [Desktop apps](#desktop-apps) (22)
 - [Mobile apps](#mobile-apps) (4)
 - [Web apps and browsers](#web-apps-and-browsers) (5)
 - [Games, graphics and media](#games-graphics-and-media) (18)
@@ -89,246 +89,255 @@ Star counts are live badges, so they age well.
 
 ## Official (Anomaly)
 
-- [Blood](https://github.com/anomalyco/blood) - The language: compiler, standard library, first-party packages and apps. MIT. · ★ 23.2k · MIT
+- [Blood](https://github.com/anomalyco/blood) - The language: compiler, standard library, first-party packages and apps. MIT.
 - [blood-lang.org](https://blood-lang.org) - Official site: install, benchmarks against ripgrep, jq and Zig, and the pitch.
-- [Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - The official guide to syntax, ownership, effects, services and packages. · ★ 23.2k · MIT
-- [Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Small runnable programs that ship with the compiler. · ★ 23.2k · MIT
-- [blood guide](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Built into the CLI: `blood guide` explains the language, `blood guide std` the standard library. · ★ 23.2k · MIT
-- [Skills for coding agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Agent-facing instructions (plus references) the maintainers give their own coding agents. · ★ 23.2k · MIT
+- [Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - The official guide to syntax, ownership, effects, services and packages.
+- [Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Small runnable programs that ship with the compiler.
+- [blood guide](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Built into the CLI: `blood guide` explains the language, `blood guide std` the standard library.
+- [Skills for coding agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Agent-facing instructions (plus references) the maintainers give their own coding agents.
 - [llms.txt](https://blood-lang.org/llms.txt) - One-file onboarding for LLMs: install, editors, checked examples.
 - [Changelog](https://blood-lang.org/changelog) - Release notes; the language still breaks between versions (pre-alpha).
-- [Releases](https://github.com/anomalyco/blood/releases) - Prebuilt compilers for macOS (Apple Silicon), Linux x86-64/arm64, and Windows (experimental). · ★ 23.2k · MIT
-- [Windows bootstrap guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md) - How the experimental Windows toolchain is put together. · ★ 23.2k · MIT
-- [bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood. · ★ 6.8k · MIT
-- [blood-watch](https://github.com/anomalyco/blood-watch) - Tracks public Blood repositories: counts, diffs, charts, CSV/JSON downloads. Written in Blood. · ★ 36 · MIT
-- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - Reproducible, zero-unsafe benchmarks against Rust, C, C++, Go, Zig and Rattle. · ★ 37 · MIT
-- [thorn](https://github.com/anomalyco/thorn) - Package manager and build system with JavaScript recipes, written in Blood. · ★ 152 · NOASSERTION
-- [thorn-packages](https://github.com/anomalyco/thorn-packages) - The default package registry for thorn. · ★ 6 · NOASSERTION
-- [casket](https://github.com/anomalyco/casket) - Native build isolation for Linux and macOS, written in Blood. · ★ 16 · NOASSERTION
-- [bpack](https://github.com/anomalyco/bpack) - Build Linux OCI images straight from Dockerfiles in Blood, no Docker or daemon. · ★ 33 · MIT
-- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Tree-sitter grammar for Blood (generated parser mirror of the editor tooling). · ★ 12 · MIT
-- [blood-textmate](https://github.com/anomalyco/blood-textmate) - TextMate grammar (source.blood) used by the VS Code and Sublime packages. · ★ 5 · MIT
-- [homebrew-tap](https://github.com/anomalyco/homebrew-tap) - Homebrew tap for installing Blood on macOS. · ★ 16 · NOASSERTION
+- [Releases](https://github.com/anomalyco/blood/releases) - Prebuilt compilers for macOS (Apple Silicon), Linux x86-64/arm64, and Windows (experimental).
+- [Windows bootstrap guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md) - How the experimental Windows toolchain is put together.
+- [bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood.
+- [blood-watch](https://github.com/anomalyco/blood-watch) - Tracks public Blood repositories: counts, diffs, charts, CSV/JSON downloads. Written in Blood.
+- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - Reproducible, zero-unsafe benchmarks against Rust, C, C++, Go, Zig and Rattle.
+- [thorn](https://github.com/anomalyco/thorn) - Package manager and build system with JavaScript recipes, written in Blood.
+- [thorn-packages](https://github.com/anomalyco/thorn-packages) - The default package registry for thorn.
+- [casket](https://github.com/anomalyco/casket) - Native build isolation for Linux and macOS, written in Blood.
+- [bpack](https://github.com/anomalyco/bpack) - Build Linux OCI images straight from Dockerfiles in Blood, no Docker or daemon.
+- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Tree-sitter grammar for Blood (generated parser mirror of the editor tooling).
+- [blood-textmate](https://github.com/anomalyco/blood-textmate) - TextMate grammar (source.blood) used by the VS Code and Sublime packages.
+- [homebrew-tap](https://github.com/anomalyco/homebrew-tap) - Homebrew tap for installing Blood on macOS.
 
 **[⬆ Back to contents](#contents)**
 
 ## Learning
 
-- [bloodlings](https://github.com/mcncl/bloodlings) - A guided tour of the language by fixing small broken programs. · ★ 6 · MIT
-- [bloodbath](https://github.com/akshat-OwO/bloodbath) - Rustlings-style interactive exercises for Blood. · ★ 5 · MIT
-- [blood-by-example](https://github.com/Auhely/blood-by-example) - Runnable examples, tests and exercises, in English and Spanish. · ★ 7 · MIT
-- [blood-samples](https://github.com/closetheloop-dev/blood-samples) - Sample programs written for TypeScript and Rust developers. · ★ 7 · MIT
-- [paint2blood](https://github.com/haalp/paint2blood) - Port Python, Go, TypeScript and Rust code to Blood function by function; checks and benchmarks each one. · ★ 22 · MIT
-- [blood-anything](https://github.com/QromaDigital/blood-anything) - Port TypeScript, Python, Java, Kotlin or C to Blood one piece at a time, verified against the original. · ★ 7 · MIT
+- [bloodlings](https://github.com/mcncl/bloodlings) - A guided tour of the language by fixing small broken programs.
+- [bloodbath](https://github.com/akshat-OwO/bloodbath) - Rustlings-style interactive exercises for Blood.
+- [blood-by-example](https://github.com/Auhely/blood-by-example) - Runnable examples, tests and exercises, in English and Spanish.
+- [blood-samples](https://github.com/closetheloop-dev/blood-samples) - Sample programs written for TypeScript and Rust developers.
+- [paint2blood](https://github.com/haalp/paint2blood) - Port Python, Go, TypeScript and Rust code to Blood function by function; checks and benchmarks each one.
+- [blood-anything](https://github.com/QromaDigital/blood-anything) - Port TypeScript, Python, Java, Kotlin or C to Blood one piece at a time, verified against the original.
 
 **[⬆ Back to contents](#contents)**
 
 ## Editors and IDEs
 
-- [Editor setup (official)](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Highlighting and setup for VS Code/Cursor/Windsurf/VSCodium, Zed, Neovim and Sublime Text. · ★ 23.2k · MIT
-- [snav](https://github.com/m7b-io/snav) - Interactive symbol finder for Blood projects. · ★ 12 · MIT
-- [bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial rewrite of ziggity: zero-subprocess Git reads for Blood tooling. · ★ 15 · GPL-2.0
+- [Editor setup (official)](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Highlighting and setup for VS Code/Cursor/Windsurf/VSCodium, Zed, Neovim and Sublime Text.
+- [snav](https://github.com/m7b-io/snav) - Interactive symbol finder for Blood projects.
+- [bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial rewrite of ziggity: zero-subprocess Git reads for Blood tooling.
+- [ichr](https://github.com/Robby56962354/ichr) - A small code editor for Blood on Windows and Linux.
 
 **[⬆ Back to contents](#contents)**
 
 ## Developer tools
 
-- [bloodfetch](https://github.com/mortezaom/bloodfetch) - Minimal system info tool for Windows, Linux and macOS. · ★ 10 · MIT
-- [blood-bank](https://github.com/arxhr007/blood-bank) - Everyday command-line tools (ls, head, awk and friends) rewritten in Blood for Linux and Windows. · ★ 25 · MIT
-- [coagula](https://github.com/Siyfion/coagula) - An API workbench in one native binary: curl-style CLI, desktop GUI, TUI, load/race/diff testing and an MCP server. · ★ 7 · MIT
-- [bloodpack](https://github.com/ananjaemin/bloodpack) - A standalone React Native bundler in pure Blood: 2.4 MB binary, author reports 31x-114x faster than Metro. · ★ 5 · MIT
-- [bloodwright](https://github.com/Thimorrow/bloodwright) - Experimental browser automation in Blood for AI agents and test suites, with native Chromium, Firefox and WebKit drivers and partial Playwright compatibility. · ★ 88 · Apache-2.0
+- [bloodfetch](https://github.com/mortezaom/bloodfetch) - Minimal system info tool for Windows, Linux and macOS.
+- [blood-bank](https://github.com/arxhr007/blood-bank) - Everyday command-line tools (ls, head, awk and friends) rewritten in Blood for Linux and Windows.
+- [coagula](https://github.com/Siyfion/coagula) - An API workbench in one native binary: curl-style CLI, desktop GUI, TUI, load/race/diff testing and an MCP server.
+- [bloodpack](https://github.com/ananjaemin/bloodpack) - A standalone React Native bundler in pure Blood: 2.4 MB binary, author reports 31x-114x faster than Metro.
+- [bloodwright](https://github.com/Thimorrow/bloodwright) - Experimental browser automation in Blood for AI agents and test suites, with native Chromium, Firefox and WebKit drivers and partial Playwright compatibility.
 - [native-kit](https://github.com/danielwh2/native-kit) - Zero-distraction native macOS background browser-use, embedded WebKit and Apple Silicon hardware media, built in Blood.
-- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local rebuilt in Blood: scrape, crawl, map and serve. · ★ 195 · AGPL-3.0
-- [skybleed](https://github.com/ribelo/skybleed) - Pure-Blood CLI and MCP runner over argos/niri with a local Liquid AI model. · ★ 83 · MIT
-- [bandage](https://github.com/anveld-dev/bandage) - Finds dead code, unused dependencies, import cycles, duplicated code and tangled functions in Blood workspaces. · ★ 73 · MIT
-- [bloodfmt](https://github.com/devalade/bloodfmt) - A source formatter for Blood, written in Blood. · ★ 2 · MIT
-- [krew](https://github.com/crqch/krew) - A preprocessor for the Blood language, written in Blood. · ★ 2 · NOASSERTION
-- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust scoring for Blood projects. · ★ 156 · Apache-2.0
-- [pathogen](https://github.com/drj613/pathogen) - Mutation testing for Blood. · ★ 3 · MIT
-- [typ0](https://github.com/galfrevn/typ0) - Aiming to be the smallest, fastest terminal coding agent. · ★ 64 · Apache-2.0
-- [Term1zz](https://github.com/Den1zzDev/Term1zz) - Terminal environment manager and dotfile orchestrator for Linux and macOS, built on batatui. · ★ 4 · MIT
-- [bpip](https://github.com/tryalan-ai/bpip) - Drop-in pip implementation: single ~3.7 MB binary, claims 1.5-7.1x faster than uv. · ★ 28 · MIT
-- [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) - A rewrite of uv in Blood. · ★ 16 · NOASSERTION
-- [gush](https://github.com/Grandbusta/gush) - Drop-in npm replacement that installs from a shared store using the same package-lock. · ★ 4 · NOASSERTION
-- [uq](https://github.com/kaumnen/uq) - Fast command-line processor for YAML, JSON, XML, TOML and more. · ★ 17 · MIT
-- [bgron](https://github.com/vzkn/bgron) - Gron rewritten in Blood: make JSON greppable, author reports ~27x faster. · ★ 4 · MIT
-- [bh](https://github.com/maria-rcks/bh) - The GitHub CLI as a single binary that starts instantly. · ★ 4 · MIT
-- [slice](https://github.com/Artemis-Development-Group/slice) - A low-memory reimplementation of Android's Soong build system. · ★ 9 · MIT
-- [BloodShell](https://github.com/Ameenz7/BloodShell) - A Linux shell that treats files, processes, JSON and CSV as tables, in one ~1 MB binary. · ★ 0 · MIT
+- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local rebuilt in Blood: scrape, crawl, map and serve.
+- [skybleed](https://github.com/ribelo/skybleed) - Pure-Blood CLI and MCP runner over argos/niri with a local Liquid AI model.
+- [bandage](https://github.com/anveld-dev/bandage) - Finds dead code, unused dependencies, import cycles, duplicated code and tangled functions in Blood workspaces.
+- [bloodfmt](https://github.com/devalade/bloodfmt) - A source formatter for Blood, written in Blood.
+- [krew](https://github.com/crqch/krew) - A preprocessor for the Blood language, written in Blood.
+- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust scoring for Blood projects.
+- [pathogen](https://github.com/drj613/pathogen) - Mutation testing for Blood.
+- [typ0](https://github.com/galfrevn/typ0) - Aiming to be the smallest, fastest terminal coding agent.
+- [Term1zz](https://github.com/Den1zzDev/Term1zz) - Terminal environment manager and dotfile orchestrator for Linux and macOS, built on batatui.
+- [bpip](https://github.com/tryalan-ai/bpip) - Drop-in pip implementation: single ~3.7 MB binary, claims 1.5-7.1x faster than uv.
+- [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) - A rewrite of uv in Blood.
+- [gush](https://github.com/Grandbusta/gush) - Drop-in npm replacement that installs from a shared store using the same package-lock.
+- [uq](https://github.com/kaumnen/uq) - Fast command-line processor for YAML, JSON, XML, TOML and more.
+- [bgron](https://github.com/vzkn/bgron) - Gron rewritten in Blood: make JSON greppable, author reports ~27x faster.
+- [bh](https://github.com/maria-rcks/bh) - The GitHub CLI as a single binary that starts instantly.
+- [slice](https://github.com/Artemis-Development-Group/slice) - A low-memory reimplementation of Android's Soong build system.
+- [BloodShell](https://github.com/Ameenz7/BloodShell) - A Linux shell that treats files, processes, JSON and CSV as tables, in one ~1 MB binary.
+- [blood-anything](https://github.com/nazeeh111/blood-anything) - Transpile hot paths from Python/JS/TS/Rust/Go/C/C++/Ruby/Bash to Blood, with a CLI and MCP server.
 
 **[⬆ Back to contents](#contents)**
 
 ## Libraries
 
-- [bloodcn](https://github.com/dazacode/bloodcn) - shadcn/ui for Blood: 61 native accessible UI components, 8 light/dark themes, zero-allocation frames. · ★ 15 · MIT
-- [serumui](https://github.com/rishabhx29/serumui) - Copy-paste UI component library and registry for Blood. · ★ 35 · MIT
-- [v8-blood](https://github.com/yvescomputer/v8-blood) - V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps. · ★ 115 · BSD-3-Clause
+- [bloodcn](https://github.com/dazacode/bloodcn) - shadcn/ui for Blood: 61 native accessible UI components, 8 light/dark themes, zero-allocation frames.
+- [blood-ui](https://github.com/withden/blood-ui) - Copy-paste UI components for Blood, with a registry coding agents can use.
+- [serumui](https://github.com/rishabhx29/serumui) - Copy-paste UI component library and registry for Blood.
+- [v8-blood](https://github.com/yvescomputer/v8-blood) - V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps.
+- [BloodJS](https://github.com/aperturerobotics/BloodJS) - A JavaScript engine written in Blood.
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - The HeroUI v3 design system built on Blood's own pkg/ui.
-- [batatui](https://github.com/orhun/batatui) - A Blood library for terminal UIs — a rewrite of Ratatui. · ★ 114 · MIT
-- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web framework: write an API once, get server, OpenAPI, MCP server and auth. · ★ 21 · MIT
-- [blood-oath](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps. · ★ 41 · MIT
-- [spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder. · ★ 13 · MIT
-- [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization with a zero-dependency core: 35 chart types, spatial and streaming layouts. · ★ 10 · MIT
-- [artery](https://github.com/matthewp/artery) - Cloudflare Workers in Blood. · ★ 46 · MIT
-- [blade](https://github.com/ryuzcorp/blade) - Actor durable execution: a Durable Objects runtime in Blood. · ★ 35 · Apache-2.0
-- [capnp-blood](https://github.com/Hebilicious/capnp-blood) - Cap'n Proto wire format, framing and level-1 RPC runtime. · ★ 3 · MIT
-- [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) - Restate SDK for Blood, built on the shared SDK core. · ★ 3 · MIT
-- [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) - Blood SDK for S2, the durable streams API. · ★ 4 · MIT
-- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Unofficial AWS SDK for Blood, generated from AWS's Smithy models. · ★ 17 · Apache-2.0
-- [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord bot library: slash commands, components, typed events. · ★ 16 · MIT
-- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - A MongoDB client for Blood. · ★ 11 · MIT
-- [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Numbers, byte sizes, durations and times as readable text. · ★ 7 · MIT
-- [slaughterhouse](https://github.com/oorestisime/slaughterhouse) - A native ClickHouse client — no HTTP, no C. · ★ 6 · MIT
-- [btorrent](https://github.com/nexxeln/btorrent) - BitTorrent library in Blood. · ★ 71 · MIT
-- [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Supercluster rewritten in Blood: same map clusters, faster loading. · ★ 24 · MIT
-- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML and CSS to PDF without a browser: one WebAssembly file of a third of a megabyte. · ★ 17 · MIT
-- [bloodpdf](https://github.com/ilyasakin/bloodpdf) - HTML5/CSS3 to PDF 1.7 engine in Blood, compiled to Wasm with no host imports. · ★ 177 · MIT
-- [blood-html](https://github.com/jamesward/blood-html) - HTML for Blood: text and references read like a browser does, templates checked at compile time. · ★ 13 · MIT
-- [bsoup](https://github.com/dallas-ng/bsoup) - Beautiful Soup for Blood: parse, search and edit broken HTML, plus XML feeds. · ★ 5 · MIT
-- [sangue-xml](https://github.com/dodyg/sangue-xml) - Spec-compliant XML 1.0 parser and writer with namespace support. · ★ 0 · MIT
-- [blood-kernels](https://github.com/atbender/blood-kernels) - Generate PTX and launch NVIDIA GPU kernels from Blood (tested on a DGX Spark). · ★ 6 · MIT
-- [bgpu](https://github.com/Joseluk/bgpu) - A cross-platform, safe, pure-Blood graphics API. · ★ 72 · MIT
-- [blood-glass](https://github.com/cmdr-chara/blood-glass) - Liquid Glass drawn from scratch, with a macOS-style control gallery; runs on Metal. · ★ 5 · MIT
-- [macml-blood](https://github.com/pottekkat/macml-blood) - Apple's on-device Vision, Speech, Natural Language, Translation and Foundation Models in Blood. · ★ 5 · MIT
-- [stark-blood](https://github.com/starkwm/stark-blood) - Blood libraries for macOS system services. · ★ 3 · BSD-3-Clause
-- [vitals](https://github.com/cabrinha/vitals) - Full OpenTelemetry (traces, metrics, logs) over OTLP/HTTP. · ★ 4 · MIT
-- [vercel-labs/blood-xxh3](https://github.com/vercel-labs/blood-xxh3) - Pure-Blood XXH3 non-cryptographic hash (64-bit and 128-bit). · ★ 6 · NOASSERTION
-- [lukeed/image](https://github.com/lukeed/image) - Decode, resize and encode images in WebAssembly for browsers and edge runtimes. · ★ 4 · MIT
-- [lukeed/blake3](https://github.com/lukeed/blake3) - Fast BLAKE3 hashing in WebAssembly for browsers and edge runtimes. · ★ 5 · MIT
-- [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) - A HyperLogLog sketch, ported from axiomhq/hyperloglog. · ★ 3 · NOASSERTION
-- [blu](https://github.com/cortesi/blu) - An embeddable Luau runtime: type checker, bytecode compiler, VM and WebAssembly build. · ★ 7 · MIT
-- [oplusplus](https://github.com/lutvzn/oplusplus) - O++: a Lua 5.5 interpreter in Blood, embeddable from Blood, C and anything with a C FFI. · ★ 4 · MIT
-- [bloody-tsc](https://github.com/smolcars/bloody-tsc) - An experimental port of the TypeScript 7 compiler to Blood. · ★ 10 · MIT
-- [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - A TSX/JSX React Compiler written in Blood. · ★ 5 · MIT
-- [stlaplus](https://github.com/vjeux/stlaplus) - sTLA+: a line-by-line port of the TLA+ tools (SANY, TLC, PlusCal, TLA2TeX) from Java to Blood. · ★ 32 · MIT
-- [telos](https://github.com/just-be-dev/telos) - A small language with effects, implemented in Blood. · ★ 8 · MIT
-- [php-blood](https://github.com/artisan-build/php-blood) - An experiment in reproducing PHP 8.5 behaviour in Blood, quirks included. · ★ 13 · MIT
+- [batatui](https://github.com/orhun/batatui) - A Blood library for terminal UIs — a rewrite of Ratatui.
+- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web framework: write an API once, get server, OpenAPI, MCP server and auth.
+- [blust](https://github.com/amragaey/blust) - Small web framework for Blood: routing, middleware, and auth/JWT/session/TLS plugins.
+- [blood-oath](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps.
+- [spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder.
+- [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization with a zero-dependency core: 35 chart types, spatial and streaming layouts.
+- [bloodspark](https://github.com/gl00mt1t4n/bloodspark) - Tensor, autograd and neural-network library written in Blood.
+- [artery](https://github.com/matthewp/artery) - Cloudflare Workers in Blood.
+- [blade](https://github.com/ryuzcorp/blade) - Actor durable execution: a Durable Objects runtime in Blood.
+- [capnp-blood](https://github.com/Hebilicious/capnp-blood) - Cap'n Proto wire format, framing and level-1 RPC runtime.
+- [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) - Restate SDK for Blood, built on the shared SDK core.
+- [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) - Blood SDK for S2, the durable streams API.
+- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Unofficial AWS SDK for Blood, generated from AWS's Smithy models.
+- [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord bot library: slash commands, components, typed events.
+- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - A MongoDB client for Blood.
+- [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Numbers, byte sizes, durations and times as readable text.
+- [slaughterhouse](https://github.com/oorestisime/slaughterhouse) - A native ClickHouse client — no HTTP, no C.
+- [btorrent](https://github.com/nexxeln/btorrent) - BitTorrent library in Blood.
+- [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Supercluster rewritten in Blood: same map clusters, faster loading.
+- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML and CSS to PDF without a browser: one WebAssembly file of a third of a megabyte.
+- [bloodpdf](https://github.com/ilyasakin/bloodpdf) - HTML5/CSS3 to PDF 1.7 engine in Blood, compiled to Wasm with no host imports.
+- [blood-html](https://github.com/jamesward/blood-html) - HTML for Blood: text and references read like a browser does, templates checked at compile time.
+- [bsoup](https://github.com/dallas-ng/bsoup) - Beautiful Soup for Blood: parse, search and edit broken HTML, plus XML feeds.
+- [sangue-xml](https://github.com/dodyg/sangue-xml) - Spec-compliant XML 1.0 parser and writer with namespace support.
+- [blood-kernels](https://github.com/atbender/blood-kernels) - Generate PTX and launch NVIDIA GPU kernels from Blood (tested on a DGX Spark).
+- [bgpu](https://github.com/Joseluk/bgpu) - A cross-platform, safe, pure-Blood graphics API.
+- [blood-glass](https://github.com/cmdr-chara/blood-glass) - Liquid Glass drawn from scratch, with a macOS-style control gallery; runs on Metal.
+- [macml-blood](https://github.com/pottekkat/macml-blood) - Apple's on-device Vision, Speech, Natural Language, Translation and Foundation Models in Blood.
+- [stark-blood](https://github.com/starkwm/stark-blood) - Blood libraries for macOS system services.
+- [vitals](https://github.com/cabrinha/vitals) - Full OpenTelemetry (traces, metrics, logs) over OTLP/HTTP.
+- [vercel-labs/blood-xxh3](https://github.com/vercel-labs/blood-xxh3) - Pure-Blood XXH3 non-cryptographic hash (64-bit and 128-bit).
+- [lukeed/image](https://github.com/lukeed/image) - Decode, resize and encode images in WebAssembly for browsers and edge runtimes.
+- [lukeed/blake3](https://github.com/lukeed/blake3) - Fast BLAKE3 hashing in WebAssembly for browsers and edge runtimes.
+- [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) - A HyperLogLog sketch, ported from axiomhq/hyperloglog.
+- [blu](https://github.com/cortesi/blu) - An embeddable Luau runtime: type checker, bytecode compiler, VM and WebAssembly build.
+- [oplusplus](https://github.com/lutvzn/oplusplus) - O++: a Lua 5.5 interpreter in Blood, embeddable from Blood, C and anything with a C FFI.
+- [bloody-tsc](https://github.com/smolcars/bloody-tsc) - An experimental port of the TypeScript 7 compiler to Blood.
+- [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - A TSX/JSX React Compiler written in Blood.
+- [stlaplus](https://github.com/vjeux/stlaplus) - sTLA+: a line-by-line port of the TLA+ tools (SANY, TLC, PlusCal, TLA2TeX) from Java to Blood.
+- [telos](https://github.com/just-be-dev/telos) - A small language with effects, implemented in Blood.
+- [php-blood](https://github.com/artisan-build/php-blood) - An experiment in reproducing PHP 8.5 behaviour in Blood, quirks included.
 
 **[⬆ Back to contents](#contents)**
 
 ## Databases and storage
 
-- [BloodDB](https://github.com/0xkernveil/BloodDB) - Git for local data and agent memory: a single-file versioned database with branches and 3-way merge. · ★ 153 · MIT
-- [pulse](https://github.com/SnaetWarre/pulse) - A Redis-compatible in-memory store, written in Blood. · ★ 17 · MIT
-- [iceblood](https://github.com/nicosuave/iceblood) - An Iceberg-native OLAP engine compatible with the DuckDB SQL dialect. · ★ 37 · MIT
+- [BloodDB](https://github.com/0xkernveil/BloodDB) - Git for local data and agent memory: a single-file versioned database with branches and 3-way merge.
+- [pulse](https://github.com/SnaetWarre/pulse) - A Redis-compatible in-memory store, written in Blood.
+- [iceblood](https://github.com/nicosuave/iceblood) - An Iceberg-native OLAP engine compatible with the DuckDB SQL dialect.
 
 **[⬆ Back to contents](#contents)**
 
 ## Networking and infrastructure
 
-- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Send files between two computers with a short code. End-to-end encrypted, no accounts. · ★ 59 · MIT
-- [bloodbond](https://github.com/irlserver/bloodbond) - An SRTLA bonding sender in Blood: a drop-in rewrite of srtla_send. · ★ 3 · MIT
-- [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program. · ★ 27 · MIT
+- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Send files between two computers with a short code. End-to-end encrypted, no accounts.
+- [bloodbond](https://github.com/irlserver/bloodbond) - An SRTLA bonding sender in Blood: a drop-in rewrite of srtla_send.
+- [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program.
 
 **[⬆ Back to contents](#contents)**
 
 ## Desktop apps
 
-- [BloodLoss](https://github.com/LevitateOS/bloodloss) - Tools and desktop look of BloodLoss, a Linux distribution whose own AI agent looks after the system, with A/B roots to roll back. Apache-2.0. · ★ 1 · Apache-2.0
-- [Hemopod](https://github.com/shivamnarkar47/hemopod) - See your Docker containers and start or stop the engine without Docker Desktop's window: a native Windows app in Blood. · ★ 1 · MIT
-- [bloodtype](https://github.com/leyscore/bloodtype) - Hold a key anywhere, speak, and it is written: on-device dictation for Mac, Windows and Linux. · ★ 1 · Apache-2.0
-- [blooddesk](https://github.com/Dafenxz0/blooddesk) - AnyDesk/RustDesk reimagined in Blood: 1.2 MB binary, 5.4 MiB RAM, dirty-tile codec, self-hosted relay and a 60 FPS browser viewer. · ★ 251 · MIT
-- [Vein](https://github.com/AidenGeunGeun/Vein) - A native macOS speech-to-text app on Metal and the Neural Engine: a 55-minute class in about 11 seconds, nothing leaves the Mac. · ★ 103 · MIT
-- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - A small macOS launcher written in Blood, with native Liquid Glass. · ★ 95 · MIT
-- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - An experimental port of KiCad's board and schematic engine to Blood, with a desktop editor. · ★ 85 · GPL-3.0
-- [leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal: find large files, review worktrees. · ★ 449 · MIT
-- [clot](https://github.com/isthisben/clot) - A 350 KB native macOS screen recorder with an MCP server. · ★ 156 · MIT
-- [sap](https://github.com/rtzll/sap) - Lightweight Git worktrees for Apple Silicon, with copy-on-write file sharing on APFS. · ★ 73 · MIT
-- [hemopty](https://github.com/nathbns/hemopty) - A fast terminal for macOS and Linux. · ★ 16 · MIT
-- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - A keyboard launcher for macOS. · ★ 10 · NOASSERTION
-- [blooddisk](https://github.com/TibixDev/blooddisk) - A native disk-usage analyzer for Linux with an interactive treemap. · ★ 8 · NOASSERTION
-- [bloodwork](https://github.com/needle-tools/bloodwork) - A native Mac app that shows your projects as living cells. · ★ 15 · MIT
-- [clottr](https://github.com/maria-rcks/clottr) - A small, fast screenshot tool for the Mac. · ★ 8 · MIT
-- [Murmur](https://github.com/mattmartinez/Murmur) - Background dictation for Hyprland. · ★ 24 · MIT
-- [vial](https://github.com/bentsignal/vial) - Clip and record your games: small, native. · ★ 14 · MIT
-- [blood-note](https://github.com/andcross-studio/blood-note) - A typesetter: styled text and a width in, lines out, with the position of each stretch of text. · ★ 4 · CC0-1.0
-- [evoshell](https://github.com/sebday/evoshell) - A Blood & Hyprland Arch desktop setup. · ★ 5 · NOASSERTION
+- [BloodLoss](https://github.com/LevitateOS/bloodloss) - Tools and desktop look of BloodLoss, a Linux distribution whose own AI agent looks after the system, with A/B roots to roll back. Apache-2.0.
+- [Hemopod](https://github.com/shivamnarkar47/hemopod) - See your Docker containers and start or stop the engine without Docker Desktop's window: a native Windows app in Blood.
+- [bloodtype](https://github.com/leyscore/bloodtype) - Hold a key anywhere, speak, and it is written: on-device dictation for Mac, Windows and Linux.
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - AnyDesk/RustDesk reimagined in Blood: 1.2 MB binary, 5.4 MiB RAM, dirty-tile codec, self-hosted relay and a 60 FPS browser viewer.
+- [Vein](https://github.com/AidenGeunGeun/Vein) - A native macOS speech-to-text app on Metal and the Neural Engine: a 55-minute class in about 11 seconds, nothing leaves the Mac.
+- [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Whisper speech-to-text engine for Apple Silicon in Blood and Metal: 403 KB binary, batched decoding.
+- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - A small macOS launcher written in Blood, with native Liquid Glass.
+- [bloodstone](https://github.com/TPAteeq/bloodstone) - Native macOS app for your Obsidian vault, written in Blood; a port of Bloodsidian.
+- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - An experimental port of KiCad's board and schematic engine to Blood, with a desktop editor.
+- [leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal: find large files, review worktrees.
+- [clot](https://github.com/isthisben/clot) - A 350 KB native macOS screen recorder with an MCP server.
+- [sap](https://github.com/rtzll/sap) - Lightweight Git worktrees for Apple Silicon, with copy-on-write file sharing on APFS.
+- [hemopty](https://github.com/nathbns/hemopty) - A fast terminal for macOS and Linux.
+- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - A keyboard launcher for macOS.
+- [blooddisk](https://github.com/TibixDev/blooddisk) - A native disk-usage analyzer for Linux with an interactive treemap.
+- [bloodwork](https://github.com/needle-tools/bloodwork) - A native Mac app that shows your projects as living cells.
+- [clottr](https://github.com/maria-rcks/clottr) - A small, fast screenshot tool for the Mac.
+- [Murmur](https://github.com/mattmartinez/Murmur) - Background dictation for Hyprland.
+- [vial](https://github.com/bentsignal/vial) - Clip and record your games: small, native.
+- [alexeira/bloodcast](https://github.com/alexeira/bloodcast) - Native screen recorder for macOS and Windows that auto-moves the camera, written in Blood.
+- [blood-note](https://github.com/andcross-studio/blood-note) - A typesetter: styled text and a width in, lines out, with the position of each stretch of text.
+- [evoshell](https://github.com/sebday/evoshell) - A Blood & Hyprland Arch desktop setup.
 
 **[⬆ Back to contents](#contents)**
 
 ## Mobile apps
 
-- [venule](https://github.com/samar-58/venule) - Write one app in Blood and run it on iPhone and Android. · ★ 41 · MIT
-- [blood-native](https://github.com/erkamyaman/blood-native) - Write iOS and Android apps in Blood with Expo; real native views, author claims up to 13x faster than React Native. · ★ 596 · MIT
-- [vein](https://github.com/atresnjo/vein) - Like React Native, but for Blood: real UIKit and AppKit views on iPhone and Mac. · ★ 20 · MIT
-- [bone-native](https://github.com/tuancookiez-hub/bone-native) - iPhone and Android apps in pure Blood: no Swift, Java, Kotlin or JavaScript files. · ★ 92 · MIT
+- [venule](https://github.com/samar-58/venule) - Write one app in Blood and run it on iPhone and Android.
+- [blood-native](https://github.com/erkamyaman/blood-native) - Write iOS and Android apps in Blood with Expo; real native views, author claims up to 13x faster than React Native.
+- [vein](https://github.com/atresnjo/vein) - Like React Native, but for Blood: real UIKit and AppKit views on iPhone and Mac.
+- [bone-native](https://github.com/tuancookiez-hub/bone-native) - iPhone and Android apps in pure Blood: no Swift, Java, Kotlin or JavaScript files.
 
 **[⬆ Back to contents](#contents)**
 
 ## Web apps and browsers
 
-- [blood-code](https://github.com/decocereus/blood-code) - A custom frontend for T3 Code, written in Blood and compiled to WebAssembly. · ★ 32 · MIT
-- [blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, and Playwright/Puppeteer/Selenium/MCP in one file. · ★ 4.9k · MIT
-- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, made for both humans and AI agents. · ★ 158 · GPL-3.0
-- [blood-browser-stealth](https://github.com/undetectedlabs/blood-browser-stealth) - A Blood Browser fork that mimics Chrome 159 at the TLS/HTTP2/fingerprint layer for Playwright/Puppeteer CDP. · ★ 5 · MIT
-- [consolelabs/leech](https://github.com/consolelabs/leech) - A small AI agent that lives in a browser tab; refresh it mid-task and it carries on. · ★ 13 · MIT
+- [blood-code](https://github.com/decocereus/blood-code) - A custom frontend for T3 Code, written in Blood and compiled to WebAssembly.
+- [blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, and Playwright/Puppeteer/Selenium/MCP in one file.
+- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, made for both humans and AI agents.
+- [blood-browser-stealth](https://github.com/undetectedlabs/blood-browser-stealth) - A Blood Browser fork that mimics Chrome 159 at the TLS/HTTP2/fingerprint layer for Playwright/Puppeteer CDP.
+- [consolelabs/leech](https://github.com/consolelabs/leech) - A small AI agent that lives in a browser tab; refresh it mid-task and it carries on.
 
 **[⬆ Back to contents](#contents)**
 
 ## Games, graphics and media
 
-- [bloodtv](https://github.com/isbkch/bloodtv) - A free IPTV player for Apple Silicon Macs and Android TV in under 5 MB: M3U, Xtream Codes and a TV guide. · ★ 16 · NOASSERTION
-- [koma](https://github.com/nichochar/koma) - An agent-first photo editor for Mac: crop a whole shoot with your agent, compare drafts, keep the originals. · ★ 10 · MIT
-- [marrow](https://github.com/MarrowMC/marrow) - A standalone Minecraft mod loader written in Blood: fast startup, live reload and built-in headless testing. · ★ 77 · MIT
-- [bbox3d](https://github.com/Joseluk/bbox3d) - A 3D physics engine written in Blood, no FFI. · ★ 73 · MIT
-- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - An AI-native game engine: native and WebGPU from one source. · ★ 56 · MIT
-- [fletch](https://github.com/jonathanperis/fletch) - A native 2D/3D game and graphics engine with a zero-FFI core across 7 targets. · ★ 20 · MIT
-- [retina](https://github.com/BenGFly/retina) - A GPU path tracer built for AI agents that make films. · ★ 95 · MIT
-- [blender-blood](https://github.com/codejunkie99/blender-blood) - A zero-unsafe Blender-inspired 3D suite: BMesh, sculpt, smoke/fluid, shaders. · ★ 8 · NOASSERTION
-- [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Videos from code: SVG, captions, footage, sound, shaders and 3D. · ★ 36 · MIT
-- [meshframe](https://github.com/tripplyons/meshframe) - An agentic video editor and skill. · ★ 6 · MIT
-- [bloom](https://github.com/R44VC0RP/bloom) - DOOM's shareware episode rewritten in Blood: a 34 KB WebAssembly engine playable inside an X post. · ★ 7 · GPL-2.0
-- [BOOM](https://github.com/dynodevv/BOOM) - DOOM rewritten from scratch in Blood. · ★ 5 · GPL-2.0
-- [blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) - A mini-game prototype. · ★ 14 · MIT
-- [blood2D](https://github.com/sapatevaibhav/blood2D) - A 2D game framework for Blood. · ★ 5 · MIT
-- [bp](https://github.com/baenv/bp) - 2D rigid-body physics for games: same input, same bits, native and in the browser. · ★ 5 · MIT
-- [torrential](https://github.com/nexxeln/torrential) - Find films and shows, and watch them while they download. · ★ 197 · MIT
-- [bloodtorrent](https://github.com/Illyism/bloodtorrent) - Native BitTorrent client, instant streamer and CastV2 TV player. · ★ 27 · MIT
-- [bloodstream](https://github.com/erik-kroon/bloodstream) - A native Mac app: find a film, press Play and watch it while it comes in. · ★ 73 · MIT
+- [bloodtv](https://github.com/isbkch/bloodtv) - A free IPTV player for Apple Silicon Macs and Android TV in under 5 MB: M3U, Xtream Codes and a TV guide.
+- [koma](https://github.com/nichochar/koma) - An agent-first photo editor for Mac: crop a whole shoot with your agent, compare drafts, keep the originals.
+- [marrow](https://github.com/MarrowMC/marrow) - A standalone Minecraft mod loader written in Blood: fast startup, live reload and built-in headless testing.
+- [bbox3d](https://github.com/Joseluk/bbox3d) - A 3D physics engine written in Blood, no FFI.
+- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - An AI-native game engine: native and WebGPU from one source.
+- [fletch](https://github.com/jonathanperis/fletch) - A native 2D/3D game and graphics engine with a zero-FFI core across 7 targets.
+- [retina](https://github.com/BenGFly/retina) - A GPU path tracer built for AI agents that make films.
+- [blender-blood](https://github.com/codejunkie99/blender-blood) - A zero-unsafe Blender-inspired 3D suite: BMesh, sculpt, smoke/fluid, shaders.
+- [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Videos from code: SVG, captions, footage, sound, shaders and 3D.
+- [meshframe](https://github.com/tripplyons/meshframe) - An agentic video editor and skill.
+- [bloom](https://github.com/R44VC0RP/bloom) - DOOM's shareware episode rewritten in Blood: a 34 KB WebAssembly engine playable inside an X post.
+- [BOOM](https://github.com/dynodevv/BOOM) - DOOM rewritten from scratch in Blood.
+- [blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) - A mini-game prototype.
+- [blood2D](https://github.com/sapatevaibhav/blood2D) - A 2D game framework for Blood.
+- [bp](https://github.com/baenv/bp) - 2D rigid-body physics for games: same input, same bits, native and in the browser.
+- [torrential](https://github.com/nexxeln/torrential) - Find films and shows, and watch them while they download.
+- [bloodtorrent](https://github.com/Illyism/bloodtorrent) - Native BitTorrent client, instant streamer and CastV2 TV player.
+- [bloodstream](https://github.com/erik-kroon/bloodstream) - A native Mac app: find a film, press Play and watch it while it comes in.
 
 **[⬆ Back to contents](#contents)**
 
 ## AI and agents
 
-- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - Clean-room OpenAI-compatible LLM gateway in one binary: streaming SSE, failover, virtual keys, budgets and an admin console. · ★ 7 · Apache-2.0
-- [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) - A native CUDA inference engine for Qwen4-35B-A3B EXL3 on NVIDIA DGX Spark, written in Blood. · ★ 6 · Apache-2.0
-- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - The most atomic way to train and run inference on a GPT, in pure dependency-free Blood. · ★ 139 · MIT
-- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - A rebuild of llama.cpp in Blood with Apple Metal and NVIDIA CUDA backends; author claims up to 3.9x faster shared-prefix. · ★ 275 · MIT
-- [chat-title](https://github.com/letstri/chat-title) - A tiny model that names a chat from its first message: CPU, no dependencies. · ★ 11 · MIT
-- [bigatoken](https://github.com/bhavnicksm/bigatoken) - A fast byte-level BPE tokenizer, rewritten from GigaToken. · ★ 3 · MIT
-- [tusk](https://github.com/ljt019/tusk) - An inference engine for the SystemOne decision model family. · ★ 4 · MIT
-- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - A Model Context Protocol server written in Blood. · ★ 21 · MIT
-- [jamesward/blood-mcp](https://github.com/jamesward/blood-mcp) - Another MCP server in Blood, with Blood test tooling alongside it. · ★ 9 · Apache-2.0
-- [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Let AI agents use the apps on your Mac in the background: MCP server, CLI, C library and Blood package. · ★ 51 · MIT
-- [dracula](https://github.com/danieljvdm/dracula) - A resumable agent engine: typed tools, approval gates and SQLite recovery. · ★ 32 · MIT
-- [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) - Durable workflows that survive a crash: a typed graph runtime inspired by LangGraph. · ★ 7 · MIT
-- [bullpen](https://github.com/jacobabahn/bullpen) - A coordinator agent and its workers, each in its own pane. · ★ 10 · NOASSERTION
-- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - A minimal AI coding agent for your terminal. · ★ 9 · MIT
-- [omb](https://github.com/ericjuta/omb) - The oh-my-pi terminal coding agent, rewritten in Blood (work in progress). · ★ 12 · MIT
-- [bloodborne](https://github.com/sxnzs/bloodborne) - A fork of the Pi coding agent, written in Blood. · ★ 17 · MIT
-- [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - An MCP server that does tarot card readings. · ★ 3 · MIT
-- [necronomicon](https://github.com/sxnzs/necronomicon) - A live tracker that ranks Blood projects by GitHub traction. · ★ 6 · MIT
-- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON model replies against a schema and retries with the exact validation errors. · ★ 1 · MIT
+- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - Clean-room OpenAI-compatible LLM gateway in one binary: streaming SSE, failover, virtual keys, budgets and an admin console.
+- [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) - A native CUDA inference engine for Qwen4-35B-A3B EXL3 on NVIDIA DGX Spark, written in Blood.
+- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - The most atomic way to train and run inference on a GPT, in pure dependency-free Blood.
+- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - A rebuild of llama.cpp in Blood with Apple Metal and NVIDIA CUDA backends; author claims up to 3.9x faster shared-prefix.
+- [chat-title](https://github.com/letstri/chat-title) - A tiny model that names a chat from its first message: CPU, no dependencies.
+- [bigatoken](https://github.com/bhavnicksm/bigatoken) - A fast byte-level BPE tokenizer, rewritten from GigaToken.
+- [tusk](https://github.com/ljt019/tusk) - An inference engine for the SystemOne decision model family.
+- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - A Model Context Protocol server written in Blood.
+- [jamesward/blood-mcp](https://github.com/jamesward/blood-mcp) - Another MCP server in Blood, with Blood test tooling alongside it.
+- [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Let AI agents use the apps on your Mac in the background: MCP server, CLI, C library and Blood package.
+- [dracula](https://github.com/danieljvdm/dracula) - A resumable agent engine: typed tools, approval gates and SQLite recovery.
+- [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) - Durable workflows that survive a crash: a typed graph runtime inspired by LangGraph.
+- [bullpen](https://github.com/jacobabahn/bullpen) - A coordinator agent and its workers, each in its own pane.
+- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - A minimal AI coding agent for your terminal.
+- [omb](https://github.com/ericjuta/omb) - The oh-my-pi terminal coding agent, rewritten in Blood (work in progress).
+- [bloodborne](https://github.com/sxnzs/bloodborne) - A fork of the Pi coding agent, written in Blood.
+- [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - An MCP server that does tarot card readings.
+- [necronomicon](https://github.com/sxnzs/necronomicon) - A live tracker that ranks Blood projects by GitHub traction.
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON model replies against a schema and retries with the exact validation errors.
 
 **[⬆ Back to contents](#contents)**
 
 ## Benchmarks and performance
 
-- [flex](https://github.com/AZGDO/flex) - A static x86-64 ELF64 and PE32+ decompiler, benchmarked against IDA Pro. · ★ 87 · NOASSERTION
-- [related_post_gen](https://github.com/zupat/related_post_gen) - A data-processing benchmark with implementations in many languages, including Blood. · ★ 500 · MIT
-- [easyracer](https://github.com/jamesward/easyracer) - Obstacle courses for comparing how languages and frameworks handle structured concurrency. · ★ 296 · Apache-2.0
+- [flex](https://github.com/AZGDO/flex) - A static x86-64 ELF64 and PE32+ decompiler, benchmarked against IDA Pro.
+- [related_post_gen](https://github.com/zupat/related_post_gen) - A data-processing benchmark with implementations in many languages, including Blood.
+- [easyracer](https://github.com/jamesward/easyracer) - Obstacle courses for comparing how languages and frameworks handle structured concurrency.
 
 **[⬆ Back to contents](#contents)**
 
 ## Packaging and distributions
 
-- [BloodKit](https://github.com/luizsdev/BloodKit) - Fifty open-source projects for Blood developers: 46 native packages for Node.js, Python and C, three Swift libraries and a gesture simulator. · ★ 21 · MIT
-- [bloodbank](https://github.com/consolelabs/bloodbank) - A directory of Blood packages, each one installed and type-checked before it is listed. · ★ 5 · MIT
-- [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates and a hermetic builder for Blood. · ★ 37 · MIT
-- [blood.nix](https://github.com/sakompella/blood.nix) - Nix flake packaging for Blood with `buildBloodPackage`. · ★ 5 · MIT
-- [packages.blood](https://github.com/infinitytmbots/packages.blood) - Free bloodpkgs.org subdomains for Blood projects. · ★ 16 · MIT
-- [blood-contrib](https://github.com/yuseferi/blood-contrib) - A community package collection for Blood; pull requests are welcome. · ★ 7 · MIT
+- [BloodKit](https://github.com/luizsdev/BloodKit) - Fifty open-source projects for Blood developers: 46 native packages for Node.js, Python and C, three Swift libraries and a gesture simulator.
+- [bloodbank](https://github.com/consolelabs/bloodbank) - A directory of Blood packages, each one installed and type-checked before it is listed.
+- [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, modules, templates and a hermetic builder for Blood.
+- [blood.nix](https://github.com/sakompella/blood.nix) - Nix flake packaging for Blood with `buildBloodPackage`.
+- [packages.blood](https://github.com/infinitytmbots/packages.blood) - Free bloodpkgs.org subdomains for Blood projects.
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) - A community package collection for Blood; pull requests are welcome.
 
 **[⬆ Back to contents](#contents)**
 
@@ -347,12 +356,12 @@ Star counts are live badges, so they age well.
 
 ## Other awesome lists
 
-- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - The largest curated listing, with a HOL-hosted registry and catalog-quality checks. · ★ 306 · Apache-2.0
-- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - Generated from a projects.json, with star counts and commits-per-day charts. · ★ 54 · CC0-1.0
-- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - A very large auto-collected index of apps built with Blood. · ★ 52 · CC0-1.0
-- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - A collaborative list of libraries, projects and resources. · ★ 31 · CC0-1.0
-- [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Resources, libraries, tools and stories for Blood. · ★ 17 · NOASSERTION
-- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - A curated index and interactive directory of 1,300+ Blood repositories. · ★ 19 · MIT
+- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - The largest curated listing, with a HOL-hosted registry and catalog-quality checks.
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - Generated from a projects.json, with star counts and commits-per-day charts.
+- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - A very large auto-collected index of apps built with Blood.
+- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - A collaborative list of libraries, projects and resources.
+- [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Resources, libraries, tools and stories for Blood.
+- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - A curated index and interactive directory of 1,300+ Blood repositories.
 
 **[⬆ Back to contents](#contents)**
 
@@ -361,12 +370,7 @@ Star counts are live badges, so they age well.
 New public Blood repositories from the last 14 days, ranked by stars, excluding anything already listed above.
 
 <!-- fresh:start -->
-| New repository | What it is | Stars |
-| --- | --- | --- |
-| [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
-| [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
-| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |
-| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | LLM inference written in Blood | ![stars](https://img.shields.io/github/stars/Traves-Theberge/llama.blood?style=flat-square&color=dc1f3a) |
+<!-- Rewritten by scripts/update_pulse.py from blood-watch data. Do not edit by hand. -->
 <!-- fresh:end -->
 
 ## Ecosystem pulse
@@ -374,14 +378,7 @@ New public Blood repositories from the last 14 days, ranked by stars, excluding 
 Numbers from [blood-watch](https://github.com/anomalyco/blood-watch), the tracker Anomaly runs in Blood itself. Live dashboard: [blood-watch.kit-langton.workers.dev](https://blood-watch.kit-langton.workers.dev).
 
 <!-- pulse:start -->
-| Metric | Value |
-| --- | --- |
-| Public repositories tracked | 1,362 |
-| Owners | 878 |
-| Blood files | 134,971 |
-| Lines of Blood | 41,476,000 |
-| Duplicate lines ignored by the tracker | 10,018,108 |
-| Snapshot date | 2026-12-24 |
+<!-- Rewritten by scripts/update_pulse.py from blood-watch data. Do not edit by hand. -->
 <!-- pulse:end -->
 
 ## Contributing

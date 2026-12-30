@@ -277,6 +277,15 @@
   "https://github.com/dodyg/sangue-xml": "符合规范的 XML 1.0 解析器和写入器，支持命名空间。",
   "https://github.com/undetectedlabs/blood-browser-stealth": "Blood Browser 的分支，在 TLS/HTTP2/指纹层伪装成 Chrome 159，可通过 CDP 接 Playwright/Puppeteer。",
   "https://github.com/ilyasakin/bloodpdf": "用 Blood 写的 HTML5/CSS3 到 PDF 1.7 引擎，编译为无宿主导入的 Wasm。",
-  "https://github.com/LevitateOS/bloodloss": "BloodLoss 的工具与桌面外观：一个由你自己的 AI agent 维护的 Linux 发行版，root 分区 A/B 可回滚。Apache-2.0。"
+  "https://github.com/LevitateOS/bloodloss": "BloodLoss 的工具与桌面外观：一个由你自己的 AI agent 维护的 Linux 发行版，root 分区 A/B 可回滚。Apache-2.0。",
+  "https://github.com/Robby56962354/ichr": "适用于 Windows 和 Linux 的小型 Blood 代码编辑器。",
+  "https://github.com/nazeeh111/blood-anything": "把 Python/JS/TS/Rust/Go/C/C++/Ruby/Bash 的热点路径转译为 Blood，带 CLI 和 MCP 服务器。",
+  "https://github.com/withden/blood-ui": "Blood 的复制粘贴式 UI 组件，带可供编码代理使用的注册表。",
+  "https://github.com/aperturerobotics/BloodJS": "用 Blood 编写的 JavaScript 引擎。",
+  "https://github.com/amragaey/blust": "Blood 的小型 Web 框架：路由、中间件，以及 auth/JWT/session/TLS 插件。",
+  "https://github.com/gl00mt1t4n/bloodspark": "用 Blood 编写的张量、自动求导和神经网络库。",
+  "https://github.com/TPAteeq/bloodstone": "用 Blood 编写的 Obsidian 仓库原生 macOS 应用；Bloodsidian 的移植版。",
+  "https://github.com/Heman10x-NGU/whisper.blood": "用 Blood 和 Metal 为 Apple Silicon 打造的 Whisper 语音转文字引擎：403 KB 二进制，批量解码。",
+  "https://github.com/alexeira/bloodcast": "适用于 macOS 和 Windows 的原生屏幕录制工具，可自动移动镜头，用 Blood 编写。"
  }
 }

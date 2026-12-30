@@ -18,19 +18,19 @@
    "key": "editors",
    "en": "Editors & IDEs",
    "vi": "Editor & IDE",
-   "count": 3
+   "count": 4
   },
   {
    "key": "tools",
    "en": "Developer tools",
    "vi": "Công cụ cho dev",
-   "count": 23
+   "count": 24
   },
   {
    "key": "libraries",
    "en": "Libraries",
    "vi": "Thư viện",
-   "count": 43
+   "count": 47
   },
   {
    "key": "db",
@@ -48,7 +48,7 @@
    "key": "desktop",
    "en": "Apps — desktop",
    "vi": "App — desktop",
-   "count": 19
+   "count": 22
   },
   {
    "key": "mobile",
@@ -304,6 +304,13 @@
    "section": "editors"
   },
   {
+   "name": "ichr",
+   "url": "https://github.com/Robby56962354/ichr",
+   "en": "A small code editor for Blood on Windows and Linux.",
+   "vi": "Trình soạn code nhỏ cho Blood trên Windows và Linux.",
+   "section": "editors"
+  },
+  {
    "name": "bloodfetch",
    "url": "https://github.com/mortezaom/bloodfetch",
    "en": "Minimal system info tool for Windows, Linux and macOS.",
@@ -465,10 +472,24 @@
    "section": "tools"
   },
   {
+   "name": "blood-anything",
+   "url": "https://github.com/nazeeh111/blood-anything",
+   "en": "Transpile hot paths from Python/JS/TS/Rust/Go/C/C++/Ruby/Bash to Blood, with a CLI and MCP server.",
+   "vi": "Chuyển hot path từ Python/JS/TS/Rust/Go/C/C++/Ruby/Bash sang Blood, có CLI và MCP server.",
+   "section": "tools"
+  },
+  {
    "name": "bloodcn",
    "url": "https://github.com/dazacode/bloodcn",
    "en": "shadcn/ui for Blood: 61 native accessible UI components, 8 light/dark themes, zero-allocation frames.",
    "vi": "shadcn/ui cho Blood: 61 component UI native, accessible, 8 theme sáng/tối, frame không cấp phát.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-ui",
+   "url": "https://github.com/withden/blood-ui",
+   "en": "Copy-paste UI components for Blood, with a registry coding agents can use.",
+   "vi": "Component UI copy-paste cho Blood, có registry cho coding agent dùng.",
    "section": "libraries"
   },
   {
@@ -483,6 +504,13 @@
    "url": "https://github.com/yvescomputer/v8-blood",
    "en": "V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps.",
    "vi": "V8 viết lại bằng Blood: engine JavaScript với interpreter, compiler tối ưu và regexp native.",
+   "section": "libraries"
+  },
+  {
+   "name": "BloodJS",
+   "url": "https://github.com/aperturerobotics/BloodJS",
+   "en": "A JavaScript engine written in Blood.",
+   "vi": "Engine JavaScript viết bằng Blood.",
    "section": "libraries"
   },
   {
@@ -507,6 +535,13 @@
    "section": "libraries"
   },
   {
+   "name": "blust",
+   "url": "https://github.com/amragaey/blust",
+   "en": "Small web framework for Blood: routing, middleware, and auth/JWT/session/TLS plugins.",
+   "vi": "Web framework nhỏ cho Blood: routing, middleware và plugin auth/JWT/session/TLS.",
+   "section": "libraries"
+  },
+  {
    "name": "blood-oath",
    "url": "https://github.com/baronunread/blood-oath",
    "en": "Accounts and sign-in for Blood apps.",
@@ -525,6 +560,13 @@
    "url": "https://github.com/fcaravaca/hemocharts",
    "en": "Data visualization with a zero-dependency core: 35 chart types, spatial and streaming layouts.",
    "vi": "Vẽ dữ liệu với core không phụ thuộc: 35 loại chart, layout không gian và streaming.",
+   "section": "libraries"
+  },
+  {
+   "name": "bloodspark",
+   "url": "https://github.com/gl00mt1t4n/bloodspark",
+   "en": "Tensor, autograd and neural-network library written in Blood.",
+   "vi": "Thư viện tensor, autograd và mạng nơ-ron viết bằng Blood.",
    "section": "libraries"
   },
   {
@@ -843,10 +885,24 @@
    "section": "desktop"
   },
   {
+   "name": "whisper.blood",
+   "url": "https://github.com/Heman10x-NGU/whisper.blood",
+   "en": "Whisper speech-to-text engine for Apple Silicon in Blood and Metal: 403 KB binary, batched decoding.",
+   "vi": "Engine Whisper chuyển giọng nói thành chữ trên Apple Silicon bằng Blood và Metal: binary 403 KB, decode theo batch.",
+   "section": "desktop"
+  },
+  {
    "name": "Bloodcast",
    "url": "https://github.com/ChloeVPin/Bloodcast",
    "en": "A small macOS launcher written in Blood, with native Liquid Glass.",
    "vi": "Trình khởi chạy macOS nhỏ viết bằng Blood, có Liquid Glass native.",
+   "section": "desktop"
+  },
+  {
+   "name": "bloodstone",
+   "url": "https://github.com/TPAteeq/bloodstone",
+   "en": "Native macOS app for your Obsidian vault, written in Blood; a port of Bloodsidian.",
+   "vi": "App macOS native cho vault Obsidian, viết bằng Blood; bản port của Bloodsidian.",
    "section": "desktop"
   },
   {
@@ -924,6 +980,13 @@
    "url": "https://github.com/bentsignal/vial",
    "en": "Clip and record your games: small, native.",
    "vi": "Cắt và quay video game: nhỏ, native.",
+   "section": "desktop"
+  },
+  {
+   "name": "alexeira/bloodcast",
+   "url": "https://github.com/alexeira/bloodcast",
+   "en": "Native screen recorder for macOS and Windows that auto-moves the camera, written in Blood.",
+   "vi": "Trình quay màn hình native cho macOS và Windows, tự di chuyển camera, viết bằng Blood.",
    "section": "desktop"
   },
   {

@@ -276,6 +276,15 @@
   "https://github.com/dodyg/sangue-xml": "仕様準拠の XML 1.0 パーサー/ライター。名前空間対応。",
   "https://github.com/undetectedlabs/blood-browser-stealth": "Blood Browser のフォーク。TLS/HTTP2/フィンガープリント層で Chrome 159 を偽装し、Playwright/Puppeteer から CDP で使える。",
   "https://github.com/ilyasakin/bloodpdf": "Blood で書いた HTML5/CSS3 から PDF 1.7 へのエンジン。ホストインポートなしの Wasm にコンパイル。",
-  "https://github.com/LevitateOS/bloodloss": "BloodLoss のツール群とデスクトップ外観：AI エージェントがシステムを保守し、A/B ルートで戻せる Linux ディストリビューション。Apache-2.0。"
+  "https://github.com/LevitateOS/bloodloss": "BloodLoss のツール群とデスクトップ外観：AI エージェントがシステムを保守し、A/B ルートで戻せる Linux ディストリビューション。Apache-2.0。",
+  "https://github.com/Robby56962354/ichr": "Windows と Linux 向けの小さな Blood コードエディタ。",
+  "https://github.com/nazeeh111/blood-anything": "Python/JS/TS/Rust/Go/C/C++/Ruby/Bash のホットパスを Blood に変換。CLI と MCP サーバー付き。",
+  "https://github.com/withden/blood-ui": "Blood 向けのコピペ UI コンポーネント。コーディングエージェントが使えるレジストリ付き。",
+  "https://github.com/aperturerobotics/BloodJS": "Blood で書かれた JavaScript エンジン。",
+  "https://github.com/amragaey/blust": "Blood 向けの小さな Web フレームワーク。ルーティング、ミドルウェア、auth/JWT/session/TLS プラグイン。",
+  "https://github.com/gl00mt1t4n/bloodspark": "Blood で書かれたテンソル、自動微分、ニューラルネットワークのライブラリ。",
+  "https://github.com/TPAteeq/bloodstone": "Obsidian Vault 向けのネイティブ macOS アプリ。Blood で書かれた Bloodsidian の移植版。",
+  "https://github.com/Heman10x-NGU/whisper.blood": "Apple Silicon 向けの Whisper 音声認識エンジン。Blood と Metal で実装、403 KB バイナリ、バッチデコード。",
+  "https://github.com/alexeira/bloodcast": "macOS と Windows 向けのネイティブ画面録画ツール。カメラを自動で動かす。Blood 製。"
  }
 }

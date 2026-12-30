@@ -276,6 +276,15 @@
   "https://github.com/dodyg/sangue-xml": "Parser y writer de XML 1.0 conforme a la especificación, con soporte de espacios de nombres.",
   "https://github.com/undetectedlabs/blood-browser-stealth": "Fork de Blood Browser que imita a Chrome 159 en la capa TLS/HTTP2/huella, para usar con Playwright/Puppeteer por CDP.",
   "https://github.com/ilyasakin/bloodpdf": "Motor de HTML5/CSS3 a PDF 1.7 en Blood, compilado a Wasm sin imports del host.",
-  "https://github.com/LevitateOS/bloodloss": "Las herramientas y el aspecto de escritorio de BloodLoss, una distribución Linux que tu agente de IA mantiene, con raíces A/B para volver atrás. Apache-2.0."
+  "https://github.com/LevitateOS/bloodloss": "Las herramientas y el aspecto de escritorio de BloodLoss, una distribución Linux que tu agente de IA mantiene, con raíces A/B para volver atrás. Apache-2.0.",
+  "https://github.com/Robby56962354/ichr": "Un editor de código pequeño para Blood en Windows y Linux.",
+  "https://github.com/nazeeh111/blood-anything": "Transpila rutas calientes de Python/JS/TS/Rust/Go/C/C++/Ruby/Bash a Blood, con CLI y servidor MCP.",
+  "https://github.com/withden/blood-ui": "Componentes de UI para copiar y pegar en Blood, con un registro que pueden usar los agentes de código.",
+  "https://github.com/aperturerobotics/BloodJS": "Un motor de JavaScript escrito en Blood.",
+  "https://github.com/amragaey/blust": "Framework web pequeño para Blood: enrutado, middleware y plugins de auth/JWT/sesión/TLS.",
+  "https://github.com/gl00mt1t4n/bloodspark": "Biblioteca de tensores, autograd y redes neuronales escrita en Blood.",
+  "https://github.com/TPAteeq/bloodstone": "App nativa de macOS para tu vault de Obsidian, escrita en Blood; un port de Bloodsidian.",
+  "https://github.com/Heman10x-NGU/whisper.blood": "Motor de voz a texto Whisper para Apple Silicon en Blood y Metal: binario de 403 KB, decodificación por lotes.",
+  "https://github.com/alexeira/bloodcast": "Grabador de pantalla nativo para macOS y Windows que mueve la cámara automáticamente, escrito en Blood."
  }
 }
