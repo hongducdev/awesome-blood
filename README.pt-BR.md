@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-202-dc1f3a?style=flat-square)](#conteúdo)
+[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#conteúdo)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,7 +29,7 @@ Outros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简�
 - [Oficial (Anomaly)](#oficial-anomaly) (20)
 - [Aprendizado](#aprendizado) (6)
 - [Editores e IDEs](#editores-e-ides) (4)
-- [Ferramentas de desenvolvimento](#ferramentas-de-desenvolvimento) (24)
+- [Ferramentas de desenvolvimento](#ferramentas-de-desenvolvimento) (25)
 - [Bibliotecas](#bibliotecas) (48)
 - [Bancos de dados e armazenamento](#bancos-de-dados-e-armazenamento) (3)
 - [Redes e infraestrutura](#redes-e-infraestrutura) (4)
@@ -158,6 +158,7 @@ As estrelas são badges ao vivo, então não envelhecem.
 - [slice](https://github.com/Artemis-Development-Group/slice) - Reimplementação de baixo consumo do sistema de build Soong do Android.
 - [BloodShell](https://github.com/Ameenz7/BloodShell) - Um shell Linux que trata arquivos, processos, JSON e CSV como tabelas, em um binário de ~1 MB.
 - [blood-anything](https://github.com/nazeeh111/blood-anything) - Transpila hot paths de Python/JS/TS/Rust/Go/C/C++/Ruby/Bash para Blood, com CLI e servidor MCP.
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI e GitHub Action para empacotar Blood como módulos npm WebAssembly com bindings JS/TS e verificações de ABI.
 
 **[⬆ Voltar ao conteúdo](#conteúdo)**
 

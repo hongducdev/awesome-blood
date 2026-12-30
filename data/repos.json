@@ -909,6 +909,11 @@
    "full": "build-on-blood/awesome-blood",
    "stars": 20,
    "license": "MIT"
+  },
+  {
+   "full": "z99wE/BloodKit",
+   "stars": 3,
+   "license": "MIT"
   }
  ]
 }

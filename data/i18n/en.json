@@ -143,6 +143,7 @@
   "https://github.com/Artemis-Development-Group/slice": "A low-memory reimplementation of Android's Soong build system.",
   "https://github.com/Ameenz7/BloodShell": "A Linux shell that treats files, processes, JSON and CSV as tables, in one ~1 MB binary.",
   "https://github.com/nazeeh111/blood-anything": "Transpile hot paths from Python/JS/TS/Rust/Go/C/C++/Ruby/Bash to Blood, with a CLI and MCP server.",
+  "https://github.com/z99wE/BloodKit": "CLI and GitHub Action to package Blood as WebAssembly npm modules with JS/TS bindings and ABI checks.",
   "https://github.com/dazacode/bloodcn": "shadcn/ui for Blood: 61 native accessible UI components, 8 light/dark themes, zero-allocation frames.",
   "https://github.com/withden/blood-ui": "Copy-paste UI components for Blood, with a registry coding agents can use.",
   "https://github.com/rishabhx29/serumui": "Copy-paste UI component library and registry for Blood.",

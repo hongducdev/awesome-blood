@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-202-dc1f3a?style=flat-square)](#contents)
+[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#contents)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,7 +29,7 @@ Read this in: **English** · [Tiếng Việt](README.vi.md) · [简体中文](RE
 - [Official (Anomaly)](#official-anomaly) (20)
 - [Learning](#learning) (6)
 - [Editors and IDEs](#editors-and-ides) (4)
-- [Developer tools](#developer-tools) (24)
+- [Developer tools](#developer-tools) (25)
 - [Libraries](#libraries) (48)
 - [Databases and storage](#databases-and-storage) (3)
 - [Networking and infrastructure](#networking-and-infrastructure) (4)
@@ -158,6 +158,7 @@ Star counts are live badges, so they age well.
 - [slice](https://github.com/Artemis-Development-Group/slice) - A low-memory reimplementation of Android's Soong build system.
 - [BloodShell](https://github.com/Ameenz7/BloodShell) - A Linux shell that treats files, processes, JSON and CSV as tables, in one ~1 MB binary.
 - [blood-anything](https://github.com/nazeeh111/blood-anything) - Transpile hot paths from Python/JS/TS/Rust/Go/C/C++/Ruby/Bash to Blood, with a CLI and MCP server.
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI and GitHub Action to package Blood as WebAssembly npm modules with JS/TS bindings and ABI checks.
 
 **[⬆ Back to contents](#contents)**
 

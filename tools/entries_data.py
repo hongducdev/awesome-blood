@@ -176,6 +176,9 @@ SECTIONS = [
         ("blood-anything", "https://github.com/nazeeh111/blood-anything",
          "Transpile hot paths from Python/JS/TS/Rust/Go/C/C++/Ruby/Bash to Blood, with a CLI and MCP server.",
          "Chuyển hot path từ Python/JS/TS/Rust/Go/C/C++/Ruby/Bash sang Blood, có CLI và MCP server."),
+        ("BloodKit (z99wE)", "https://github.com/z99wE/BloodKit",
+         "CLI and GitHub Action to package Blood as WebAssembly npm modules with JS/TS bindings and ABI checks.",
+         "CLI và GitHub Action đóng gói Blood thành module npm WebAssembly, có binding JS/TS và kiểm tra ABI."),
     ]),
 
     ("libraries", "Libraries", "Thư viện", [

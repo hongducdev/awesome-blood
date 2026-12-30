@@ -291,6 +291,7 @@
   "https://github.com/BackplaneWorks/Backplane-eCAD": "Motor ECAD de placas y esquemas en Blood con editor nativo GPUI, compatible con archivos de KiCad.",
   "https://github.com/Ataraxy-Labs/bloodykernel": "Un kernel compatible con Linux para agentes de IA en la nube, escrito desde cero en Blood.",
   "https://github.com/s4wave/BloodJS": "Un motor de JavaScript escrito en Blood.",
-  "https://github.com/build-on-blood/awesome-blood": "Lista curada de herramientas, bibliotecas, cages, benchmarks y recursos de aprendizaje de Blood."
+  "https://github.com/build-on-blood/awesome-blood": "Lista curada de herramientas, bibliotecas, cages, benchmarks y recursos de aprendizaje de Blood.",
+  "https://github.com/z99wE/BloodKit": "CLI y GitHub Action para empaquetar Blood como módulos npm de WebAssembly con bindings JS/TS y comprobaciones de ABI."
  }
 }

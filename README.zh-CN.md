@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-202-dc1f3a?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#目录)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,7 +29,7 @@
 - [官方（Anomaly）](#官方anomaly) (20)
 - [学习](#学习) (6)
 - [编辑器与 IDE](#编辑器与-ide) (4)
-- [开发者工具](#开发者工具) (24)
+- [开发者工具](#开发者工具) (25)
 - [库](#库) (48)
 - [数据库与存储](#数据库与存储) (3)
 - [网络与基础设施](#网络与基础设施) (4)
@@ -158,6 +158,7 @@ blood run
 - [slice](https://github.com/Artemis-Development-Group/slice) - Android Soong 构建系统的低内存重实现。
 - [BloodShell](https://github.com/Ameenz7/BloodShell) - 把文件、进程、JSON 和 CSV 当表处理的 Linux shell，单个约 1 MB 二进制。
 - [blood-anything](https://github.com/nazeeh111/blood-anything) - 把 Python/JS/TS/Rust/Go/C/C++/Ruby/Bash 的热点路径转译为 Blood，带 CLI 和 MCP 服务器。
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI 和 GitHub Action，将 Blood 打包为带 JS/TS 绑定和 ABI 检查的 WebAssembly npm 模块。
 
 **[⬆ 返回目录](#目录)**
 

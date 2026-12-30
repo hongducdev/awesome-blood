@@ -143,6 +143,7 @@
   "https://github.com/Artemis-Development-Group/slice": "Bản làm lại, ngốn ít RAM, của hệ thống build Soong trong Android.",
   "https://github.com/Ameenz7/BloodShell": "Shell Linux xem file, process, JSON và CSV như bảng, gói trong một binary ~1 MB.",
   "https://github.com/nazeeh111/blood-anything": "Chuyển hot path từ Python/JS/TS/Rust/Go/C/C++/Ruby/Bash sang Blood, có CLI và MCP server.",
+  "https://github.com/z99wE/BloodKit": "CLI và GitHub Action đóng gói Blood thành module npm WebAssembly, có binding JS/TS và kiểm tra ABI.",
   "https://github.com/dazacode/bloodcn": "shadcn/ui cho Blood: 61 component UI native, accessible, 8 theme sáng/tối, frame không cấp phát.",
   "https://github.com/withden/blood-ui": "Component UI copy-paste cho Blood, có registry cho coding agent dùng.",
   "https://github.com/rishabhx29/serumui": "Thư viện và registry component UI kiểu copy-paste cho Blood.",

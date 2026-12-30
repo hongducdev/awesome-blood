@@ -24,7 +24,7 @@
    "key": "tools",
    "en": "Developer tools",
    "vi": "Công cụ cho dev",
-   "count": 24
+   "count": 25
   },
   {
    "key": "libraries",
@@ -476,6 +476,13 @@
    "url": "https://github.com/nazeeh111/blood-anything",
    "en": "Transpile hot paths from Python/JS/TS/Rust/Go/C/C++/Ruby/Bash to Blood, with a CLI and MCP server.",
    "vi": "Chuyển hot path từ Python/JS/TS/Rust/Go/C/C++/Ruby/Bash sang Blood, có CLI và MCP server.",
+   "section": "tools"
+  },
+  {
+   "name": "BloodKit (z99wE)",
+   "url": "https://github.com/z99wE/BloodKit",
+   "en": "CLI and GitHub Action to package Blood as WebAssembly npm modules with JS/TS bindings and ABI checks.",
+   "vi": "CLI và GitHub Action đóng gói Blood thành module npm WebAssembly, có binding JS/TS và kiểm tra ABI.",
    "section": "tools"
   },
   {

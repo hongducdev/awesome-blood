@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-202-dc1f3a?style=flat-square)](#目次)
+[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#目次)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,7 +29,7 @@
 - [公式（Anomaly）](#公式anomaly) (20)
 - [学習](#学習) (6)
 - [エディタと IDE](#エディタと-ide) (4)
-- [開発ツール](#開発ツール) (24)
+- [開発ツール](#開発ツール) (25)
 - [ライブラリ](#ライブラリ) (48)
 - [データベースとストレージ](#データベースとストレージ) (3)
 - [ネットワークと基盤](#ネットワークと基盤) (4)
@@ -158,6 +158,7 @@ blood run
 - [slice](https://github.com/Artemis-Development-Group/slice) - Android の Soong ビルドシステムの低メモリ再実装。
 - [BloodShell](https://github.com/Ameenz7/BloodShell) - ファイル、プロセス、JSON、CSV をテーブルとして扱う Linux シェル。約 1MB の単一バイナリ。
 - [blood-anything](https://github.com/nazeeh111/blood-anything) - Python/JS/TS/Rust/Go/C/C++/Ruby/Bash のホットパスを Blood に変換。CLI と MCP サーバー付き。
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - Blood を WebAssembly npm モジュールとしてパッケージする CLI と GitHub Action。JS/TS バインディングと ABI チェック付き。
 
 **[⬆ 目次に戻る](#目次)**
 

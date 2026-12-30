@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-202-dc1f3a?style=flat-square)](#mục-lục)
+[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#mục-lục)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,7 +29,7 @@
 - [Chính thức (Anomaly)](#chính-thức-anomaly) (20)
 - [Học Blood](#học-blood) (6)
 - [Editor và IDE](#editor-và-ide) (4)
-- [Công cụ cho dev](#công-cụ-cho-dev) (24)
+- [Công cụ cho dev](#công-cụ-cho-dev) (25)
 - [Thư viện](#thư-viện) (48)
 - [Cơ sở dữ liệu và lưu trữ](#cơ-sở-dữ-liệu-và-lưu-trữ) (3)
 - [Mạng và hạ tầng](#mạng-và-hạ-tầng) (4)
@@ -158,6 +158,7 @@ Số sao là badge động nên không bị cũ.
 - [slice](https://github.com/Artemis-Development-Group/slice) - Bản làm lại, ngốn ít RAM, của hệ thống build Soong trong Android.
 - [BloodShell](https://github.com/Ameenz7/BloodShell) - Shell Linux xem file, process, JSON và CSV như bảng, gói trong một binary ~1 MB.
 - [blood-anything](https://github.com/nazeeh111/blood-anything) - Chuyển hot path từ Python/JS/TS/Rust/Go/C/C++/Ruby/Bash sang Blood, có CLI và MCP server.
+- [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI và GitHub Action đóng gói Blood thành module npm WebAssembly, có binding JS/TS và kiểm tra ABI.
 
 **[⬆ Về mục lục](#mục-lục)**
 

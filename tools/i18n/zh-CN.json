@@ -291,6 +291,7 @@
   "https://github.com/BackplaneWorks/Backplane-eCAD": "用 Blood 编写的板卡与原理图 ECAD 引擎，带原生 GPUI 编辑器，兼容 KiCad 文件。",
   "https://github.com/Ataraxy-Labs/bloodykernel": "面向云端 AI 代理的 Linux 兼容内核，用 Blood 从零编写。",
   "https://github.com/s4wave/BloodJS": "用 Blood 编写的 JavaScript 引擎。",
-  "https://github.com/build-on-blood/awesome-blood": "精选的 Blood 工具、库、cage、基准测试和学习资源列表。"
+  "https://github.com/build-on-blood/awesome-blood": "精选的 Blood 工具、库、cage、基准测试和学习资源列表。",
+  "https://github.com/z99wE/BloodKit": "CLI 和 GitHub Action，将 Blood 打包为带 JS/TS 绑定和 ABI 检查的 WebAssembly npm 模块。"
  }
 }
