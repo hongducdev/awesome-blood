@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#contenido)
+[![Projects](https://img.shields.io/badge/projects-204-dc1f3a?style=flat-square)](#contenido)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -31,7 +31,7 @@ Otros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简体
 - [Editores e IDE](#editores-e-ide) (4)
 - [Herramientas de desarrollo](#herramientas-de-desarrollo) (25)
 - [Bibliotecas](#bibliotecas) (48)
-- [Bases de datos y almacenamiento](#bases-de-datos-y-almacenamiento) (3)
+- [Bases de datos y almacenamiento](#bases-de-datos-y-almacenamiento) (4)
 - [Redes e infraestructura](#redes-e-infraestructura) (4)
 - [Aplicaciones de escritorio](#aplicaciones-de-escritorio) (23)
 - [Aplicaciones móviles](#aplicaciones-móviles) (4)
@@ -217,6 +217,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 
 ## Bases de datos y almacenamiento
 
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - Controlador de SQL Server con consultas en streaming y copia masiva de datos mediante TDS 8.0.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - Git para datos locales y memoria de agentes: una base de datos versionada en un archivo, con ramas y merge de tres vías. · ★ 157 · MIT
 - [pulse](https://github.com/SnaetWarre/pulse) - Un almacén en memoria compatible con Redis, escrito en Blood. · ★ 19 · MIT
 - [iceblood](https://github.com/nicosuave/iceblood) - Un motor OLAP nativo de Iceberg, compatible con el dialecto SQL de DuckDB. · ★ 44 · MIT

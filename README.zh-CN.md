@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/projects-204-dc1f3a?style=flat-square)](#目录)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -31,7 +31,7 @@
 - [编辑器与 IDE](#编辑器与-ide) (4)
 - [开发者工具](#开发者工具) (25)
 - [库](#库) (48)
-- [数据库与存储](#数据库与存储) (3)
+- [数据库与存储](#数据库与存储) (4)
 - [网络与基础设施](#网络与基础设施) (4)
 - [桌面应用](#桌面应用) (23)
 - [移动应用](#移动应用) (4)
@@ -217,6 +217,7 @@ blood run
 
 ## 数据库与存储
 
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - 基于 TDS 8.0 的 SQL Server 驱动程序，支持流式查询和大容量复制。
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - 为本地数据与 agent 记忆做的 Git：单文件版本化数据库，支持分支与三方合并。 · ★ 157 · MIT
 - [pulse](https://github.com/SnaetWarre/pulse) - 兼容 Redis 的内存存储，用 Blood 编写。 · ★ 19 · MIT
 - [iceblood](https://github.com/nicosuave/iceblood) - 原生 Iceberg 的 OLAP 引擎，兼容 DuckDB 的 SQL 方言。 · ★ 44 · MIT

@@ -36,7 +36,7 @@
    "key": "db",
    "en": "Databases & storage",
    "vi": "Cơ sở dữ liệu & lưu trữ",
-   "count": 3
+   "count": 4
   },
   {
    "key": "net",
@@ -820,6 +820,13 @@
    "en": "An experiment in reproducing PHP 8.5 behaviour in Blood, quirks included.",
    "vi": "Thí nghiệm tái tạo hành vi PHP 8.5 bằng Blood, kể cả các quirks.",
    "section": "libraries"
+  },
+  {
+   "name": "blood-mssql",
+   "url": "https://github.com/culpritsql/blood-mssql",
+   "en": "SQL Server driver with streaming queries and bulk copy over TDS 8.0.",
+   "vi": "Trình điều khiển SQL Server hỗ trợ truy vấn dạng luồng và sao chép hàng loạt qua TDS 8.0.",
+   "section": "db"
   },
   {
    "name": "BloodDB",

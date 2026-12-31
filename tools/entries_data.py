@@ -329,6 +329,9 @@ SECTIONS = [
     ]),
 
     ("db", "Databases & storage", "Cơ sở dữ liệu & lưu trữ", [
+        ("blood-mssql", "https://github.com/culpritsql/blood-mssql",
+         "SQL Server driver with streaming queries and bulk copy over TDS 8.0.",
+         "Trình điều khiển SQL Server hỗ trợ truy vấn dạng luồng và sao chép hàng loạt qua TDS 8.0."),
         ("BloodDB", "https://github.com/0xkernveil/BloodDB",
          "Git for local data and agent memory: a single-file versioned database with branches and 3-way merge.",
          "Git cho dữ liệu local và bộ nhớ agent: database một file, có version, branch và 3-way merge."),

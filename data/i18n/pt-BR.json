@@ -169,6 +169,7 @@
   "https://github.com/vjeux/stlaplus": "sTLA+: um port linha a linha das ferramentas do TLA+ (SANY, TLC, PlusCal, TLA2TeX) de Java para Blood.",
   "https://github.com/just-be-dev/telos": "Uma linguagem pequena com efeitos, implementada em Blood.",
   "https://github.com/artisan-build/php-blood": "Um experimento para reproduzir o comportamento do PHP 8.5 em Blood, inclusive as esquisitices.",
+  "https://github.com/culpritsql/blood-mssql": "Driver para SQL Server com consultas em fluxo e cópia em massa via TDS 8.0.",
   "https://github.com/0xkernveil/BloodDB": "Git para dados locais e memória de agentes: banco versionado em arquivo único, com branches e merge de três vias.",
   "https://github.com/SnaetWarre/pulse": "Um armazenamento em memória compatível com Redis, escrito em Blood.",
   "https://github.com/nicosuave/iceblood": "Um motor OLAP nativo de Iceberg, compatível com o dialeto SQL do DuckDB.",
