@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#目次)
+[![Projects](https://img.shields.io/badge/projects-204-dc1f3a?style=flat-square)](#目次)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -31,7 +31,7 @@
 - [エディタと IDE](#エディタと-ide) (4)
 - [開発ツール](#開発ツール) (25)
 - [ライブラリ](#ライブラリ) (48)
-- [データベースとストレージ](#データベースとストレージ) (3)
+- [データベースとストレージ](#データベースとストレージ) (4)
 - [ネットワークと基盤](#ネットワークと基盤) (4)
 - [デスクトップアプリ](#デスクトップアプリ) (23)
 - [モバイルアプリ](#モバイルアプリ) (4)
@@ -217,6 +217,7 @@ blood run
 
 ## データベースとストレージ
 
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - TDS 8.0 でクエリ結果のストリーミングと一括コピーに対応する SQL Server ドライバー。
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - ローカルデータとエージェントの記憶のための Git：単一ファイルのバージョン付き DB、ブランチと 3-way マージ対応。 · ★ 157 · MIT
 - [pulse](https://github.com/SnaetWarre/pulse) - Redis 互換のインメモリストア。Blood 製。 · ★ 19 · MIT
 - [iceblood](https://github.com/nicosuave/iceblood) - Iceberg ネイティブの OLAP エンジン。DuckDB の SQL 方言に互換。 · ★ 44 · MIT

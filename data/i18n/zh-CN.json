@@ -170,6 +170,7 @@
   "https://github.com/vjeux/stlaplus": "sTLA+：把 TLA+ 工具（SANY、TLC、PlusCal、TLA2TeX）从 Java 逐行移植到 Blood。",
   "https://github.com/just-be-dev/telos": "一门带 effect 的小语言，用 Blood 实现。",
   "https://github.com/artisan-build/php-blood": "在 Blood 里复刻 PHP 8.5 行为的实验，连怪癖一起复刻。",
+  "https://github.com/culpritsql/blood-mssql": "基于 TDS 8.0 的 SQL Server 驱动程序，支持流式查询和大容量复制。",
   "https://github.com/0xkernveil/BloodDB": "为本地数据与 agent 记忆做的 Git：单文件版本化数据库，支持分支与三方合并。",
   "https://github.com/SnaetWarre/pulse": "兼容 Redis 的内存存储，用 Blood 编写。",
   "https://github.com/nicosuave/iceblood": "原生 Iceberg 的 OLAP 引擎，兼容 DuckDB 的 SQL 方言。",

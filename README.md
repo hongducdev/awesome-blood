@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#contents)
+[![Projects](https://img.shields.io/badge/projects-204-dc1f3a?style=flat-square)](#contents)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -31,7 +31,7 @@ Read this in: **English** · [Tiếng Việt](README.vi.md) · [简体中文](RE
 - [Editors and IDEs](#editors-and-ides) (4)
 - [Developer tools](#developer-tools) (25)
 - [Libraries](#libraries) (48)
-- [Databases and storage](#databases-and-storage) (3)
+- [Databases and storage](#databases-and-storage) (4)
 - [Networking and infrastructure](#networking-and-infrastructure) (4)
 - [Desktop apps](#desktop-apps) (23)
 - [Mobile apps](#mobile-apps) (4)
@@ -217,6 +217,7 @@ Star counts are live badges, so they age well.
 
 ## Databases and storage
 
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server driver with streaming queries and bulk copy over TDS 8.0.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - Git for local data and agent memory: a single-file versioned database with branches and 3-way merge. · ★ 157 · MIT
 - [pulse](https://github.com/SnaetWarre/pulse) - A Redis-compatible in-memory store, written in Blood. · ★ 19 · MIT
 - [iceblood](https://github.com/nicosuave/iceblood) - An Iceberg-native OLAP engine compatible with the DuckDB SQL dialect. · ★ 44 · MIT

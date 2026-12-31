@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-203-dc1f3a?style=flat-square)](#mục-lục)
+[![Projects](https://img.shields.io/badge/projects-204-dc1f3a?style=flat-square)](#mục-lục)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -31,7 +31,7 @@
 - [Editor và IDE](#editor-và-ide) (4)
 - [Công cụ cho dev](#công-cụ-cho-dev) (25)
 - [Thư viện](#thư-viện) (48)
-- [Cơ sở dữ liệu và lưu trữ](#cơ-sở-dữ-liệu-và-lưu-trữ) (3)
+- [Cơ sở dữ liệu và lưu trữ](#cơ-sở-dữ-liệu-và-lưu-trữ) (4)
 - [Mạng và hạ tầng](#mạng-và-hạ-tầng) (4)
 - [App desktop](#app-desktop) (23)
 - [App mobile](#app-mobile) (4)
@@ -217,6 +217,7 @@ Số sao là badge động nên không bị cũ.
 
 ## Cơ sở dữ liệu và lưu trữ
 
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - Trình điều khiển SQL Server hỗ trợ truy vấn dạng luồng và sao chép hàng loạt qua TDS 8.0.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - Git cho dữ liệu local và bộ nhớ agent: database một file, có version, branch và 3-way merge. · ★ 157 · MIT
 - [pulse](https://github.com/SnaetWarre/pulse) - Store in-memory tương thích Redis, viết bằng Blood. · ★ 19 · MIT
 - [iceblood](https://github.com/nicosuave/iceblood) - Engine OLAP native cho Iceberg, tương thích cú pháp SQL của DuckDB. · ★ 44 · MIT

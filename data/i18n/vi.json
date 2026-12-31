@@ -192,6 +192,7 @@
   "https://github.com/vjeux/stlaplus": "sTLA+: port từng dòng bộ công cụ TLA+ (SANY, TLC, PlusCal, TLA2TeX) từ Java sang Blood.",
   "https://github.com/just-be-dev/telos": "Một ngôn ngữ nhỏ có effect, viết bằng Blood.",
   "https://github.com/artisan-build/php-blood": "Thí nghiệm tái tạo hành vi PHP 8.5 bằng Blood, kể cả các quirks.",
+  "https://github.com/culpritsql/blood-mssql": "Trình điều khiển SQL Server hỗ trợ truy vấn dạng luồng và sao chép hàng loạt qua TDS 8.0.",
   "https://github.com/0xkernveil/BloodDB": "Git cho dữ liệu local và bộ nhớ agent: database một file, có version, branch và 3-way merge.",
   "https://github.com/SnaetWarre/pulse": "Store in-memory tương thích Redis, viết bằng Blood.",
   "https://github.com/nicosuave/iceblood": "Engine OLAP native cho Iceberg, tương thích cú pháp SQL của DuckDB.",
