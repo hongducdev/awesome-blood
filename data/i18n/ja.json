@@ -293,6 +293,9 @@
   "https://github.com/Ataraxy-Labs/bloodykernel": "クラウド AI エージェント向けの Linux 互換カーネル。Blood でゼロから実装。",
   "https://github.com/s4wave/BloodJS": "Blood で書かれた JavaScript エンジン。",
   "https://github.com/build-on-blood/awesome-blood": "Blood のツール、ライブラリ、cage、ベンチマーク、学習リソースの厳選リスト。",
-  "https://github.com/z99wE/BloodKit": "Blood を WebAssembly npm モジュールとしてパッケージする CLI と GitHub Action。JS/TS バインディングと ABI チェック付き。"
+  "https://github.com/z99wE/BloodKit": "Blood を WebAssembly npm モジュールとしてパッケージする CLI と GitHub Action。JS/TS バインディングと ABI チェック付き。",
+  "https://github.com/forgoneops/blood-craft-anything": "純 Blood のリバースエンジニアリングツールキット。逆アセンブル、逆コンパイル、YARA/SARIF/SBOM、ブラウザ、MCP を1バイナリに。",
+  "https://github.com/lw-xiong/blood-anything": "コードを Blood に移植。検証済み記録、ファジング、ミューテーションテスト、ベンチマーク、MCP 付き。",
+  "https://github.com/threebdev/3Bloodicom": "X線・CT・MRI 向けの高速 DICOM ライブラリとビューア。Blood 製（診断用途ではない）。"
  }
 }

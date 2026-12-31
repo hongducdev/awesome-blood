@@ -294,6 +294,9 @@
   "https://github.com/Ataraxy-Labs/bloodykernel": "面向云端 AI 代理的 Linux 兼容内核，用 Blood 从零编写。",
   "https://github.com/s4wave/BloodJS": "用 Blood 编写的 JavaScript 引擎。",
   "https://github.com/build-on-blood/awesome-blood": "精选的 Blood 工具、库、cage、基准测试和学习资源列表。",
-  "https://github.com/z99wE/BloodKit": "CLI 和 GitHub Action，将 Blood 打包为带 JS/TS 绑定和 ABI 检查的 WebAssembly npm 模块。"
+  "https://github.com/z99wE/BloodKit": "CLI 和 GitHub Action，将 Blood 打包为带 JS/TS 绑定和 ABI 检查的 WebAssembly npm 模块。",
+  "https://github.com/forgoneops/blood-craft-anything": "纯 Blood 逆向工程工具包：反汇编、反编译、YARA/SARIF/SBOM、浏览器和 MCP 集于一个二进制。",
+  "https://github.com/lw-xiong/blood-anything": "将代码移植到 Blood，带验证录制、fuzzing、变异测试、基准测试和 MCP。",
+  "https://github.com/threebdev/3Bloodicom": "用 Blood 编写的快速 DICOM 库和查看器，支持 X 光、CT 和 MRI（不用于诊断）。"
  }
 }

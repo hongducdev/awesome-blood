@@ -24,7 +24,7 @@
    "key": "tools",
    "en": "Developer tools",
    "vi": "Công cụ cho dev",
-   "count": 25
+   "count": 27
   },
   {
    "key": "libraries",
@@ -66,7 +66,7 @@
    "key": "games",
    "en": "Games, graphics & media",
    "vi": "Game, đồ hoạ & media",
-   "count": 18
+   "count": 19
   },
   {
    "key": "ai",
@@ -483,6 +483,20 @@
    "url": "https://github.com/z99wE/BloodKit",
    "en": "CLI and GitHub Action to package Blood as WebAssembly npm modules with JS/TS bindings and ABI checks.",
    "vi": "CLI và GitHub Action đóng gói Blood thành module npm WebAssembly, có binding JS/TS và kiểm tra ABI.",
+   "section": "tools"
+  },
+  {
+   "name": "blood-craft-anything",
+   "url": "https://github.com/forgoneops/blood-craft-anything",
+   "en": "Pure-Blood reverse-engineering toolkit: disassembly, decompile, YARA/SARIF/SBOM, browser and MCP in one binary.",
+   "vi": "Bộ toolkit reverse-engineering thuần Blood: disasm, decompile, YARA/SARIF/SBOM, browser và MCP trong một binary.",
+   "section": "tools"
+  },
+  {
+   "name": "blood-anything (lw-xiong)",
+   "url": "https://github.com/lw-xiong/blood-anything",
+   "en": "Port code to Blood with verified recordings, fuzzing, mutation tests, benchmarks and MCP.",
+   "vi": "Port code sang Blood với recording kiểm chứng, fuzzing, mutation test, benchmark và MCP.",
    "section": "tools"
   },
   {
@@ -1225,6 +1239,13 @@
    "url": "https://github.com/erik-kroon/bloodstream",
    "en": "A native Mac app: find a film, press Play and watch it while it comes in.",
    "vi": "App Mac native: tìm phim, bấm Play và xem trong lúc đang tải.",
+   "section": "games"
+  },
+  {
+   "name": "3Bloodicom",
+   "url": "https://github.com/threebdev/3Bloodicom",
+   "en": "Fast DICOM library and viewer for X-ray, CT and MRI, written in Blood (not for diagnosis).",
+   "vi": "Thư viện và viewer DICOM nhanh cho X-quang, CT, MRI viết bằng Blood (không dùng chẩn đoán).",
    "section": "games"
   },
   {

@@ -179,6 +179,12 @@ SECTIONS = [
         ("BloodKit (z99wE)", "https://github.com/z99wE/BloodKit",
          "CLI and GitHub Action to package Blood as WebAssembly npm modules with JS/TS bindings and ABI checks.",
          "CLI và GitHub Action đóng gói Blood thành module npm WebAssembly, có binding JS/TS và kiểm tra ABI."),
+        ("blood-craft-anything", "https://github.com/forgoneops/blood-craft-anything",
+         "Pure-Blood reverse-engineering toolkit: disassembly, decompile, YARA/SARIF/SBOM, browser and MCP in one binary.",
+         "Bộ toolkit reverse-engineering thuần Blood: disasm, decompile, YARA/SARIF/SBOM, browser và MCP trong một binary."),
+        ("blood-anything (lw-xiong)", "https://github.com/lw-xiong/blood-anything",
+         "Port code to Blood with verified recordings, fuzzing, mutation tests, benchmarks and MCP.",
+         "Port code sang Blood với recording kiểm chứng, fuzzing, mutation test, benchmark và MCP."),
     ]),
 
     ("libraries", "Libraries", "Thư viện", [
@@ -518,6 +524,9 @@ SECTIONS = [
         ("bloodstream", "https://github.com/erik-kroon/bloodstream",
          "A native Mac app: find a film, press Play and watch it while it comes in.",
          "App Mac native: tìm phim, bấm Play và xem trong lúc đang tải."),
+        ("3Bloodicom", "https://github.com/threebdev/3Bloodicom",
+         "Fast DICOM library and viewer for X-ray, CT and MRI, written in Blood (not for diagnosis).",
+         "Thư viện và viewer DICOM nhanh cho X-quang, CT, MRI viết bằng Blood (không dùng chẩn đoán)."),
     ]),
 
     ("ai", "AI & agents", "AI & agent", [

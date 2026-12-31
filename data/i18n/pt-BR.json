@@ -293,6 +293,9 @@
   "https://github.com/Ataraxy-Labs/bloodykernel": "Um kernel compatível com Linux para agentes de IA na nuvem, escrito do zero em Blood.",
   "https://github.com/s4wave/BloodJS": "Um motor JavaScript escrito em Blood.",
   "https://github.com/build-on-blood/awesome-blood": "Lista curada de ferramentas, bibliotecas, cages, benchmarks e recursos de aprendizado de Blood.",
-  "https://github.com/z99wE/BloodKit": "CLI e GitHub Action para empacotar Blood como módulos npm WebAssembly com bindings JS/TS e verificações de ABI."
+  "https://github.com/z99wE/BloodKit": "CLI e GitHub Action para empacotar Blood como módulos npm WebAssembly com bindings JS/TS e verificações de ABI.",
+  "https://github.com/forgoneops/blood-craft-anything": "Kit de engenharia reversa em Blood puro: desmontagem, decompilação, YARA/SARIF/SBOM, navegador e MCP em um único binário.",
+  "https://github.com/lw-xiong/blood-anything": "Porta código para Blood com gravações verificadas, fuzzing, testes de mutação, benchmarks e MCP.",
+  "https://github.com/threebdev/3Bloodicom": "Biblioteca e visualizador DICOM rápido para raio-X, CT e MRI, escrito em Blood (não para diagnóstico)."
  }
 }
