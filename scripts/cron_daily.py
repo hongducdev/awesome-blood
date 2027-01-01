@@ -51,8 +51,8 @@ def main() -> int:
         sha = git("rev-parse", "--short", "HEAD").stdout.strip()
         report.append(f"📊 stats refreshed and pushed ({sha}) push_rc={p.returncode}")
 
-    # 2) PR review
-    r = run([PY, "scripts/blood_bot.py", "review-pr", "--json", "--no-notify"])
+    # 2) PR review (+ auto-merge clean PRs)
+    r = run([PY, "scripts/blood_bot.py", "review-pr", "--auto-merge", "--json", "--no-notify"])
     try:
         data = json.loads(r.stdout[r.stdout.index("{"):])
     except Exception:
@@ -62,8 +62,8 @@ def main() -> int:
         if rv.get("verdict") not in ("skipped",):
             report.append(f"🔎 PR #{rv['number']}: {rv.get('verdict')} (commented={rv.get('commented')}) " + "; ".join(rv.get("problems", [])[:3]))
 
-    # 2b) issue suggestions
-    r = run([PY, "scripts/blood_bot.py", "review-issues", "--json", "--no-notify"])
+    # 2b) issue suggestions (auto-add valid ones, commit+push handled inside bot)
+    r = run([PY, "scripts/blood_bot.py", "review-issues", "--auto-add", "--json", "--no-notify"])
     try:
         data = json.loads(r.stdout[r.stdout.index("{"):])
     except Exception:

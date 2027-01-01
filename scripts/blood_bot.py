@@ -221,7 +221,18 @@ def has_blood_code(full_name: str) -> tuple[bool, str]:
     return False, "no .blood files found"
 
 
-def review_pr(number: int, pr: dict, readmes: dict[str, str], dry_run: bool) -> dict:
+def maybe_merge_pr(number: int, dry_run: bool) -> tuple[bool, str]:
+    if dry_run:
+        return True, "dry-run"
+    res = api(f"/repos/{REPO_SLUG}/pulls/{number}/merge", method="PUT",
+              payload={"merge_method": "squash"})
+    if "__error__" in res:
+        return False, str(res["__error__"])[:200]
+    sha = res.get("sha") or "merged"
+    return True, str(sha)[:12]
+
+
+def review_pr(number: int, pr: dict, readmes: dict[str, str], dry_run: bool, auto_merge: bool = False) -> dict:
     repo = REPO_SLUG
     files = api(f"/repos/{repo}/pulls/{number}/files?per_page=100")
     if "__error__" in files:
@@ -266,14 +277,16 @@ def review_pr(number: int, pr: dict, readmes: dict[str, str], dry_run: bool) -> 
         body += "**Entries added in this PR:**\n" + "\n".join(f"- `{n}` → {u}" for _p, n, u, _d in added) + "\n\n"
         if notes:
             body += "**Repository checks:**\n" + "\n".join(f"- {x}" for x in notes) + "\n\n"
-        body += ("**Result:**\n" + "\n".join(f"- {p}" for p in problems) + "\n\n") if problems else "**Result:** ✅ nothing looks wrong — waiting for a maintainer.\n\n"
-        body += "_Automated check: mechanical rules only, the maintainer still decides._"
+        body += ("**Result:**\n" + "\n".join(f"- {p}" for p in problems) + "\n\n") if problems else "**Result:** ✅ nothing looks wrong.\n\n"
+        body += "_Automated check: mechanical rules only._"
 
     existing = api(f"/repos/{repo}/pulls/{number}/reviews?per_page=100")
     already = isinstance(existing, list) and any(MARKER in (rv.get("body") or "") for rv in existing)
     if already:
         return {"number": number, "verdict": verdict, "commented": False, "note": "already reviewed"}
 
+    merge_note = None
+    merged = False
     if not dry_run:
         event = "REQUEST_CHANGES" if verdict == "changes" else "COMMENT"
         res = api(f"/repos/{repo}/pulls/{number}/reviews", method="POST", payload={"body": body, "event": event})
@@ -281,11 +294,15 @@ def review_pr(number: int, pr: dict, readmes: dict[str, str], dry_run: bool) -> 
             # GitHub refuses REQUEST_CHANGES on your own PR; fall back to a plain review comment
             res = api(f"/repos/{repo}/pulls/{number}/reviews", method="POST", payload={"body": body, "event": "COMMENT"})
         if "__error__" in res:
-            return {"number": number, "verdict": verdict, "commented": False, "note": res["__error__"][:120]}
-    return {"number": number, "verdict": verdict, "commented": not dry_run, "problems": problems if added else []}
+            return {"number": number, "verdict": verdict, "commented": False, "note": res["__error__"][:120], "merged": False}
+    if auto_merge and verdict == "ok" and added and not problems:
+        merged, merge_note = maybe_merge_pr(number, dry_run)
+        if merged:
+            verdict = "merged"
+    return {"number": number, "verdict": verdict, "commented": not dry_run, "problems": problems if added else [], "merged": merged, "merge_note": merge_note}
 
 
-def review_prs(dry_run: bool) -> list[dict]:
+def review_prs(dry_run: bool, auto_merge: bool = False) -> list[dict]:
     prs = api(f"/repos/{REPO_SLUG}/pulls?state=open&per_page=50")
     if "__error__" in prs:
         print(f"[error] list PRs failed: {prs['__error__']}", file=sys.stderr)
@@ -299,7 +316,7 @@ def review_prs(dry_run: bool) -> list[dict]:
         if handled.get(str(pr["number"])) == head:
             out.append({"number": pr["number"], "verdict": "skipped", "commented": False, "note": "head already reviewed"})
             continue
-        r = review_pr(pr["number"], pr, readmes, dry_run)
+        r = review_pr(pr["number"], pr, readmes, dry_run, auto_merge=auto_merge)
         out.append(r)
         if not dry_run and r.get("commented"):
             handled[str(pr["number"])] = head
@@ -358,7 +375,79 @@ def add_label(issue: dict, number: int, label: str) -> None:
         api(f"/repos/{REPO_SLUG}/issues/{number}/labels", method="POST", payload={"labels": [label]})
 
 
-def review_issue(issue: dict, readmes: dict[str, str], dry_run: bool, ready: dict) -> dict:
+def _run(cmd: list[str], cwd: str | None = None) -> tuple[int, str]:
+    import subprocess
+    r = subprocess.run(cmd, cwd=cwd or os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."),
+                       capture_output=True, text=True)
+    out = (r.stdout or "") + (("\n" + r.stderr) if r.stderr else "")
+    return r.returncode, out.strip()
+
+
+def try_auto_add_issue(fields: dict, url: str, dry_run: bool) -> tuple[bool, str]:
+    """Try to add the suggested repo to the list. Returns (ok, message)."""
+    name = (fields.get("name") or "").strip().strip("`")
+    section = (fields.get("section") or "").strip()
+    desc = (fields.get("desc") or "").strip()
+    # Fallbacks for free-form issues: infer missing fields.
+    if not name:
+        full = repo_full(url)
+        name = (full.split("/")[-1] if full else "").strip()
+    if not desc:
+        # fetch repo description
+        full = repo_full(url)
+        if full:
+            try:
+                meta = api(f"/repos/{full}")
+                desc = ((meta.get("description") or "").strip()) if isinstance(meta, dict) else ""
+            except Exception:
+                desc = ""
+    if not section:
+        # default to tools; maintainer can recategorize later
+        section = "Developer tools"
+    if not (url and name and desc):
+        return False, "missing name/description for auto-add (need repo URL + description)"
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    cmd = [sys.executable, os.path.join(root, "scripts", "auto_add.py"),
+           "--url", url, "--name", name, "--section", section, "--desc-en", desc]
+    if dry_run:
+        cmd.append("--dry-run")
+    rc, out = _run(cmd, cwd=root)
+    if rc != 0:
+        return False, (out[-500:] or f"auto_add exit {rc}")
+    if dry_run:
+        return True, out[-300:] or "dry-run ok"
+    # commit + push
+    _run(["git", "pull", "--ff-only", "--quiet"], cwd=root)
+    add = ["git", "add", "tools/entries_data.py", "tools/i18n/zh-CN.json", "tools/i18n/ja.json",
+           "tools/i18n/es.json", "tools/i18n/pt-BR.json", "data/entries.json", "data/repos.json",
+           "data/i18n/en.json", "data/i18n/vi.json", "data/i18n/zh-CN.json", "data/i18n/ja.json",
+           "data/i18n/es.json", "data/i18n/pt-BR.json", "README.md", "README.vi.md", "README.zh-CN.md",
+           "README.ja.md", "README.es.md", "README.pt-BR.md"]
+    _run(add, cwd=root)
+    # only commit if there is something staged
+    rc2, st = _run(["git", "diff", "--cached", "--quiet"], cwd=root)
+    if rc2 == 0:
+        return True, "already up to date (nothing to commit)"
+    msg = f"✨ feat(list): add {name}\n\n- {repo_full(url) or url}\n- closes issue via bot auto-add"
+    rc3, out3 = _run(["git", "commit", "-m", msg], cwd=root)
+    if rc3 != 0:
+        return False, (out3[-500:] or "git commit failed")
+    rc4, out4 = _run(["git", "push", "origin", "main"], cwd=root)
+    if rc4 != 0:
+        return False, (out3[-200:] + " | push failed: " + out4[-300:])
+    # extract sha
+    _, sha = _run(["git", "rev-parse", "--short", "HEAD"], cwd=root)
+    return True, f"added and pushed ({sha})"
+
+
+def repo_full(url: str) -> str | None:
+    parts = url.rstrip("/").split("/")
+    if len(parts) >= 5 and parts[2] == "github.com":
+        return "/".join(parts[-2:])
+    return None
+
+
+def review_issue(issue: dict, readmes: dict[str, str], dry_run: bool, ready: dict, auto_add: bool = False) -> dict:
     number = issue["number"]
     repo = REPO_SLUG
     fields = parse_form(issue.get("body") or "")
@@ -387,25 +476,50 @@ def review_issue(issue: dict, readmes: dict[str, str], dry_run: bool, ready: dic
         if not url.startswith("http"):
             problems.append("⚠️ The URL does not look valid.")
     if not name:
-        problems.append("⚠️ Missing the short display name (`Short name`).")
+        notes.append("No short name given — will infer from repo name.")
     if not desc:
-        problems.append("⚠️ Missing the one-line description.")
+        notes.append("No description given — will use GitHub repo description.")
     else:
         if not desc.endswith("."):
-            problems.append("⚠️ The description does not end with a period.")
+            # auto-fixable
+            desc = desc + "."
+            fields["desc"] = desc
+            notes.append("Description missing final period (auto-fixed).")
         if len(desc) > 160:
             problems.append(f"⚠️ The description is {len(desc)} characters long, keep it under 160.")
     if not fields.get("section"):
-        notes.append("No section given — the maintainer will pick one.")
+        notes.append("No section given — defaulting to Developer tools (maintainer can recategorize).")
 
     if already_listed and ready.get(str(number)):
         verdict = "added"
     else:
-        verdict = "changes" if problems else ("ok" if url else "needs-form")
+        # auto-add can infer missing name/desc/section; only hard-block real problems
+        hard = [p for p in problems if "no `.blood` files" in p or "not look valid" in p or "archived" in p.lower()]
+        verdict = "changes" if hard else ("ok" if url else "needs-form")
+        # keep non-hard problems as notes in auto-add mode? no: keep problems for visibility
+
+    auto_add_note = ""
+    if auto_add and verdict == "ok" and url and not dry_run:
+        added_ok, auto_add_note = try_auto_add_issue(fields, url, dry_run=False)
+        if added_ok:
+            verdict = "auto-added"
+            problems = []
+        else:
+            verdict = "needs-manual"
+            problems = list(problems) + [f"⚠️ Auto-add failed: {auto_add_note[:300]}"]
+    elif auto_add and verdict == "ok" and url and dry_run:
+        added_ok, auto_add_note = try_auto_add_issue(fields, url, dry_run=True)
+        notes.append(f"dry-run auto-add: {'ok' if added_ok else 'fail'} — {auto_add_note[:200]}")
 
     if verdict == "added":
         lines = [DONE_MARKER, "### 🤖 bot review", "",
                  f"✅ **Done** — `{name or url}` is in the list now. Closing this suggestion."]
+    elif verdict == "auto-added":
+        lines = [DONE_MARKER, "### 🤖 bot review", "",
+                 f"✅ **Auto-added** — `{name or url}` passed checks and was added to the list automatically.",
+                 f"- Commit/push: {auto_add_note}",
+                 "",
+                 "_Added by the maintenance bot (no manual maintainer step). If this is wrong, revert the commit._"]
     else:
         lines = [MARKER, "### 🤖 bot review", ""]
         if url:
@@ -441,17 +555,21 @@ def review_issue(issue: dict, readmes: dict[str, str], dry_run: bool, ready: dic
             ensure_label("bot: ready", "1f883d", "Bot found no problem, maintainer can add it")
             add_label(issue, number, "bot: ready")
             ready[str(number)] = True
-        elif verdict == "changes":
+        elif verdict in ("changes", "needs-manual"):
             ensure_label("bot: needs changes", "d93f0b", "Bot found problems to fix first")
             add_label(issue, number, "bot: needs changes")
-        elif verdict == "added":
+        elif verdict in ("added", "auto-added"):
             ensure_label("bot: added", "0e8a16", "Added to the list, closed by the bot")
             add_label(issue, number, "bot: added")
         if not already:
             res = api(f"/repos/{repo}/issues/{number}/comments", method="POST", payload={"body": body})
             if "__error__" in res:
                 return {"number": number, "verdict": verdict, "commented": False, "note": res["__error__"][:120]}
-        if verdict in ("ok", "changes"):
+        if verdict == "auto-added":
+            api(f"/repos/{repo}/issues/{number}", method="PATCH",
+                payload={"state": "closed", "state_reason": "completed"})
+            ready.pop(str(number), None)
+        elif verdict in ("ok", "changes", "needs-manual"):
             # The bot has said everything it can: close the issue, the maintainer reopens if needed.
             api(f"/repos/{repo}/issues/{number}", method="PATCH",
                 payload={"state": "closed",
@@ -495,7 +613,7 @@ def sweep_added(dry_run: bool, readmes: dict[str, str]) -> list[dict]:
     return out
 
 
-def review_issues(dry_run: bool) -> list[dict]:
+def review_issues(dry_run: bool, auto_add: bool = False) -> list[dict]:
     issues = api(f"/repos/{REPO_SLUG}/issues?state=open&per_page=50")
     if isinstance(issues, dict) and "__error__" in issues:
         print(f"[error] list issues failed: {issues['__error__']}", file=sys.stderr)
@@ -516,7 +634,7 @@ def review_issues(dry_run: bool) -> list[dict]:
         if seen.get(num) == stamp:
             out.append({"number": issue["number"], "verdict": "skipped", "commented": False, "note": "issue unchanged"})
             continue
-        r = review_issue(issue, readmes, dry_run, ready)
+        r = review_issue(issue, readmes, dry_run, ready, auto_add=auto_add)
         out.append(r)
         if not dry_run:
             seen[num] = stamp
@@ -583,6 +701,8 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--no-notify", action="store_true", help="skip the built-in telegram send; the caller delivers")
+    ap.add_argument("--auto-add", action="store_true", help="auto-add valid issue suggestions to the list, commit and push")
+    ap.add_argument("--auto-merge", action="store_true", help="auto-merge PRs that pass bot review")
     args = ap.parse_args()
 
     if not TOKEN:
@@ -602,14 +722,14 @@ def main() -> int:
             lines.append("- (none)")
 
     if args.job in ("review-pr", "all"):
-        reviews = review_prs(args.dry_run)
+        reviews = review_prs(args.dry_run, auto_merge=args.auto_merge)
         report["pr_reviews"] = reviews
         lines.append(f"\nOpen PRs: {len(reviews)}")
         for r in reviews:
             lines.append(f"- #{r['number']}: {r.get('verdict')} · commented={r.get('commented')}" + (f" · {r.get('note')}" if r.get("note") else ""))
 
     if args.job in ("review-issues", "all"):
-        revs = review_issues(args.dry_run)
+        revs = review_issues(args.dry_run, auto_add=args.auto_add)
         report["issue_reviews"] = revs
         lines.append(f"\nOpen issues: {len(revs)}")
         for r in revs:
