@@ -60,7 +60,7 @@
    "key": "web",
    "en": "Apps — web & browser",
    "vi": "App — web & trình duyệt",
-   "count": 5
+   "count": 6
   },
   {
    "key": "games",
@@ -1141,6 +1141,13 @@
    "url": "https://github.com/consolelabs/leech",
    "en": "A small AI agent that lives in a browser tab; refresh it mid-task and it carries on.",
    "vi": "AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp.",
+   "section": "web"
+  },
+  {
+   "name": "Marrow Browser",
+   "url": "https://github.com/New1Direction/marrow",
+   "en": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
+   "vi": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
    "section": "web"
   },
   {

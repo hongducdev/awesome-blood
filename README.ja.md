@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-212-dc1f3a?style=flat-square)](#目次)
+[![Projects](https://img.shields.io/badge/projects-213-dc1f3a?style=flat-square)](#目次)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -35,7 +35,7 @@
 - [ネットワークと基盤](#ネットワークと基盤) (6)
 - [デスクトップアプリ](#デスクトップアプリ) (24)
 - [モバイルアプリ](#モバイルアプリ) (4)
-- [Web アプリとブラウザ](#web-アプリとブラウザ) (5)
+- [Web アプリとブラウザ](#web-アプリとブラウザ) (6)
 - [ゲーム・グラフィックス・メディア](#ゲームグラフィックスメディア) (19)
 - [AI とエージェント](#ai-とエージェント) (20)
 - [ベンチマークと性能](#ベンチマークと性能) (3)
@@ -283,6 +283,7 @@ blood run
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Blood でゼロから作ったウェブブラウザ。人にも AI エージェントにも。
 - [blood-browser-stealth](https://github.com/undetectedlabs/blood-browser-stealth) - Blood Browser のフォーク。TLS/HTTP2/フィンガープリント層で Chrome 159 を偽装し、Playwright/Puppeteer から CDP で使える。
 - [consolelabs/leech](https://github.com/consolelabs/leech) - ブラウザのタブに住む小さな AI エージェント。作業中に更新しても続きから再開。
+- [Marrow Browser](https://github.com/New1Direction/marrow) - A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.
 
 **[⬆ 目次に戻る](#目次)**
 

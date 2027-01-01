@@ -478,7 +478,10 @@ SECTIONS = [
          "Fork Blood Browser giả dấu Chrome 159 ở tầng TLS/HTTP2/fingerprint, dùng qua CDP cho Playwright/Puppeteer."),
         ("consolelabs/leech", "https://github.com/consolelabs/leech",
          "A small AI agent that lives in a browser tab; refresh it mid-task and it carries on.",
-         "AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp."),
+         "AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp."),        ("Marrow Browser", "https://github.com/New1Direction/marrow",
+         "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
+         "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support."),
+
     ]),
 
     ("games", "Games, graphics & media", "Game, đồ hoạ & media", [

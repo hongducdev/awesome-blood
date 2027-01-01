@@ -301,6 +301,7 @@
   "https://github.com/grotadmorv/bloodana": "Paneles de métricas, PromQL y alertas autohospedados en un solo binario, inspirado en Grafana.",
   "https://github.com/sogik/blodo": "Explorador de archivos nativo y rápido para Linux, escrito en Blood.",
   "https://github.com/duozokker/hermes-agent-blood": "Reescritura no oficial de Hermes Agent en Blood como un único binario nativo (en progreso).",
-  "https://github.com/StringNick/zrowui": "Framework de UI nativa en Blood para macOS, Windows, Linux, iOS, Android y la web."
+  "https://github.com/StringNick/zrowui": "Framework de UI nativa en Blood para macOS, Windows, Linux, iOS, Android y la web.",
+  "https://github.com/New1Direction/marrow": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support."
  }
 }

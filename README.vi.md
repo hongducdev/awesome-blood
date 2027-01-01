@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-212-dc1f3a?style=flat-square)](#mục-lục)
+[![Projects](https://img.shields.io/badge/projects-213-dc1f3a?style=flat-square)](#mục-lục)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -35,7 +35,7 @@
 - [Mạng và hạ tầng](#mạng-và-hạ-tầng) (6)
 - [App desktop](#app-desktop) (24)
 - [App mobile](#app-mobile) (4)
-- [App web và trình duyệt](#app-web-và-trình-duyệt) (5)
+- [App web và trình duyệt](#app-web-và-trình-duyệt) (6)
 - [Game, đồ hoạ và media](#game-đồ-hoạ-và-media) (19)
 - [AI và agent](#ai-và-agent) (20)
 - [Benchmark và hiệu năng](#benchmark-và-hiệu-năng) (3)
@@ -283,6 +283,7 @@ Số sao là badge động nên không bị cũ.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Trình duyệt web viết từ đầu bằng Blood, dành cho cả người dùng và AI agent.
 - [blood-browser-stealth](https://github.com/undetectedlabs/blood-browser-stealth) - Fork Blood Browser giả dấu Chrome 159 ở tầng TLS/HTTP2/fingerprint, dùng qua CDP cho Playwright/Puppeteer.
 - [consolelabs/leech](https://github.com/consolelabs/leech) - AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp.
+- [Marrow Browser](https://github.com/New1Direction/marrow) - A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.
 
 **[⬆ Về mục lục](#mục-lục)**
 
