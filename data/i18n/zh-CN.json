@@ -297,6 +297,11 @@
   "https://github.com/z99wE/BloodKit": "CLI 和 GitHub Action，将 Blood 打包为带 JS/TS 绑定和 ABI 检查的 WebAssembly npm 模块。",
   "https://github.com/forgoneops/blood-craft-anything": "纯 Blood 逆向工程工具包：反汇编、反编译、YARA/SARIF/SBOM、浏览器和 MCP 集于一个二进制。",
   "https://github.com/lw-xiong/blood-anything": "将代码移植到 Blood，带验证录制、fuzzing、变异测试、基准测试和 MCP。",
-  "https://github.com/threebdev/3Bloodicom": "用 Blood 编写的快速 DICOM 库和查看器，支持 X 光、CT 和 MRI（不用于诊断）。"
+  "https://github.com/threebdev/3Bloodicom": "用 Blood 编写的快速 DICOM 库和查看器，支持 X 光、CT 和 MRI（不用于诊断）。",
+  "https://github.com/Maraco91/BloodSocket": "兼容 Pusher 的 WebSocket 服务器，适用于 Laravel 和其他后端，用 Blood 编写。",
+  "https://github.com/grotadmorv/bloodana": "自托管指标仪表盘、PromQL 和告警，单一二进制，灵感来自 Grafana。",
+  "https://github.com/sogik/blodo": "用 Blood 编写的快速原生 Linux 文件管理器。",
+  "https://github.com/duozokker/hermes-agent-blood": "Hermes Agent 的非官方 Blood 重写版，单一原生二进制（进行中）。",
+  "https://github.com/StringNick/zrowui": "用 Blood 编写的原生 UI 框架，支持 macOS、Windows、Linux、iOS、Android 和 Web。"
  }
 }

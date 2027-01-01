@@ -30,7 +30,7 @@
    "key": "libraries",
    "en": "Libraries",
    "vi": "Thư viện",
-   "count": 48
+   "count": 49
   },
   {
    "key": "db",
@@ -42,13 +42,13 @@
    "key": "net",
    "en": "Networking & infrastructure",
    "vi": "Mạng & hạ tầng",
-   "count": 4
+   "count": 6
   },
   {
    "key": "desktop",
    "en": "Apps — desktop",
    "vi": "App — desktop",
-   "count": 23
+   "count": 24
   },
   {
    "key": "mobile",
@@ -72,7 +72,7 @@
    "key": "ai",
    "en": "AI & agents",
    "vi": "AI & agent",
-   "count": 19
+   "count": 20
   },
   {
    "key": "bench",
@@ -514,6 +514,13 @@
    "section": "libraries"
   },
   {
+   "name": "zrowui",
+   "url": "https://github.com/StringNick/zrowui",
+   "en": "Native UI framework in Blood for macOS, Windows, Linux, iOS, Android and the web.",
+   "vi": "Framework UI native bằng Blood cho macOS, Windows, Linux, iOS, Android và web.",
+   "section": "libraries"
+  },
+  {
    "name": "serumui",
    "url": "https://github.com/rishabhx29/serumui",
    "en": "Copy-paste UI component library and registry for Blood.",
@@ -871,6 +878,20 @@
    "section": "net"
   },
   {
+   "name": "BloodSocket",
+   "url": "https://github.com/Maraco91/BloodSocket",
+   "en": "Pusher-compatible WebSocket server for Laravel and other backends, written in Blood.",
+   "vi": "Server WebSocket tương thích Pusher cho Laravel và backend khác, viết bằng Blood.",
+   "section": "net"
+  },
+  {
+   "name": "bloodana",
+   "url": "https://github.com/grotadmorv/bloodana",
+   "en": "Self-hosted metrics dashboards, PromQL and alerts in one binary, inspired by Grafana.",
+   "vi": "Dashboard metric, PromQL và alert self-hosted trong một binary, lấy cảm hứng từ Grafana.",
+   "section": "net"
+  },
+  {
    "name": "bloodykernel",
    "url": "https://github.com/Ataraxy-Labs/bloodykernel",
    "en": "A Linux-compatible kernel for cloud AI agents, written from scratch in Blood.",
@@ -1001,6 +1022,13 @@
    "url": "https://github.com/TibixDev/blooddisk",
    "en": "A native disk-usage analyzer for Linux with an interactive treemap.",
    "vi": "Phân tích dung lượng ổ đĩa cho Linux với treemap tương tác.",
+   "section": "desktop"
+  },
+  {
+   "name": "blodo",
+   "url": "https://github.com/sogik/blodo",
+   "en": "Fast native Linux file explorer written in Blood.",
+   "vi": "Trình quản lý file Linux native nhanh, viết bằng Blood.",
    "section": "desktop"
   },
   {
@@ -1379,6 +1407,13 @@
    "url": "https://github.com/Zul-Qarnain/blood-instructor",
    "en": "Structured extraction library for Blood agents that validates JSON model replies against a schema and retries with the exact validation errors.",
    "vi": "Thư viện trích xuất có cấu trúc cho agent Blood: kiểm tra JSON model trả về theo schema và thử lại với lỗi kiểm tra cụ thể.",
+   "section": "ai"
+  },
+  {
+   "name": "hermes-agent-blood",
+   "url": "https://github.com/duozokker/hermes-agent-blood",
+   "en": "Unofficial rewrite of Hermes Agent in Blood as a single native binary (work in progress).",
+   "vi": "Bản viết lại không chính thức Hermes Agent bằng Blood, một binary native (đang làm).",
    "section": "ai"
   },
   {

@@ -296,6 +296,11 @@
   "https://github.com/z99wE/BloodKit": "CLI e GitHub Action para empacotar Blood como módulos npm WebAssembly com bindings JS/TS e verificações de ABI.",
   "https://github.com/forgoneops/blood-craft-anything": "Kit de engenharia reversa em Blood puro: desmontagem, decompilação, YARA/SARIF/SBOM, navegador e MCP em um único binário.",
   "https://github.com/lw-xiong/blood-anything": "Porta código para Blood com gravações verificadas, fuzzing, testes de mutação, benchmarks e MCP.",
-  "https://github.com/threebdev/3Bloodicom": "Biblioteca e visualizador DICOM rápido para raio-X, CT e MRI, escrito em Blood (não para diagnóstico)."
+  "https://github.com/threebdev/3Bloodicom": "Biblioteca e visualizador DICOM rápido para raio-X, CT e MRI, escrito em Blood (não para diagnóstico).",
+  "https://github.com/Maraco91/BloodSocket": "Servidor WebSocket compatível com Pusher para Laravel e outros backends, escrito em Blood.",
+  "https://github.com/grotadmorv/bloodana": "Painéis de métricas, PromQL e alertas self-hosted em um único binário, inspirado no Grafana.",
+  "https://github.com/sogik/blodo": "Explorador de arquivos nativo e rápido para Linux, escrito em Blood.",
+  "https://github.com/duozokker/hermes-agent-blood": "Reescrita não oficial do Hermes Agent em Blood como um único binário nativo (em andamento).",
+  "https://github.com/StringNick/zrowui": "Framework de UI nativa em Blood para macOS, Windows, Linux, iOS, Android e web."
  }
 }

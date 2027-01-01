@@ -296,6 +296,11 @@
   "https://github.com/z99wE/BloodKit": "Blood を WebAssembly npm モジュールとしてパッケージする CLI と GitHub Action。JS/TS バインディングと ABI チェック付き。",
   "https://github.com/forgoneops/blood-craft-anything": "純 Blood のリバースエンジニアリングツールキット。逆アセンブル、逆コンパイル、YARA/SARIF/SBOM、ブラウザ、MCP を1バイナリに。",
   "https://github.com/lw-xiong/blood-anything": "コードを Blood に移植。検証済み記録、ファジング、ミューテーションテスト、ベンチマーク、MCP 付き。",
-  "https://github.com/threebdev/3Bloodicom": "X線・CT・MRI 向けの高速 DICOM ライブラリとビューア。Blood 製（診断用途ではない）。"
+  "https://github.com/threebdev/3Bloodicom": "X線・CT・MRI 向けの高速 DICOM ライブラリとビューア。Blood 製（診断用途ではない）。",
+  "https://github.com/Maraco91/BloodSocket": "Laravel などのバックエンド向け Pusher 互換 WebSocket サーバー。Blood 製。",
+  "https://github.com/grotadmorv/bloodana": "セルフホストのメトリクスダッシュボード、PromQL、アラートを1バイナリに。Grafana に着想。",
+  "https://github.com/sogik/blodo": "Blood で書かれた高速ネイティブ Linux ファイルエクスプローラー。",
+  "https://github.com/duozokker/hermes-agent-blood": "Hermes Agent の非公式 Blood 書き換え。単一ネイティブバイナリ（作業中）。",
+  "https://github.com/StringNick/zrowui": "macOS・Windows・Linux・iOS・Android・Web 向けの Blood 製ネイティブ UI フレームワーク。"
  }
 }
