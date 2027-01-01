@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-213-dc1f3a?style=flat-square)](#目次)
+[![Projects](https://img.shields.io/badge/projects-214-dc1f3a?style=flat-square)](#目次)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,7 +29,7 @@
 - [公式（Anomaly）](#公式anomaly) (20)
 - [学習](#学習) (6)
 - [エディタと IDE](#エディタと-ide) (4)
-- [開発ツール](#開発ツール) (27)
+- [開発ツール](#開発ツール) (28)
 - [ライブラリ](#ライブラリ) (49)
 - [データベースとストレージ](#データベースとストレージ) (4)
 - [ネットワークと基盤](#ネットワークと基盤) (6)
@@ -161,6 +161,7 @@ blood run
 - [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - Blood を WebAssembly npm モジュールとしてパッケージする CLI と GitHub Action。JS/TS バインディングと ABI チェック付き。
 - [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) - 純 Blood のリバースエンジニアリングツールキット。逆アセンブル、逆コンパイル、YARA/SARIF/SBOM、ブラウザ、MCP を1バイナリに。
 - [blood-anything (lw-xiong)](https://github.com/lw-xiong/blood-anything) - コードを Blood に移植。検証済み記録、ファジング、ミューテーションテスト、ベンチマーク、MCP 付き。
+- [cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 
 **[⬆ 目次に戻る](#目次)**
 

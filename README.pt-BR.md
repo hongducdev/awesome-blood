@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-213-dc1f3a?style=flat-square)](#conteúdo)
+[![Projects](https://img.shields.io/badge/projects-214-dc1f3a?style=flat-square)](#conteúdo)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,7 +29,7 @@ Outros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简�
 - [Oficial (Anomaly)](#oficial-anomaly) (20)
 - [Aprendizado](#aprendizado) (6)
 - [Editores e IDEs](#editores-e-ides) (4)
-- [Ferramentas de desenvolvimento](#ferramentas-de-desenvolvimento) (27)
+- [Ferramentas de desenvolvimento](#ferramentas-de-desenvolvimento) (28)
 - [Bibliotecas](#bibliotecas) (49)
 - [Bancos de dados e armazenamento](#bancos-de-dados-e-armazenamento) (4)
 - [Redes e infraestrutura](#redes-e-infraestrutura) (6)
@@ -161,6 +161,7 @@ As estrelas são badges ao vivo, então não envelhecem.
 - [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI e GitHub Action para empacotar Blood como módulos npm WebAssembly com bindings JS/TS e verificações de ABI.
 - [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) - Kit de engenharia reversa em Blood puro: desmontagem, decompilação, YARA/SARIF/SBOM, navegador e MCP em um único binário.
 - [blood-anything (lw-xiong)](https://github.com/lw-xiong/blood-anything) - Porta código para Blood com gravações verificadas, fuzzing, testes de mutação, benchmarks e MCP.
+- [cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 
 **[⬆ Voltar ao conteúdo](#conteúdo)**
 

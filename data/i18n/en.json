@@ -146,6 +146,7 @@
   "https://github.com/z99wE/BloodKit": "CLI and GitHub Action to package Blood as WebAssembly npm modules with JS/TS bindings and ABI checks.",
   "https://github.com/forgoneops/blood-craft-anything": "Pure-Blood reverse-engineering toolkit: disassembly, decompile, YARA/SARIF/SBOM, browser and MCP in one binary.",
   "https://github.com/lw-xiong/blood-anything": "Port code to Blood with verified recordings, fuzzing, mutation tests, benchmarks and MCP.",
+  "https://github.com/Archee-Studio/cadaver": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.",
   "https://github.com/dazacode/bloodcn": "shadcn/ui for Blood: 61 native accessible UI components, 8 light/dark themes, zero-allocation frames.",
   "https://github.com/withden/blood-ui": "Copy-paste UI components for Blood, with a registry coding agents can use.",
   "https://github.com/StringNick/zrowui": "Native UI framework in Blood for macOS, Windows, Linux, iOS, Android and the web.",

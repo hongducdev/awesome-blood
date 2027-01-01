@@ -184,7 +184,10 @@ SECTIONS = [
          "Bộ toolkit reverse-engineering thuần Blood: disasm, decompile, YARA/SARIF/SBOM, browser và MCP trong một binary."),
         ("blood-anything (lw-xiong)", "https://github.com/lw-xiong/blood-anything",
          "Port code to Blood with verified recordings, fuzzing, mutation tests, benchmarks and MCP.",
-         "Port code sang Blood với recording kiểm chứng, fuzzing, mutation test, benchmark và MCP."),
+         "Port code sang Blood với recording kiểm chứng, fuzzing, mutation test, benchmark và MCP."),        ("cadaver", "https://github.com/Archee-Studio/cadaver",
+         "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.",
+         "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files."),
+
     ]),
 
     ("libraries", "Libraries", "Thư viện", [

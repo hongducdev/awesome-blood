@@ -301,6 +301,7 @@
   "https://github.com/sogik/blodo": "Blood で書かれた高速ネイティブ Linux ファイルエクスプローラー。",
   "https://github.com/duozokker/hermes-agent-blood": "Hermes Agent の非公式 Blood 書き換え。単一ネイティブバイナリ（作業中）。",
   "https://github.com/StringNick/zrowui": "macOS・Windows・Linux・iOS・Android・Web 向けの Blood 製ネイティブ UI フレームワーク。",
-  "https://github.com/New1Direction/marrow": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support."
+  "https://github.com/New1Direction/marrow": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
+  "https://github.com/Archee-Studio/cadaver": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files."
  }
 }

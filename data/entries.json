@@ -24,7 +24,7 @@
    "key": "tools",
    "en": "Developer tools",
    "vi": "Công cụ cho dev",
-   "count": 27
+   "count": 28
   },
   {
    "key": "libraries",
@@ -497,6 +497,13 @@
    "url": "https://github.com/lw-xiong/blood-anything",
    "en": "Port code to Blood with verified recordings, fuzzing, mutation tests, benchmarks and MCP.",
    "vi": "Port code sang Blood với recording kiểm chứng, fuzzing, mutation test, benchmark và MCP.",
+   "section": "tools"
+  },
+  {
+   "name": "cadaver",
+   "url": "https://github.com/Archee-Studio/cadaver",
+   "en": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.",
+   "vi": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.",
    "section": "tools"
   },
   {

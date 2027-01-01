@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-213-dc1f3a?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/projects-214-dc1f3a?style=flat-square)](#目录)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,7 +29,7 @@
 - [官方（Anomaly）](#官方anomaly) (20)
 - [学习](#学习) (6)
 - [编辑器与 IDE](#编辑器与-ide) (4)
-- [开发者工具](#开发者工具) (27)
+- [开发者工具](#开发者工具) (28)
 - [库](#库) (49)
 - [数据库与存储](#数据库与存储) (4)
 - [网络与基础设施](#网络与基础设施) (6)
@@ -161,6 +161,7 @@ blood run
 - [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI 和 GitHub Action，将 Blood 打包为带 JS/TS 绑定和 ABI 检查的 WebAssembly npm 模块。
 - [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) - 纯 Blood 逆向工程工具包：反汇编、反编译、YARA/SARIF/SBOM、浏览器和 MCP 集于一个二进制。
 - [blood-anything (lw-xiong)](https://github.com/lw-xiong/blood-anything) - 将代码移植到 Blood，带验证录制、fuzzing、变异测试、基准测试和 MCP。
+- [cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 
 **[⬆ 返回目录](#目录)**
 

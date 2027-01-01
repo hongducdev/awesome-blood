@@ -146,6 +146,7 @@
   "https://github.com/z99wE/BloodKit": "CLI và GitHub Action đóng gói Blood thành module npm WebAssembly, có binding JS/TS và kiểm tra ABI.",
   "https://github.com/forgoneops/blood-craft-anything": "Bộ toolkit reverse-engineering thuần Blood: disasm, decompile, YARA/SARIF/SBOM, browser và MCP trong một binary.",
   "https://github.com/lw-xiong/blood-anything": "Port code sang Blood với recording kiểm chứng, fuzzing, mutation test, benchmark và MCP.",
+  "https://github.com/Archee-Studio/cadaver": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.",
   "https://github.com/dazacode/bloodcn": "shadcn/ui cho Blood: 61 component UI native, accessible, 8 theme sáng/tối, frame không cấp phát.",
   "https://github.com/withden/blood-ui": "Component UI copy-paste cho Blood, có registry cho coding agent dùng.",
   "https://github.com/StringNick/zrowui": "Framework UI native bằng Blood cho macOS, Windows, Linux, iOS, Android và web.",

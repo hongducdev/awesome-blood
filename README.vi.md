@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-213-dc1f3a?style=flat-square)](#mục-lục)
+[![Projects](https://img.shields.io/badge/projects-214-dc1f3a?style=flat-square)](#mục-lục)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,7 +29,7 @@
 - [Chính thức (Anomaly)](#chính-thức-anomaly) (20)
 - [Học Blood](#học-blood) (6)
 - [Editor và IDE](#editor-và-ide) (4)
-- [Công cụ cho dev](#công-cụ-cho-dev) (27)
+- [Công cụ cho dev](#công-cụ-cho-dev) (28)
 - [Thư viện](#thư-viện) (49)
 - [Cơ sở dữ liệu và lưu trữ](#cơ-sở-dữ-liệu-và-lưu-trữ) (4)
 - [Mạng và hạ tầng](#mạng-và-hạ-tầng) (6)
@@ -161,6 +161,7 @@ Số sao là badge động nên không bị cũ.
 - [BloodKit (z99wE)](https://github.com/z99wE/BloodKit) - CLI và GitHub Action đóng gói Blood thành module npm WebAssembly, có binding JS/TS và kiểm tra ABI.
 - [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) - Bộ toolkit reverse-engineering thuần Blood: disasm, decompile, YARA/SARIF/SBOM, browser và MCP trong một binary.
 - [blood-anything (lw-xiong)](https://github.com/lw-xiong/blood-anything) - Port code sang Blood với recording kiểm chứng, fuzzing, mutation test, benchmark và MCP.
+- [cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 
 **[⬆ Về mục lục](#mục-lục)**
 
