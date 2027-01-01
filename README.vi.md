@@ -236,6 +236,7 @@ Số sao là badge động nên không bị cũ.
 - [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - Kernel tương thích Linux cho AI agent trên cloud, viết từ đầu bằng Blood.
 - [bloodbond](https://github.com/irlserver/bloodbond) - SRTLA bonding sender viết bằng Blood: bản thay thế trực tiếp cho srtla_send.
 - [devour](https://github.com/fahmiirsyadk/devour) - Log, trace, metric và kiểm tra uptime trong một chương trình nhỏ.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Quản lý nhiều kết nối TCP không chặn trong một vòng lặp sự kiện và đặt thời hạn cho từng kết nối.
 
 **[⬆ Về mục lục](#mục-lục)**
 
