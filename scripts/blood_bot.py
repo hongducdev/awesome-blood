@@ -416,8 +416,7 @@ def try_auto_add_issue(fields: dict, url: str, dry_run: bool) -> tuple[bool, str
         return False, (out[-500:] or f"auto_add exit {rc}")
     if dry_run:
         return True, out[-300:] or "dry-run ok"
-    # commit + push
-    _run(["git", "pull", "--ff-only", "--quiet"], cwd=root)
+    # commit + push (rebase to survive races with other cron pushes)
     add = ["git", "add", "tools/entries_data.py", "tools/i18n/zh-CN.json", "tools/i18n/ja.json",
            "tools/i18n/es.json", "tools/i18n/pt-BR.json", "data/entries.json", "data/repos.json",
            "data/i18n/en.json", "data/i18n/vi.json", "data/i18n/zh-CN.json", "data/i18n/ja.json",
@@ -425,17 +424,30 @@ def try_auto_add_issue(fields: dict, url: str, dry_run: bool) -> tuple[bool, str
            "README.ja.md", "README.es.md", "README.pt-BR.md"]
     _run(add, cwd=root)
     # only commit if there is something staged
-    rc2, st = _run(["git", "diff", "--cached", "--quiet"], cwd=root)
-    if rc2 == 0:
-        return True, "already up to date (nothing to commit)"
+    rc2, _ = _run(["git", "diff", "--cached", "--quiet"], cwd=root)
     msg = f"✨ feat(list): add {name}\n\n- {repo_full(url) or url}\n- closes issue via bot auto-add"
-    rc3, out3 = _run(["git", "commit", "-m", msg], cwd=root)
-    if rc3 != 0:
-        return False, (out3[-500:] or "git commit failed")
-    rc4, out4 = _run(["git", "push", "origin", "main"], cwd=root)
+    out3 = ""
+    if rc2 != 0:
+        rc3, out3 = _run(["git", "commit", "-m", msg], cwd=root)
+        if rc3 != 0:
+            return False, (out3[-500:] or "git commit failed")
+    else:
+        # nothing staged — but maybe a previous run already committed locally and failed to push
+        rc_ahead, ahead = _run(["git", "rev-list", "--count", "origin/main..HEAD"], cwd=root)
+        if rc_ahead != 0 or (ahead.strip().isdigit() and int(ahead.strip()) == 0):
+            return True, "already up to date (nothing to commit)"
+        out3 = f"reusing local commit(s) ahead={ahead.strip()}"
+
+    def _push():
+        return _run(["git", "push", "origin", "main"], cwd=root)
+
+    rc4, out4 = _push()
     if rc4 != 0:
-        return False, (out3[-200:] + " | push failed: " + out4[-300:])
-    # extract sha
+        # race: remote moved (e.g. stats refresh). Rebase and retry once.
+        _run(["git", "pull", "--rebase", "--autostash", "origin", "main"], cwd=root)
+        rc4, out4 = _push()
+    if rc4 != 0:
+        return False, ((out3 or "commit ok")[-200:] + " | push failed: " + out4[-300:])
     _, sha = _run(["git", "rev-parse", "--short", "HEAD"], cwd=root)
     return True, f"added and pushed ({sha})"
 
