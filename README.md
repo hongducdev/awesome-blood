@@ -236,6 +236,7 @@ Star counts are live badges, so they age well.
 - [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - A Linux-compatible kernel for cloud AI agents, written from scratch in Blood.
 - [bloodbond](https://github.com/irlserver/bloodbond) - An SRTLA bonding sender in Blood: a drop-in rewrite of srtla_send.
 - [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Manage multiple nonblocking TCP connections on one event loop and set a deadline for each connection.
 
 **[⬆ Back to contents](#contents)**
 
