@@ -240,6 +240,7 @@
   "https://github.com/undetectedlabs/blood-browser-stealth": "A Blood Browser fork that mimics Chrome 159 at the TLS/HTTP2/fingerprint layer for Playwright/Puppeteer CDP.",
   "https://github.com/consolelabs/leech": "A small AI agent that lives in a browser tab; refresh it mid-task and it carries on.",
   "https://github.com/New1Direction/marrow": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
+  "https://github.com/0motionguy/coldblood": "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.",
   "https://github.com/isbkch/bloodtv": "A free IPTV player for Apple Silicon Macs and Android TV in under 5 MB: M3U, Xtream Codes and a TV guide.",
   "https://github.com/nichochar/koma": "An agent-first photo editor for Mac: crop a whole shoot with your agent, compare drafts, keep the originals.",
   "https://github.com/MarrowMC/marrow": "A standalone Minecraft mod loader written in Blood: fast startup, live reload and built-in headless testing.",

@@ -303,6 +303,7 @@
   "https://github.com/StringNick/zrowui": "macOS・Windows・Linux・iOS・Android・Web 向けの Blood 製ネイティブ UI フレームワーク。",
   "https://github.com/New1Direction/marrow": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
   "https://github.com/Archee-Studio/cadaver": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.",
-  "https://github.com/useCallback/heme": "Machine learning library: tensors, autograd, LLM training and fine-tuning, inference server, GGUF, ONNX and DataFrames."
+  "https://github.com/useCallback/heme": "Machine learning library: tensors, autograd, LLM training and fine-tuning, inference server, GGUF, ONNX and DataFrames.",
+  "https://github.com/0motionguy/coldblood": "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly."
  }
 }

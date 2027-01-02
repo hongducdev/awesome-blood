@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-215-dc1f3a?style=flat-square)](#contents)
+[![Projects](https://img.shields.io/badge/projects-216-dc1f3a?style=flat-square)](#contents)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -35,7 +35,7 @@ Read this in: **English** · [Tiếng Việt](README.vi.md) · [简体中文](RE
 - [Networking and infrastructure](#networking-and-infrastructure) (6)
 - [Desktop apps](#desktop-apps) (24)
 - [Mobile apps](#mobile-apps) (4)
-- [Web apps and browsers](#web-apps-and-browsers) (6)
+- [Web apps and browsers](#web-apps-and-browsers) (7)
 - [Games, graphics and media](#games-graphics-and-media) (19)
 - [AI and agents](#ai-and-agents) (21)
 - [Benchmarks and performance](#benchmarks-and-performance) (3)
@@ -236,7 +236,6 @@ Star counts are live badges, so they age well.
 - [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - A Linux-compatible kernel for cloud AI agents, written from scratch in Blood.
 - [bloodbond](https://github.com/irlserver/bloodbond) - An SRTLA bonding sender in Blood: a drop-in rewrite of srtla_send.
 - [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program.
-- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Manage multiple nonblocking TCP connections on one event loop and set a deadline for each connection.
 
 **[⬆ Back to contents](#contents)**
 
@@ -286,6 +285,7 @@ Star counts are live badges, so they age well.
 - [blood-browser-stealth](https://github.com/undetectedlabs/blood-browser-stealth) - A Blood Browser fork that mimics Chrome 159 at the TLS/HTTP2/fingerprint layer for Playwright/Puppeteer CDP.
 - [consolelabs/leech](https://github.com/consolelabs/leech) - A small AI agent that lives in a browser tab; refresh it mid-task and it carries on.
 - [Marrow Browser](https://github.com/New1Direction/marrow) - A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.
+- [coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.
 
 **[⬆ Back to contents](#contents)**
 

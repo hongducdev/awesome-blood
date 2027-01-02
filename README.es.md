@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-215-dc1f3a?style=flat-square)](#contenido)
+[![Projects](https://img.shields.io/badge/projects-216-dc1f3a?style=flat-square)](#contenido)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -35,7 +35,7 @@ Otros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简体
 - [Redes e infraestructura](#redes-e-infraestructura) (6)
 - [Aplicaciones de escritorio](#aplicaciones-de-escritorio) (24)
 - [Aplicaciones móviles](#aplicaciones-móviles) (4)
-- [Aplicaciones web y navegadores](#aplicaciones-web-y-navegadores) (6)
+- [Aplicaciones web y navegadores](#aplicaciones-web-y-navegadores) (7)
 - [Juegos, gráficos y medios](#juegos-gráficos-y-medios) (19)
 - [IA y agentes](#ia-y-agentes) (21)
 - [Benchmarks y rendimiento](#benchmarks-y-rendimiento) (3)
@@ -285,6 +285,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 - [blood-browser-stealth](https://github.com/undetectedlabs/blood-browser-stealth) - Fork de Blood Browser que imita a Chrome 159 en la capa TLS/HTTP2/huella, para usar con Playwright/Puppeteer por CDP.
 - [consolelabs/leech](https://github.com/consolelabs/leech) - Un pequeño agente de IA que vive en una pestaña del navegador; si recargas a mitad de tarea, continúa.
 - [Marrow Browser](https://github.com/New1Direction/marrow) - A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.
+- [coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.
 
 **[⬆ Volver al contenido](#contenido)**
 

@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-215-dc1f3a?style=flat-square)](#conteúdo)
+[![Projects](https://img.shields.io/badge/projects-216-dc1f3a?style=flat-square)](#conteúdo)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -35,7 +35,7 @@ Outros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简�
 - [Redes e infraestrutura](#redes-e-infraestrutura) (6)
 - [Aplicativos de desktop](#aplicativos-de-desktop) (24)
 - [Aplicativos móveis](#aplicativos-móveis) (4)
-- [Aplicativos web e navegadores](#aplicativos-web-e-navegadores) (6)
+- [Aplicativos web e navegadores](#aplicativos-web-e-navegadores) (7)
 - [Jogos, gráficos e mídia](#jogos-gráficos-e-mídia) (19)
 - [IA e agentes](#ia-e-agentes) (21)
 - [Benchmarks e desempenho](#benchmarks-e-desempenho) (3)
@@ -285,6 +285,7 @@ As estrelas são badges ao vivo, então não envelhecem.
 - [blood-browser-stealth](https://github.com/undetectedlabs/blood-browser-stealth) - Fork do Blood Browser que imita o Chrome 159 na camada TLS/HTTP2/fingerprint, para usar com Playwright/Puppeteer via CDP.
 - [consolelabs/leech](https://github.com/consolelabs/leech) - Um agente de IA pequeno que mora numa aba do navegador; recarregue no meio da tarefa e ele continua.
 - [Marrow Browser](https://github.com/New1Direction/marrow) - A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.
+- [coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.
 
 **[⬆ Voltar ao conteúdo](#conteúdo)**
 

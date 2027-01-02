@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-215-dc1f3a?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/projects-216-dc1f3a?style=flat-square)](#目录)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -35,7 +35,7 @@
 - [网络与基础设施](#网络与基础设施) (6)
 - [桌面应用](#桌面应用) (24)
 - [移动应用](#移动应用) (4)
-- [Web 应用与浏览器](#web-应用与浏览器) (6)
+- [Web 应用与浏览器](#web-应用与浏览器) (7)
 - [游戏、图形与媒体](#游戏图形与媒体) (19)
 - [AI 与 agent](#ai-与-agent) (21)
 - [基准测试与性能](#基准测试与性能) (3)
@@ -285,6 +285,7 @@ blood run
 - [blood-browser-stealth](https://github.com/undetectedlabs/blood-browser-stealth) - Blood Browser 的分支，在 TLS/HTTP2/指纹层伪装成 Chrome 159，可通过 CDP 接 Playwright/Puppeteer。
 - [consolelabs/leech](https://github.com/consolelabs/leech) - 住在浏览器标签页里的小 AI agent；任务中途刷新，它还能接着做。
 - [Marrow Browser](https://github.com/New1Direction/marrow) - A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.
+- [coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.
 
 **[⬆ 返回目录](#目录)**
 

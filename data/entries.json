@@ -60,7 +60,7 @@
    "key": "web",
    "en": "Apps — web & browser",
    "vi": "App — web & trình duyệt",
-   "count": 6
+   "count": 7
   },
   {
    "key": "games",
@@ -1155,6 +1155,13 @@
    "url": "https://github.com/New1Direction/marrow",
    "en": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
    "vi": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
+   "section": "web"
+  },
+  {
+   "name": "coldblood",
+   "url": "https://github.com/0motionguy/coldblood",
+   "en": "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.",
+   "vi": "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.",
    "section": "web"
   },
   {

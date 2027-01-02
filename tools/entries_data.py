@@ -484,6 +484,9 @@ SECTIONS = [
          "AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp."),        ("Marrow Browser", "https://github.com/New1Direction/marrow",
          "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
          "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support."),
+        ("coldblood", "https://github.com/0motionguy/coldblood",
+         "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.",
+         "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly."),
 
     ]),
 

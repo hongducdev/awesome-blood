@@ -240,6 +240,7 @@
   "https://github.com/undetectedlabs/blood-browser-stealth": "Fork Blood Browser giả dấu Chrome 159 ở tầng TLS/HTTP2/fingerprint, dùng qua CDP cho Playwright/Puppeteer.",
   "https://github.com/consolelabs/leech": "AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp.",
   "https://github.com/New1Direction/marrow": "A headless browser engine written in Blood and C11 for AI agents, with native JavaScript execution, rendering, encrypted profiles, Playwright and MCP support.",
+  "https://github.com/0motionguy/coldblood": "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.",
   "https://github.com/isbkch/bloodtv": "Trình phát IPTV miễn phí dưới 5 MB cho Mac Apple Silicon và Android TV: M3U, Xtream Codes và lịch TV.",
   "https://github.com/nichochar/koma": "Photo editor cho Mac theo hướng agent: cắt cả bộ ảnh bằng agent, so sánh bản nháp, giữ nguyên bản gốc.",
   "https://github.com/MarrowMC/marrow": "Trình nạp mod Minecraft độc lập viết bằng Blood: khởi động nhanh, live reload và test headless có sẵn.",
