@@ -279,6 +279,7 @@
   "https://github.com/sxnzs/necronomicon": "A live tracker that ranks Blood projects by GitHub traction.",
   "https://github.com/Zul-Qarnain/blood-instructor": "Structured extraction library for Blood agents that validates JSON model replies against a schema and retries with the exact validation errors.",
   "https://github.com/duozokker/hermes-agent-blood": "Unofficial rewrite of Hermes Agent in Blood as a single native binary (work in progress).",
+  "https://github.com/useCallback/heme": "Machine learning library: tensors, autograd, LLM training and fine-tuning, inference server, GGUF, ONNX and DataFrames.",
   "https://github.com/AZGDO/flex": "A static x86-64 ELF64 and PE32+ decompiler, benchmarked against IDA Pro.",
   "https://github.com/zupat/related_post_gen": "A data-processing benchmark with implementations in many languages, including Blood.",
   "https://github.com/jamesward/easyracer": "Obstacle courses for comparing how languages and frameworks handle structured concurrency.",

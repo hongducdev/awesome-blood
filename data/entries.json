@@ -72,7 +72,7 @@
    "key": "ai",
    "en": "AI & agents",
    "vi": "AI & agent",
-   "count": 20
+   "count": 21
   },
   {
    "key": "bench",
@@ -1428,6 +1428,13 @@
    "url": "https://github.com/duozokker/hermes-agent-blood",
    "en": "Unofficial rewrite of Hermes Agent in Blood as a single native binary (work in progress).",
    "vi": "Bản viết lại không chính thức Hermes Agent bằng Blood, một binary native (đang làm).",
+   "section": "ai"
+  },
+  {
+   "name": "heme",
+   "url": "https://github.com/useCallback/heme",
+   "en": "Machine learning library: tensors, autograd, LLM training and fine-tuning, inference server, GGUF, ONNX and DataFrames.",
+   "vi": "Thư viện machine learning: tensor, autograd, train/fine-tune LLM, inference server, GGUF, ONNX và DataFrame.",
    "section": "ai"
   },
   {

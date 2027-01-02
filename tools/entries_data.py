@@ -607,7 +607,10 @@ SECTIONS = [
          "Thư viện trích xuất có cấu trúc cho agent Blood: kiểm tra JSON model trả về theo schema và thử lại với lỗi kiểm tra cụ thể."),
         ("hermes-agent-blood", "https://github.com/duozokker/hermes-agent-blood",
          "Unofficial rewrite of Hermes Agent in Blood as a single native binary (work in progress).",
-         "Bản viết lại không chính thức Hermes Agent bằng Blood, một binary native (đang làm)."),
+         "Bản viết lại không chính thức Hermes Agent bằng Blood, một binary native (đang làm)."),        ("heme", "https://github.com/useCallback/heme",
+         "Machine learning library: tensors, autograd, LLM training and fine-tuning, inference server, GGUF, ONNX and DataFrames.",
+         "Thư viện machine learning: tensor, autograd, train/fine-tune LLM, inference server, GGUF, ONNX và DataFrame."),
+
     ]),
 
     ("bench", "Benchmarks & performance", "Benchmark & hiệu năng", [
